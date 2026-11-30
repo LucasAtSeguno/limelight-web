@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "events": [
+    {
+      "at": "2026-11-30T19:48:07.055Z",
+      "app": "seguno",
+      "type": "baseline",
+      "count": 740
+    },
+    {
+      "at": "2026-11-30T19:48:07.055Z",
+      "app": "bulk-discount-generator",
+      "type": "baseline",
+      "count": 282
+    },
+    {
+      "at": "2026-11-30T19:48:07.055Z",
+      "app": "canva-connect",
+      "type": "baseline",
+      "count": 402
+    }
+  ],
+  "updatedAt": "2026-11-30T19:48:07.055Z"
+}

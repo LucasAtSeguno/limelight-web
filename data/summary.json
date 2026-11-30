@@ -1,0 +1,54 @@
+{
+  "updatedAt": "2026-11-30T19:48:07.055Z",
+  "apps": {
+    "seguno": {
+      "name": "Seguno Email Marketing",
+      "active": 740,
+      "missing": 0,
+      "removed": 0,
+      "lastCrawl": {
+        "at": "2026-11-30T19:48:07.055Z",
+        "total": 740,
+        "crawled": 740,
+        "pages": 74,
+        "complete": true,
+        "note": null
+      },
+      "baselineAt": "2026-11-30T19:48:07.055Z",
+      "currentlyRemoved": []
+    },
+    "bulk-discount-generator": {
+      "name": "Bulk Discount Code Bot",
+      "active": 282,
+      "missing": 0,
+      "removed": 0,
+      "lastCrawl": {
+        "at": "2026-11-30T19:48:07.055Z",
+        "total": 282,
+        "crawled": 282,
+        "pages": 29,
+        "complete": true,
+        "note": null
+      },
+      "baselineAt": "2026-11-30T19:48:07.055Z",
+      "currentlyRemoved": []
+    },
+    "canva-connect": {
+      "name": "Canva Connect",
+      "active": 402,
+      "missing": 0,
+      "removed": 0,
+      "lastCrawl": {
+        "at": "2026-11-30T19:48:07.055Z",
+        "total": 402,
+        "crawled": 402,
+        "pages": 41,
+        "complete": true,
+        "note": null
+      },
+      "baselineAt": "2026-11-30T19:48:07.055Z",
+      "currentlyRemoved": []
+    }
+  },
+  "recentEvents": []
+}
