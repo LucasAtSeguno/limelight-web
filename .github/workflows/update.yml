@@ -1,9 +1,19 @@
 name: Update review data
 
 on:
-  # Triggered on demand via the dashboard Update button or GitHub Actions UI
-  # Scheduled runs have been disabled to conserve Netlify deploy credits
+  # Daily run. Data commits include [skip netlify], so this uses no Netlify credits.
+  schedule:
+    - cron: '17 11 * * *'   # 6:17am Eastern (11:17 UTC)
+  # On demand via the dashboard Update button or the GitHub Actions UI
   workflow_dispatch:
+
+permissions:
+  contents: write
+
+# Never run two updates at once (e.g. Update button pressed during the daily run)
+concurrency:
+  group: update-review-data
+  cancel-in-progress: false
 
 jobs:
   update:
@@ -23,3 +33,23 @@ jobs:
           GITHUB_REPO: ${{ github.repository }}
         run: node update.js
 
+      # Full crawl + change tracking. Runs even if the dashboard update above failed.
+      - name: Track review changes
+        if: success() || failure()
+        id: track
+        run: node track.js
+
+      - name: Commit tracking data
+        if: steps.track.outcome == 'success'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/
+          if git diff --cached --quiet; then
+            echo "No tracking changes to commit"
+            exit 0
+          fi
+          git commit -m "Update review tracking — $(date -u +%F) [skip netlify]"
+          # update.js commits limelight-data.json through the API, so pull that first
+          git pull --rebase origin main
+          git push origin HEAD:main

@@ -6,12 +6,35 @@ A hosted web dashboard for monitoring Shopify App Store reviews across multiple 
 
 ## How it works
 
-1. A GitHub Actions workflow runs on a schedule (and on demand) and fetches review data from the Shopify App Store
-2. The parsed data is committed to `limelight-data.json` in this repo
-3. Netlify detects the commit and redeploys the dashboard automatically
-4. Team members open the dashboard URL and see up-to-date review data
+1. A GitHub Actions workflow runs daily (and on demand) and fetches review data from the Shopify App Store
+2. `update.js` commits the dashboard data to `limelight-data.json` through the GitHub API
+3. `track.js` crawls every review page, compares it with the previous run, and the workflow commits the results to `data/`
+4. Data commits include `[skip netlify]`, so they never trigger a Netlify deploy or use deploy credits. The dashboard reads `limelight-data.json` from the GitHub API when it loads.
 
 The dashboard also has an **Update** button that triggers the workflow on demand and reloads the data once it completes.
+
+---
+
+## Review change tracking
+
+`track.js` keeps a record of every review, keyed by Shopify's review ID, and logs these events:
+
+| Event | Meaning |
+|---|---|
+| `new` | A review not seen before. `backdated: true` means its date is more than 14 days old, which can indicate a review that was previously hidden |
+| `edited` | The star rating, text, or date changed. `changes` shows before and after |
+| `reply_added` / `reply_removed` / `reply_changed` | Our reply appeared, disappeared, or was replaced |
+| `removed` | The review was missing from 2 complete crawls in a row |
+| `reinstated` | A review previously marked removed is back |
+| `baseline` | The first complete crawl for an app. No other events are logged for that run |
+
+**Guards against false removals:** a crawl only counts as complete when every page loads and the number of reviews found matches the "Reviews (N)" total on the page. Incomplete crawls still log new reviews and edits but never count a review as missing. A review missing from only one complete crawl is marked `missing` and goes back to `active` silently if it reappears.
+
+**Files in `data/`** (written by the workflow — do not edit by hand):
+
+- `reviews.json` — the archive: one record per review with status (`active`, `missing`, `removed`), first seen, last seen, and latest text
+- `events.json` — the change log, newest first
+- `summary.json` — a small file for the dashboard: counts per app, currently removed reviews, and the latest 50 events
 
 ---
 
@@ -29,6 +52,8 @@ The dashboard also has an **Update** button that triggers the workflow on demand
 ├── index.html                          # The dashboard
 ├── limelight-data.json                 # Review data (auto-updated by workflow)
 ├── update.js                           # Fetch/parse/commit script (runs in GitHub Actions)
+├── track.js                            # Full crawl + review change tracking
+├── data/                               # Tracking archive, event log, summary (auto-updated)
 ├── netlify.toml                        # Netlify configuration
 ├── package.json
 ├── .github/workflows/update.yml        # Scheduled + on-demand GitHub Actions workflow
@@ -88,10 +113,10 @@ Edit `.github/workflows/update.yml`. The cron expression controls when the workf
 
 ```yaml
 schedule:
-  - cron: '0 14,20 * * 1-5'  # 9am and 3pm Eastern, weekdays
+  - cron: '17 11 * * *'  # 6:17am Eastern, daily
 ```
 
-Cron format: `minute hour day month weekday`. Use [crontab.guru](https://crontab.guru) to build expressions. All times are UTC.
+Cron format: `minute hour day month weekday`. Use [crontab.guru](https://crontab.guru) to build expressions. All times are UTC. Removal detection needs regular complete crawls, so keep at least one scheduled run per day.
 
 ### Adding or removing tracked apps
 Edit the `APPS` array near the top of `update.js`:
@@ -104,7 +129,7 @@ const APPS = [
 ];
 ```
 
-Also update the `APPS` array in `index.html` to match.
+Also update the `APPS` arrays in `track.js` and `index.html` to match.
 
 ### Adjusting the unreplied review cutoff date
 In `update.js`, find this line inside `fetchUnreplied`:
