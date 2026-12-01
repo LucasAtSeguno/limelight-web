@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T19:48:07.055Z",
+  "updatedAt": "2026-12-01T14:48:02.303Z",
   "apps": {
     "seguno": {
       "name": "Seguno Email Marketing",
@@ -7,7 +7,7 @@
       "missing": 0,
       "removed": 0,
       "lastCrawl": {
-        "at": "2026-11-30T19:48:07.055Z",
+        "at": "2026-12-01T14:48:02.303Z",
         "total": 740,
         "crawled": 740,
         "pages": 74,
@@ -23,12 +23,12 @@
       "missing": 0,
       "removed": 0,
       "lastCrawl": {
-        "at": "2026-11-30T19:48:07.055Z",
+        "at": "2026-12-01T14:48:02.303Z",
         "total": 282,
-        "crawled": 282,
-        "pages": 29,
-        "complete": true,
-        "note": null
+        "crawled": 50,
+        "pages": 5,
+        "complete": false,
+        "note": "Fetch failed at page 6: HTTP 429 for https://apps.shopify.com/bulk-discount-generator/reviews?sort_by=newest&page=6"
       },
       "baselineAt": "2026-11-30T19:48:07.055Z",
       "currentlyRemoved": []
@@ -39,7 +39,7 @@
       "missing": 0,
       "removed": 0,
       "lastCrawl": {
-        "at": "2026-11-30T19:48:07.055Z",
+        "at": "2026-12-01T14:48:02.303Z",
         "total": 402,
         "crawled": 402,
         "pages": 41,
