@@ -53,3 +53,9 @@ jobs:
           # update.js commits limelight-data.json through the API, so pull that first
           git pull --rebase origin main
           git push origin HEAD:main
+
+      # Fails the run if any app's crawl was incomplete, so GitHub sends a
+      # failed-run email. Runs last so the tracking data is still committed.
+      - name: Check crawl completeness
+        if: steps.track.outcome == 'success'
+        run: node track.js --check

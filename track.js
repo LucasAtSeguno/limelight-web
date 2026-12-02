@@ -39,7 +39,8 @@ const FILES = {
 };
 
 const MISSES_TO_REMOVE = 2;   // consecutive complete crawls a review must be missing from
-const PAGE_DELAY_MS    = 300; // pause between page requests
+const PAGE_DELAY_MS    = 1000; // pause between page requests (keeps clear of Shopify rate limits)
+const APP_DELAY_MS     = 10000; // pause between apps
 const MAX_PAGES        = 300; // safety cap per app
 const BACKDATED_DAYS   = 14;  // a "new" review dated older than this is flagged as backdated
 
@@ -55,18 +56,27 @@ const DATE_RE = new RegExp(`(${MONTHS.join('|')})\\s+(\\d{1,2}),\\s+(\\d{4})`);
 const sleep = ms => new Promise(r => setTimeout(r, ms));
 
 /* ── Fetch ── */
-async function fetchHtml(url, attempts = 3) {
+// Shopify rate-limits fast crawlers (HTTP 429). Back off and honour Retry-After.
+async function fetchHtml(url, attempts = 5) {
   let lastErr;
   for (let i = 0; i < attempts; i++) {
     try {
       const res = await fetch(url, { headers: HEADERS });
+      if (res.status === 429 || res.status >= 500) {
+        const retryAfter = parseInt(res.headers.get('retry-after'), 10);
+        const waitMs = Number.isFinite(retryAfter) ? retryAfter * 1000 : 15000 * 2 ** i; // 15s, 30s, 60s, 120s
+        lastErr = new Error(`HTTP ${res.status} for ${url}`);
+        console.log(`    ${res.status} — waiting ${Math.round(waitMs / 1000)}s before retry ${i + 1}/${attempts - 1}`);
+        if (i < attempts - 1) await sleep(waitMs);
+        continue;
+      }
       if (!res.ok) throw new Error(`HTTP ${res.status} for ${url}`);
       const html = await res.text();
       if (!html || html.length < 500) throw new Error(`Response too short for ${url}`);
       return html;
     } catch (e) {
       lastErr = e;
-      await sleep(1000 * (i + 1) * 2);
+      if (i < attempts - 1) await sleep(2000 * (i + 1));
     }
   }
   throw lastErr;
@@ -338,6 +348,7 @@ async function main() {
     const counts = evs.reduce((o, e) => (o[e.type] = (o[e.type] || 0) + 1, o), {});
     console.log(`  Events: ${JSON.stringify(counts)}`);
     newEvents.push(...evs);
+    await sleep(APP_DELAY_MS);
   }
 
   archive.updatedAt = now;
@@ -350,11 +361,40 @@ async function main() {
   console.log(`Done. ${newEvents.length} new event(s).`);
 }
 
+/* ── Completeness check (workflow alert) ──
+ * `node track.js --check` reads data/summary.json and exits with an error if
+ * any app's latest crawl was incomplete. The workflow runs it as its last step,
+ * so an incomplete crawl marks the run as failed and GitHub sends an email.
+ */
+function checkCrawls() {
+  const summary = readJson(FILES.summary, null);
+  if (!summary) {
+    console.log('::error title=No tracking summary::data/summary.json is missing');
+    process.exitCode = 1;
+    return;
+  }
+  const problems = Object.values(summary.apps)
+    .filter(a => a.lastCrawl && !a.lastCrawl.complete);
+  for (const a of problems) {
+    console.log(`::error title=Incomplete crawl - ${a.name}::${a.lastCrawl.note || 'Unknown reason'} ` +
+      `(${a.lastCrawl.crawled}/${a.lastCrawl.total ?? '?'} reviews). Removal tracking skipped this app for this run.`);
+  }
+  if (problems.length) {
+    process.exitCode = 1;
+  } else {
+    console.log('All crawls complete.');
+  }
+}
+
 if (require.main === module) {
-  main().catch(err => {
-    console.error('Tracking failed:', err.message);
-    process.exit(1);
-  });
+  if (process.argv.includes('--check')) {
+    checkCrawls();
+  } else {
+    main().catch(err => {
+      console.error('Tracking failed:', err.message);
+      process.exit(1);
+    });
+  }
 }
 
 module.exports = { parseReview, parseReviewPage, parseTotal, parseLastPage, applyCrawl, buildSummary, APPS };

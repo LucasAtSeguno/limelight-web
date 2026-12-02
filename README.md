@@ -6,7 +6,7 @@ A hosted web dashboard for monitoring Shopify App Store reviews across multiple 
 
 ## How it works
 
-1. A GitHub Actions workflow runs daily (and on demand) and fetches review data from the Shopify App Store
+1. A GitHub Actions workflow runs daily (and on demand) and fetches review data from the Shopify App Store. The daily run is started by a Netlify scheduled function (`netlify/functions/scheduled-update.mjs`, 7:43am Eastern) because GitHub's own cron schedule was unreliable for this repo
 2. `update.js` commits the dashboard data to `limelight-data.json` through the GitHub API
 3. `track.js` crawls every review page, compares it with the previous run, and the workflow commits the results to `data/`
 4. Data commits include `[skip netlify]`, so they never trigger a Netlify deploy or use deploy credits. The dashboard reads `limelight-data.json` from the GitHub API when it loads.
@@ -29,6 +29,8 @@ The dashboard also has an **Update** button that triggers the workflow on demand
 | `baseline` | The first complete crawl for an app. No other events are logged for that run |
 
 **Guards against false removals:** a crawl only counts as complete when every page loads and the number of reviews found matches the "Reviews (N)" total on the page. Incomplete crawls still log new reviews and edits but never count a review as missing. A review missing from only one complete crawl is marked `missing` and goes back to `active` silently if it reappears.
+
+**Alerts:** the workflow's last step, **Check crawl completeness**, runs `node track.js --check`. If any app's crawl was incomplete (for example, Shopify rate-limited it), the step fails with an error naming the app and the reason. GitHub then marks the run as failed and emails you. The tracking data is still committed before this step runs.
 
 **Files in `data/`** (written by the workflow — do not edit by hand):
 
@@ -57,7 +59,8 @@ The dashboard also has an **Update** button that triggers the workflow on demand
 ├── netlify.toml                        # Netlify configuration
 ├── package.json
 ├── .github/workflows/update.yml        # Scheduled + on-demand GitHub Actions workflow
-└── netlify/functions/trigger-update.js # Serverless function for the Update button
+├── netlify/functions/trigger-update.js # Serverless function for the Update button
+└── netlify/functions/scheduled-update.mjs # Daily scheduled trigger for the workflow
 ```
 
 ---
