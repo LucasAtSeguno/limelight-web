@@ -286,6 +286,87 @@
   .snippet-text { font-size: 14px; color: var(--text-secondary); line-height: 1.5; }
   .snippet-meta { font-family: var(--mono); font-size: 12px; color: var(--text-tertiary); margin-top: 4px; }
 
+  /* ── Review changes ── */
+  .changes-panel {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 28px 32px;
+    margin-bottom: 40px;
+  }
+  .changes-header {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-bottom: 18px;
+  }
+  .changes-title { font-size: 18px; font-weight: 500; }
+  .changes-meta { font-family: var(--mono); font-size: 13px; color: var(--text-tertiary); }
+  .changes-warning {
+    background: var(--amber-bg);
+    color: var(--amber);
+    border: 1px solid #f3d9a8;
+    border-radius: 8px;
+    padding: 10px 14px;
+    font-size: 14px;
+    margin-bottom: 18px;
+  }
+  .changes-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(380px, 1fr));
+    gap: 24px;
+  }
+  .changes-counts { display: flex; gap: 6px; flex-wrap: wrap; margin-bottom: 12px; }
+  .count-chip {
+    font-family: var(--mono);
+    font-size: 12px;
+    padding: 2px 8px;
+    border-radius: 4px;
+    background: var(--neutral-bg);
+    color: var(--text-secondary);
+  }
+  .count-chip.warn { background: var(--amber-bg); color: var(--amber); }
+  .count-chip.bad  { background: var(--down-bg);  color: var(--down); }
+  .changes-sub {
+    font-family: var(--mono);
+    font-size: 11px;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--text-tertiary);
+    margin: 14px 0 8px;
+  }
+  .changes-sub:first-of-type { margin-top: 0; }
+  .change-card {
+    background: var(--surface-2);
+    border-radius: 8px;
+    padding: 14px 16px;
+    margin-bottom: 10px;
+    border-left: 3px solid var(--border-strong);
+  }
+  .change-card.t-removed { border-left-color: var(--down); }
+  .change-card.t-new, .change-card.t-reinstated { border-left-color: var(--accent-mid); }
+  .change-card.t-edited, .change-card.t-missing, .change-card.t-reply_removed, .change-card.t-reply_changed { border-left-color: var(--amber); }
+  .change-line { display: flex; align-items: center; gap: 8px; margin-bottom: 6px; flex-wrap: wrap; }
+  .change-type {
+    font-family: var(--mono);
+    font-size: 11px;
+    font-weight: 500;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    padding: 2px 7px;
+    border-radius: 4px;
+    background: var(--neutral-bg);
+    color: var(--text-secondary);
+  }
+  .ct-removed { background: var(--down-bg); color: var(--down); }
+  .ct-new, .ct-reinstated { background: var(--up-bg); color: var(--up); }
+  .ct-edited, .ct-missing, .ct-reply_removed, .ct-reply_changed { background: var(--amber-bg); color: var(--amber); }
+  .change-when { font-family: var(--mono); font-size: 12px; color: var(--text-tertiary); }
+  .change-detail { font-size: 13px; color: var(--text-secondary); margin-bottom: 6px; }
+  .changes-more { font-family: var(--mono); font-size: 12px; color: var(--text-tertiary); padding: 2px; }
+
   /* ── History ── */
   .history-toggle {
     display: flex;
@@ -565,6 +646,160 @@ function renderApp(app, current, previous) {
   </div>`;
 }
 
+/* ── Review changes ── */
+// Reads data/summary.json, written by track.js on every workflow run.
+const CHANGE_LABELS = {
+  new: 'New', edited: 'Edited', removed: 'Removed', reinstated: 'Reinstated',
+  reply_removed: 'Reply removed', reply_changed: 'Reply changed', missing: 'Missing',
+};
+// reply_added fires every time we reply, so it is left out to keep the feed focused
+const HIDDEN_EVENT_TYPES = ['baseline', 'reply_added'];
+const EVENTS_PER_APP = 6;
+
+function esc(str) {
+  return String(str ?? '').replace(/[&<>"']/g, c =>
+    ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+}
+function fmtDate(iso) {
+  if (!iso) return '';
+  const d = new Date(iso.length === 10 ? iso + 'T12:00:00Z' : iso);
+  if (isNaN(d)) return '';
+  return d.toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric', timeZone: 'America/New_York' });
+}
+function fmtDateTime(iso) {
+  if (!iso) return '';
+  const d = new Date(iso);
+  if (isNaN(d)) return '';
+  return d.toLocaleString('en-US', { month: 'short', day: 'numeric', hour: 'numeric', minute: '2-digit', timeZone: 'America/New_York' });
+}
+
+function changeDetail(e) {
+  switch (e.type) {
+    case 'new':
+      return e.backdated ? `Backdated: review is dated ${fmtDate(e.reviewDate)}, so it may have been hidden before.` : '';
+    case 'edited': {
+      const c = e.changes || {};
+      const parts = [];
+      if (c.stars) parts.push(`Rating ${c.stars.from ?? '?'}★ → ${c.stars.to ?? '?'}★`);
+      if (c.text)  parts.push('Text changed');
+      if (c.date)  parts.push(`Date ${fmtDate(c.date.from)} → ${fmtDate(c.date.to)}`);
+      return parts.join(' · ');
+    }
+    case 'removed':
+      return `Last seen ${fmtDate(e.lastSeen)}.`;
+    case 'reinstated':
+      return e.daysRemoved != null
+        ? `Back after ${e.daysRemoved} day${e.daysRemoved === 1 ? '' : 's'} removed.`
+        : 'Back after being removed.';
+    case 'reply_removed': return 'Our reply is no longer showing.';
+    case 'reply_changed': return 'Our reply was replaced.';
+    default: return '';
+  }
+}
+
+function changeCard(type, r, detail, when) {
+  const raw = r.text || '';
+  const text = raw.length > 220 ? raw.slice(0, 220) + '…' : raw;
+  return `<div class="change-card t-${type}">
+    <div class="unreplied-card-header">
+      <span class="unreplied-store">${esc(r.store)}</span>
+      <div class="unreplied-meta-right">
+        ${r.stars ? `<span>${starPips(r.stars)}</span>` : ''}
+        <span class="unreplied-date">${fmtDate(r.reviewDate)}</span>
+      </div>
+    </div>
+    <div class="change-line">
+      <span class="change-type ct-${type}">${CHANGE_LABELS[type] || esc(type)}</span>
+      ${when ? `<span class="change-when">${esc(when)}</span>` : ''}
+    </div>
+    ${detail ? `<div class="change-detail">${esc(detail)}</div>` : ''}
+    ${text
+      ? `<div class="unreplied-text">${esc(text)}</div>`
+      : `<div class="unreplied-text rating-only">Rating only, no review text.</div>`}
+    <a class="unreplied-link" href="https://apps.shopify.com/reviews/${encodeURIComponent(r.reviewId)}" target="_blank" rel="noopener">Open review ↗</a>
+  </div>`;
+}
+
+function renderChanges(summary) {
+  if (!summary || !summary.apps) return '';
+
+  const appSummaries = APPS.map(a => summary.apps[a.id]).filter(Boolean);
+  const crawlTimes = appSummaries.map(a => a.lastCrawl?.at).filter(Boolean).sort();
+  const baselines  = appSummaries.map(a => a.baselineAt).filter(Boolean).sort();
+  const lastCrawl  = crawlTimes[crawlTimes.length - 1];
+  const since      = baselines[0];
+
+  const incomplete = APPS.filter(a => summary.apps[a.id]?.lastCrawl && !summary.apps[a.id].lastCrawl.complete);
+  const warning = incomplete.length
+    ? `<div class="changes-warning">⚠ The last crawl was incomplete for ${incomplete.map(a => esc(a.name)).join(', ')}.
+        New reviews and edits were still recorded, but removals weren't checked for ${incomplete.length === 1 ? 'that app' : 'those apps'} on that run.</div>`
+    : '';
+
+  const events = (summary.recentEvents || []).filter(e => !HIDDEN_EVENT_TYPES.includes(e.type));
+
+  const columns = APPS.map(app => {
+    const s = summary.apps[app.id];
+    if (!s) return '';
+    const appEvents = events.filter(e => e.app === app.id);
+    const shown = appEvents.slice(0, EVENTS_PER_APP);
+    const missing = s.currentlyMissing || [];
+    const removed = s.currentlyRemoved || [];
+
+    const chips = [
+      `<span class="count-chip">${(s.active ?? 0).toLocaleString()} active</span>`,
+      s.missing ? `<span class="count-chip warn">${s.missing} missing</span>` : '',
+      s.removed ? `<span class="count-chip bad">${s.removed} removed</span>` : '',
+    ].join('');
+
+    let body = '';
+    if (shown.length) {
+      body += `<div class="changes-sub">Recent changes</div>` +
+        shown.map(e => changeCard(
+          e.type,
+          { ...e, text: e.text ?? e.changes?.text?.to ?? '' },
+          changeDetail(e),
+          `Detected ${fmtDate(e.at)}`
+        )).join('') +
+        (appEvents.length > shown.length
+          ? `<div class="changes-more">+${appEvents.length - shown.length} more in data/events.json</div>` : '');
+    }
+    if (missing.length) {
+      body += `<div class="changes-sub">Missing, not yet confirmed</div>` +
+        missing.map(r => changeCard('missing', r,
+          'Not found on the latest crawl. It will be marked removed if it is still gone on the next complete crawl.',
+          `Since ${fmtDate(r.firstMissingAt)}`)).join('');
+    }
+    if (removed.length) {
+      body += `<div class="changes-sub">Currently removed</div>` +
+        removed.map(r => changeCard('removed', r, '', `Removed ${fmtDate(r.removedAt)}`)).join('');
+    }
+    if (!body) {
+      body = `<div class="unreplied-all-clear">No changes since tracking began ✓</div>`;
+    }
+
+    return `<div>
+      <div class="unreplied-app-label">${esc(app.name)}</div>
+      <div class="changes-counts">${chips}</div>
+      ${body}
+    </div>`;
+  }).join('');
+
+  const meta = [
+    lastCrawl ? `Last crawl ${fmtDateTime(lastCrawl)}` : '',
+    since ? `tracking since ${fmtDate(since)}` : '',
+  ].filter(Boolean).join(' · ');
+
+  return `<div class="section-label" style="margin-bottom:14px;">Review changes</div>
+    <div class="changes-panel">
+      <div class="changes-header">
+        <span class="changes-title">New, edited, removed, and reinstated reviews</span>
+        ${meta ? `<span class="changes-meta">${meta}</span>` : ''}
+      </div>
+      ${warning}
+      <div class="changes-grid">${columns}</div>
+    </div>`;
+}
+
 /* ── History table ── */
 function renderHistory(snapshots) {
   if (snapshots.length < 2) return '';
@@ -587,10 +822,10 @@ function renderHistory(snapshots) {
 
   return `
     <div class="history-toggle" id="history-toggle">
-      <span class="chevron" id="history-chevron">▼</span>
+      <span class="chevron collapsed" id="history-chevron">▼</span>
       <span class="section-label">Snapshot history</span>
     </div>
-    <div class="history-table-wrap" id="history-table">
+    <div class="history-table-wrap collapsed" id="history-table">
       <div class="history-scroll">
         <table>
           <thead><tr><th>Date</th>${heads}</tr></thead>
@@ -612,7 +847,7 @@ function renderSyncMeta(snapshots, unreplied) {
 }
 
 /* ── Main render ── */
-function render(data) {
+function render(data, summary) {
   const snapshots = data.snapshots?.snapshots || [];
   const unreplied = data.unreplied || null;
 
@@ -631,6 +866,7 @@ function render(data) {
     ${renderUnreplied(unreplied)}
     <div class="section-label" style="margin-bottom:14px;">App reviews</div>
     <div class="apps-grid">${appsHtml}</div>
+    ${renderChanges(summary)}
     ${renderHistory(snapshots)}
   `;
 
@@ -664,8 +900,22 @@ function loadData() {
     });
 }
 
-loadData()
-  .then(data => render(data))
+// Change-tracking summary. Optional: the dashboard still works if it's missing.
+const SUMMARY_API_URL = 'https://api.github.com/repos/LucasAtSeguno/limelight-web/contents/data/summary.json';
+
+function loadSummary() {
+  return fetch(SUMMARY_API_URL, {
+    headers: {
+      'Accept': 'application/vnd.github.raw+json',
+      'X-GitHub-Api-Version': '2022-11-28',
+    }
+  })
+    .then(r => (r.ok ? r.json() : null))
+    .catch(() => null);
+}
+
+Promise.all([loadData(), loadSummary()])
+  .then(([data, summary]) => render(data, summary))
   .catch(() => {
     // Leave the "no data" state box in place
   });
@@ -695,8 +945,9 @@ async function triggerUpdate() {
     if (result.error) throw new Error(result.error);
 
     // Step 2 — count down then reload with fresh data
-    // Workflow takes ~30s; we wait 45s to ensure GitHub API has the new file
-    const WAIT_SECONDS = 45;
+    // The dashboard data is committed about a minute in; the full review crawl
+    // (Review changes section) takes a few more minutes and shows on a later reload.
+    const WAIT_SECONDS = 75;
     for (let i = WAIT_SECONDS; i > 0; i--) {
       text.textContent = `Updating… reloading in ${i}s`;
       await new Promise(r => setTimeout(r, 1000));
@@ -704,8 +955,8 @@ async function triggerUpdate() {
 
     // Fetch fresh data and re-render
     text.textContent = 'Loading fresh data…';
-    const fresh = await loadData();
-    render(fresh);
+    const [fresh, summary] = await Promise.all([loadData(), loadSummary()]);
+    render(fresh, summary);
 
     spinner.style.display = 'none';
     text.textContent = 'Update complete!';

@@ -304,6 +304,12 @@ function buildSummary(archive, events, now) {
       removed: count('removed'),
       lastCrawl: archive.apps[app.id]?.lastCrawl || null,
       baselineAt: archive.apps[app.id]?.baselineAt || null,
+      currentlyMissing: recs
+        .filter(r => r.status === 'missing')
+        .map(r => ({
+          reviewId: r.id, store: r.store, stars: r.stars, reviewDate: r.date,
+          firstMissingAt: r.firstMissingAt, lastSeen: r.lastSeen, text: (r.text || '').slice(0, 300),
+        })),
       currentlyRemoved: recs
         .filter(r => r.status === 'removed')
         .sort((a, b) => (b.removedAt || '').localeCompare(a.removedAt || ''))
