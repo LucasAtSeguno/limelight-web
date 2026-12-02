@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-01T14:48:02.303Z",
+  "updatedAt": "2026-12-02T16:46:12.611Z",
   "apps": {
     "seguno": {
       "name": "Seguno Email Marketing",
       "active": 740,
-      "missing": 0,
+      "missing": 1,
       "removed": 0,
       "lastCrawl": {
-        "at": "2026-12-01T14:48:02.303Z",
+        "at": "2026-12-02T16:46:12.611Z",
         "total": 740,
         "crawled": 740,
         "pages": 74,
@@ -23,12 +23,12 @@
       "missing": 0,
       "removed": 0,
       "lastCrawl": {
-        "at": "2026-12-01T14:48:02.303Z",
+        "at": "2026-12-02T16:46:12.611Z",
         "total": 282,
-        "crawled": 50,
-        "pages": 5,
-        "complete": false,
-        "note": "Fetch failed at page 6: HTTP 429 for https://apps.shopify.com/bulk-discount-generator/reviews?sort_by=newest&page=6"
+        "crawled": 282,
+        "pages": 29,
+        "complete": true,
+        "note": null
       },
       "baselineAt": "2026-11-30T19:48:07.055Z",
       "currentlyRemoved": []
@@ -39,7 +39,7 @@
       "missing": 0,
       "removed": 0,
       "lastCrawl": {
-        "at": "2026-12-01T14:48:02.303Z",
+        "at": "2026-12-02T16:46:12.611Z",
         "total": 402,
         "crawled": 402,
         "pages": 41,
@@ -50,5 +50,17 @@
       "currentlyRemoved": []
     }
   },
-  "recentEvents": []
+  "recentEvents": [
+    {
+      "at": "2026-12-02T16:46:12.611Z",
+      "app": "seguno",
+      "type": "new",
+      "reviewId": "496519",
+      "store": "Blue Action Tackle",
+      "stars": 5,
+      "reviewDate": "2020-01-15",
+      "text": "Very easy to configure, even for the novice. Templates, custom options and flow are terrific to get up and running quickly and efficiently. Plus, the support is outstanding.",
+      "backdated": true
+    }
+  ]
 }

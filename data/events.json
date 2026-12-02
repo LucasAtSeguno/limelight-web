@@ -2,6 +2,17 @@
   "version": 1,
   "events": [
     {
+      "at": "2026-12-02T16:46:12.611Z",
+      "app": "seguno",
+      "type": "new",
+      "reviewId": "496519",
+      "store": "Blue Action Tackle",
+      "stars": 5,
+      "reviewDate": "2020-01-15",
+      "text": "Very easy to configure, even for the novice. Templates, custom options and flow are terrific to get up and running quickly and efficiently. Plus, the support is outstanding.",
+      "backdated": true
+    },
+    {
       "at": "2026-11-30T19:48:07.055Z",
       "app": "seguno",
       "type": "baseline",
@@ -20,5 +31,5 @@
       "count": 402
     }
   ],
-  "updatedAt": "2026-12-01T14:48:02.303Z"
+  "updatedAt": "2026-12-02T16:46:12.611Z"
 }
