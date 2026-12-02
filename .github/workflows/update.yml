@@ -39,8 +39,9 @@ jobs:
         id: track
         run: node track.js
 
+      # always() is needed so these steps still run when "Run update script" fails
       - name: Commit tracking data
-        if: steps.track.outcome == 'success'
+        if: always() && steps.track.outcome == 'success'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -57,5 +58,5 @@ jobs:
       # Fails the run if any app's crawl was incomplete, so GitHub sends a
       # failed-run email. Runs last so the tracking data is still committed.
       - name: Check crawl completeness
-        if: steps.track.outcome == 'success'
+        if: always() && steps.track.outcome == 'success'
         run: node track.js --check

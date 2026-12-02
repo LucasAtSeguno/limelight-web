@@ -19,12 +19,30 @@ const HEADERS = {
 };
 
 /* ── Fetch helpers ── */
-async function fetchHtml(url) {
-  const res = await fetch(url, { headers: HEADERS });
-  if (!res.ok) throw new Error(`HTTP ${res.status} for ${url}`);
-  const html = await res.text();
-  if (!html || html.length < 500) throw new Error(`Response too short for ${url}`);
-  return html;
+// Shopify rate-limits fast requests (HTTP 429). Back off and honour Retry-After.
+async function fetchHtml(url, attempts = 5) {
+  let lastErr;
+  for (let i = 0; i < attempts; i++) {
+    try {
+      const res = await fetch(url, { headers: HEADERS });
+      if (res.status === 429 || res.status >= 500) {
+        const retryAfter = parseInt(res.headers.get('retry-after'), 10);
+        const waitMs = Number.isFinite(retryAfter) ? retryAfter * 1000 : 15000 * 2 ** i; // 15s, 30s, 60s, 120s
+        lastErr = new Error(`HTTP ${res.status} for ${url}`);
+        console.log(`    ${res.status} — waiting ${Math.round(waitMs / 1000)}s before retry ${i + 1}/${attempts - 1}`);
+        if (i < attempts - 1) await new Promise(r => setTimeout(r, waitMs));
+        continue;
+      }
+      if (!res.ok) throw new Error(`HTTP ${res.status} for ${url}`);
+      const html = await res.text();
+      if (!html || html.length < 500) throw new Error(`Response too short for ${url}`);
+      return html;
+    } catch (e) {
+      lastErr = e;
+      if (i < attempts - 1) await new Promise(r => setTimeout(r, 2000 * (i + 1)));
+    }
+  }
+  throw lastErr;
 }
 
 function splitReviewBlocks(html) {
@@ -142,7 +160,7 @@ async function fetchUnreplied(app) {
       });
     }
 
-    await new Promise(r => setTimeout(r, 150));
+    await new Promise(r => setTimeout(r, 1000));
   }
 
   return unreplied;
@@ -161,11 +179,10 @@ async function fetchAllData() {
   for (const app of APPS) {
     console.log(`Fetching ${app.name}…`);
 
-    // Fetch main page and newest-sorted page in parallel
-    const [mainHtml, newestHtml] = await Promise.all([
-      fetchHtml(app.url),
-      fetchHtml(`${app.url}?sort_by=newest`),
-    ]);
+    // Fetch main page and newest-sorted page one at a time (gentler on rate limits)
+    const mainHtml = await fetchHtml(app.url);
+    await new Promise(r => setTimeout(r, 1000));
+    const newestHtml = await fetchHtml(`${app.url}?sort_by=newest`);
 
     const { rating, total, stars } = parsePage(mainHtml);
     const snippets = parseSnippets(newestHtml);
