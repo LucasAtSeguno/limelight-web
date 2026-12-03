@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-03T12:43:43.226Z",
+  "updatedAt": "2026-12-03T13:29:15.329Z",
   "apps": {
     "seguno": {
       "name": "Seguno Email Marketing",
       "active": 739,
-      "missing": 1,
-      "removed": 1,
+      "missing": 0,
+      "removed": 2,
       "lastCrawl": {
-        "at": "2026-12-03T12:43:43.226Z",
+        "at": "2026-12-03T13:29:15.329Z",
         "total": 739,
         "crawled": 739,
         "pages": 74,
@@ -15,18 +15,17 @@
         "note": null
       },
       "baselineAt": "2026-11-30T19:48:07.055Z",
-      "currentlyMissing": [
+      "currentlyMissing": [],
+      "currentlyRemoved": [
         {
           "reviewId": "1258752",
           "store": "T.H EMPOWERBEAUTY",
           "stars": 5,
           "reviewDate": "2023-12-15",
-          "firstMissingAt": "2026-12-03T12:43:43.226Z",
-          "lastSeen": "2026-12-02T16:46:12.611Z",
-          "text": ""
-        }
-      ],
-      "currentlyRemoved": [
+          "removedAt": "2026-12-03T12:43:43.226Z",
+          "text": "",
+          "url": "https://apps.shopify.com/reviews/1258752"
+        },
         {
           "reviewId": "1382292",
           "store": "Kamatista ",
@@ -41,10 +40,10 @@
     "bulk-discount-generator": {
       "name": "Bulk Discount Code Bot",
       "active": 281,
-      "missing": 1,
-      "removed": 0,
+      "missing": 0,
+      "removed": 1,
       "lastCrawl": {
-        "at": "2026-12-03T12:43:43.226Z",
+        "at": "2026-12-03T13:29:15.329Z",
         "total": 281,
         "crawled": 281,
         "pages": 29,
@@ -52,26 +51,26 @@
         "note": null
       },
       "baselineAt": "2026-11-30T19:48:07.055Z",
-      "currentlyMissing": [
+      "currentlyMissing": [],
+      "currentlyRemoved": [
         {
           "reviewId": "637619",
           "store": "SEED Peoples Market",
           "stars": 5,
           "reviewDate": "2020-10-08",
-          "firstMissingAt": "2026-12-03T12:43:43.226Z",
-          "lastSeen": "2026-12-02T16:46:12.611Z",
-          "text": "I've used this app with many clients and it always does its job! I love it!!! I'd recommend it to everyone!"
+          "removedAt": "2026-12-03T12:43:43.226Z",
+          "text": "I've used this app with many clients and it always does its job! I love it!!! I'd recommend it to everyone!",
+          "url": "https://apps.shopify.com/reviews/637619"
         }
-      ],
-      "currentlyRemoved": []
+      ]
     },
     "canva-connect": {
       "name": "Canva Connect",
       "active": 399,
-      "missing": 3,
-      "removed": 0,
+      "missing": 0,
+      "removed": 3,
       "lastCrawl": {
-        "at": "2026-12-03T12:43:43.226Z",
+        "at": "2026-12-03T13:29:15.329Z",
         "total": 399,
         "crawled": 399,
         "pages": 40,
@@ -79,39 +78,94 @@
         "note": null
       },
       "baselineAt": "2026-11-30T19:48:07.055Z",
-      "currentlyMissing": [
+      "currentlyMissing": [],
+      "currentlyRemoved": [
         {
           "reviewId": "1685239",
           "store": "Jump Theory",
           "stars": 5,
           "reviewDate": "2025-03-04",
-          "firstMissingAt": "2026-12-03T12:43:43.226Z",
-          "lastSeen": "2026-12-02T16:46:12.611Z",
-          "text": "This app is so helpful and makes the imaging process so easy. You don't have to download from Canva, just upload it. You'll have access to all of your designs. Shopify and Canva work together, and it's awesome!"
+          "removedAt": "2026-12-03T12:43:43.226Z",
+          "text": "This app is so helpful and makes the imaging process so easy. You don't have to download from Canva, just upload it. You'll have access to all of your designs. Shopify and Canva work together, and it's awesome!",
+          "url": "https://apps.shopify.com/reviews/1685239"
         },
         {
           "reviewId": "2151437",
           "store": "Ogtsinktown ",
           "stars": 5,
           "reviewDate": "2026-04-06",
-          "firstMissingAt": "2026-12-03T12:43:43.226Z",
-          "lastSeen": "2026-12-02T16:46:12.611Z",
-          "text": "I Canva is great easy to use and everything runs smoothly"
+          "removedAt": "2026-12-03T12:43:43.226Z",
+          "text": "I Canva is great easy to use and everything runs smoothly",
+          "url": "https://apps.shopify.com/reviews/2151437"
         },
         {
           "reviewId": "2322533",
           "store": "Casa Plena",
           "stars": 5,
           "reviewDate": "2026-08-14",
-          "firstMissingAt": "2026-12-03T12:43:43.226Z",
-          "lastSeen": "2026-12-02T16:46:12.611Z",
-          "text": "Es la mejor opción"
+          "removedAt": "2026-12-03T12:43:43.226Z",
+          "text": "Es la mejor opción",
+          "url": "https://apps.shopify.com/reviews/2322533"
         }
-      ],
-      "currentlyRemoved": []
+      ]
     }
   },
   "recentEvents": [
+    {
+      "at": "2026-12-03T13:29:15.329Z",
+      "app": "seguno",
+      "type": "removed",
+      "reviewId": "1258752",
+      "store": "T.H EMPOWERBEAUTY",
+      "stars": 5,
+      "reviewDate": "2023-12-15",
+      "lastSeen": "2026-12-02T16:46:12.611Z",
+      "text": ""
+    },
+    {
+      "at": "2026-12-03T13:29:15.329Z",
+      "app": "bulk-discount-generator",
+      "type": "removed",
+      "reviewId": "637619",
+      "store": "SEED Peoples Market",
+      "stars": 5,
+      "reviewDate": "2020-10-08",
+      "lastSeen": "2026-12-02T16:46:12.611Z",
+      "text": "I've used this app with many clients and it always does its job! I love it!!! I'd recommend it to everyone!"
+    },
+    {
+      "at": "2026-12-03T13:29:15.329Z",
+      "app": "canva-connect",
+      "type": "removed",
+      "reviewId": "1685239",
+      "store": "Jump Theory",
+      "stars": 5,
+      "reviewDate": "2025-03-04",
+      "lastSeen": "2026-12-02T16:46:12.611Z",
+      "text": "This app is so helpful and makes the imaging process so easy. You don't have to download from Canva, just upload it. You'll have access to all of your designs. Shopify and Canva work together, and it's awesome!"
+    },
+    {
+      "at": "2026-12-03T13:29:15.329Z",
+      "app": "canva-connect",
+      "type": "removed",
+      "reviewId": "2151437",
+      "store": "Ogtsinktown ",
+      "stars": 5,
+      "reviewDate": "2026-04-06",
+      "lastSeen": "2026-12-02T16:46:12.611Z",
+      "text": "I Canva is great easy to use and everything runs smoothly"
+    },
+    {
+      "at": "2026-12-03T13:29:15.329Z",
+      "app": "canva-connect",
+      "type": "removed",
+      "reviewId": "2322533",
+      "store": "Casa Plena",
+      "stars": 5,
+      "reviewDate": "2026-08-14",
+      "lastSeen": "2026-12-02T16:46:12.611Z",
+      "text": "Es la mejor opción"
+    },
     {
       "at": "2026-12-03T12:43:43.226Z",
       "app": "seguno",
