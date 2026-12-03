@@ -1,56 +1,128 @@
 {
-  "updatedAt": "2026-12-02T16:46:12.611Z",
+  "updatedAt": "2026-12-03T12:43:43.226Z",
   "apps": {
     "seguno": {
       "name": "Seguno Email Marketing",
-      "active": 740,
+      "active": 739,
       "missing": 1,
-      "removed": 0,
+      "removed": 1,
       "lastCrawl": {
-        "at": "2026-12-02T16:46:12.611Z",
-        "total": 740,
-        "crawled": 740,
+        "at": "2026-12-03T12:43:43.226Z",
+        "total": 739,
+        "crawled": 739,
         "pages": 74,
         "complete": true,
         "note": null
       },
       "baselineAt": "2026-11-30T19:48:07.055Z",
-      "currentlyRemoved": []
+      "currentlyMissing": [
+        {
+          "reviewId": "1258752",
+          "store": "T.H EMPOWERBEAUTY",
+          "stars": 5,
+          "reviewDate": "2023-12-15",
+          "firstMissingAt": "2026-12-03T12:43:43.226Z",
+          "lastSeen": "2026-12-02T16:46:12.611Z",
+          "text": ""
+        }
+      ],
+      "currentlyRemoved": [
+        {
+          "reviewId": "1382292",
+          "store": "Kamatista ",
+          "stars": 5,
+          "reviewDate": "2024-04-21",
+          "removedAt": "2026-12-02T16:46:12.611Z",
+          "text": "Es una buena herramienta para los emprendedores",
+          "url": "https://apps.shopify.com/reviews/1382292"
+        }
+      ]
     },
     "bulk-discount-generator": {
       "name": "Bulk Discount Code Bot",
-      "active": 282,
-      "missing": 0,
+      "active": 281,
+      "missing": 1,
       "removed": 0,
       "lastCrawl": {
-        "at": "2026-12-02T16:46:12.611Z",
-        "total": 282,
-        "crawled": 282,
+        "at": "2026-12-03T12:43:43.226Z",
+        "total": 281,
+        "crawled": 281,
         "pages": 29,
         "complete": true,
         "note": null
       },
       "baselineAt": "2026-11-30T19:48:07.055Z",
+      "currentlyMissing": [
+        {
+          "reviewId": "637619",
+          "store": "SEED Peoples Market",
+          "stars": 5,
+          "reviewDate": "2020-10-08",
+          "firstMissingAt": "2026-12-03T12:43:43.226Z",
+          "lastSeen": "2026-12-02T16:46:12.611Z",
+          "text": "I've used this app with many clients and it always does its job! I love it!!! I'd recommend it to everyone!"
+        }
+      ],
       "currentlyRemoved": []
     },
     "canva-connect": {
       "name": "Canva Connect",
-      "active": 402,
-      "missing": 0,
+      "active": 399,
+      "missing": 3,
       "removed": 0,
       "lastCrawl": {
-        "at": "2026-12-02T16:46:12.611Z",
-        "total": 402,
-        "crawled": 402,
-        "pages": 41,
+        "at": "2026-12-03T12:43:43.226Z",
+        "total": 399,
+        "crawled": 399,
+        "pages": 40,
         "complete": true,
         "note": null
       },
       "baselineAt": "2026-11-30T19:48:07.055Z",
+      "currentlyMissing": [
+        {
+          "reviewId": "1685239",
+          "store": "Jump Theory",
+          "stars": 5,
+          "reviewDate": "2025-03-04",
+          "firstMissingAt": "2026-12-03T12:43:43.226Z",
+          "lastSeen": "2026-12-02T16:46:12.611Z",
+          "text": "This app is so helpful and makes the imaging process so easy. You don't have to download from Canva, just upload it. You'll have access to all of your designs. Shopify and Canva work together, and it's awesome!"
+        },
+        {
+          "reviewId": "2151437",
+          "store": "Ogtsinktown ",
+          "stars": 5,
+          "reviewDate": "2026-04-06",
+          "firstMissingAt": "2026-12-03T12:43:43.226Z",
+          "lastSeen": "2026-12-02T16:46:12.611Z",
+          "text": "I Canva is great easy to use and everything runs smoothly"
+        },
+        {
+          "reviewId": "2322533",
+          "store": "Casa Plena",
+          "stars": 5,
+          "reviewDate": "2026-08-14",
+          "firstMissingAt": "2026-12-03T12:43:43.226Z",
+          "lastSeen": "2026-12-02T16:46:12.611Z",
+          "text": "Es la mejor opción"
+        }
+      ],
       "currentlyRemoved": []
     }
   },
   "recentEvents": [
+    {
+      "at": "2026-12-03T12:43:43.226Z",
+      "app": "seguno",
+      "type": "removed",
+      "reviewId": "1382292",
+      "store": "Kamatista ",
+      "stars": 5,
+      "reviewDate": "2024-04-21",
+      "lastSeen": "2026-12-01T14:48:02.303Z",
+      "text": "Es una buena herramienta para los emprendedores"
+    },
     {
       "at": "2026-12-02T16:46:12.611Z",
       "app": "seguno",
