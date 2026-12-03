@@ -4542,25 +4542,105 @@
             ]
           }
         }
+      },
+      {
+        "date": "2026-12-03",
+        "label": "December 3, 2026",
+        "apps": {
+          "seguno": {
+            "rating": 4.9,
+            "total": 739,
+            "stars": {
+              "1": 14,
+              "2": 4,
+              "3": 13,
+              "4": 37,
+              "5": 671
+            },
+            "snippets": [
+              {
+                "text": "Josh was amazing. He was quick to handle my questions and assist with changes I needed to make. He also managed to navigate a win win for both of our companies. Thank you!",
+                "meta": "Barefoot Pivot · November 27, 2026",
+                "stars": 5
+              },
+              {
+                "text": "Extra helpful that it links to the AI assist on Shopify.",
+                "meta": "myBase Products · November 27, 2026",
+                "stars": 5
+              },
+              {
+                "text": "I have only been using Seguno for a few weeks and I am already so happy with their customer service. They explain everything in a  way I understand and help me run my marketing so that I can run my online business. Super",
+                "meta": "Pastosa Shop Online · November 23, 2026",
+                "stars": 5
+              }
+            ]
+          },
+          "bulk-discount-generator": {
+            "rating": 4.9,
+            "total": 281,
+            "stars": {
+              "1": 4,
+              "2": 0,
+              "3": 2,
+              "4": 9,
+              "5": 266
+            },
+            "snippets": [
+              {
+                "text": "Prompt response and assistance for a resolution",
+                "meta": "Mint Velvet · November 20, 2026",
+                "stars": 5
+              },
+              {
+                "text": "This app is awesome! Straight forward to use, user friendly and works as advertised. Even more importantly, their support is OUTSTANDING. Prompt and super helpful. HIGHLY recommend their solution.",
+                "meta": "Albany Park · November 17, 2026",
+                "stars": 5
+              },
+              {
+                "text": "Works like expected and great customer service!",
+                "meta": "Osaka World · November 17, 2026",
+                "stars": 5
+              }
+            ]
+          },
+          "canva-connect": {
+            "rating": 4.8,
+            "total": 399,
+            "stars": {
+              "1": 5,
+              "2": 2,
+              "3": 3,
+              "4": 9,
+              "5": 380
+            },
+            "snippets": [
+              {
+                "text": "쇼피파이와 캔바 연결시 오류 문제가 가끔 발생함.",
+                "meta": "내 스토어 · November 25, 2026",
+                "stars": 5
+              },
+              {
+                "text": "Easy to use and makes product image updates a breeze",
+                "meta": "Cadieux Interiors · November 20, 2026",
+                "stars": 5
+              },
+              {
+                "text": "This has made our Shopify design workflow much easier. Being able to access product images and videos directly in Canva means we no longer have to keep downloading and re-uploading files. I can quickly create polished vi",
+                "meta": "Tidepoolkids Online · August 25, 2026",
+                "stars": 5
+              }
+            ]
+          }
+        }
       }
     ]
   },
   "unreplied": {
-    "checkedAt": "Dec 2, 2026, 11:45 AM",
+    "checkedAt": "Dec 3, 2026, 7:43 AM",
     "results": {
       "seguno": [],
       "bulk-discount-generator": [],
-      "canva-connect": [
-        {
-          "reviewId": "2322533",
-          "store": "Casa Plena",
-          "date": "August 14, 2026",
-          "stars": 5,
-          "text": "Es la mejor opción",
-          "ratingOnly": false,
-          "url": "https://apps.shopify.com/reviews/2322533"
-        }
-      ]
+      "canva-connect": []
     }
   }
 }
