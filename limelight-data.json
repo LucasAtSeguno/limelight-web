@@ -4695,15 +4695,20 @@
           },
           "canva-connect": {
             "rating": 4.8,
-            "total": 397,
+            "total": 398,
             "stars": {
               "1": 5,
               "2": 2,
               "3": 3,
               "4": 9,
-              "5": 378
+              "5": 379
             },
             "snippets": [
+              {
+                "text": "We were going through the punishing experience of resizing over 2000 stock photos for our shopify site - then we found CANVA CONNECT - game changer !!! Thankyou - so easy to use with great results",
+                "meta": "Art & Co Creatives · December 4, 2026",
+                "stars": 5
+              },
               {
                 "text": "쇼피파이와 캔바 연결시 오류 문제가 가끔 발생함.",
                 "meta": "내 스토어 · November 25, 2026",
@@ -4713,11 +4718,6 @@
                 "text": "Easy to use and makes product image updates a breeze",
                 "meta": "Cadieux Interiors · November 20, 2026",
                 "stars": 5
-              },
-              {
-                "text": "This has made our Shopify design workflow much easier. Being able to access product images and videos directly in Canva means we no longer have to keep downloading and re-uploading files. I can quickly create polished vi",
-                "meta": "Tidepoolkids Online · August 25, 2026",
-                "stars": 5
               }
             ]
           }
@@ -4726,7 +4726,7 @@
     ]
   },
   "unreplied": {
-    "checkedAt": "Dec 4, 2026, 7:43 AM",
+    "checkedAt": "Dec 4, 2026, 2:43 PM",
     "results": {
       "seguno": [
         {
@@ -4749,7 +4749,17 @@
         }
       ],
       "bulk-discount-generator": [],
-      "canva-connect": []
+      "canva-connect": [
+        {
+          "reviewId": "2451490",
+          "store": "Art & Co Creatives",
+          "date": "December 4, 2026",
+          "stars": 5,
+          "text": "We were going through the punishing experience of resizing over 2000 stock photos for our shopify site - then we found CANVA CONNECT - game changer !!! Thankyou - so easy to use with great results",
+          "ratingOnly": false,
+          "url": "https://apps.shopify.com/reviews/2451490"
+        }
+      ]
     }
   }
 }
