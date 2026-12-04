@@ -4632,13 +4632,122 @@
             ]
           }
         }
+      },
+      {
+        "date": "2026-12-04",
+        "label": "December 4, 2026",
+        "apps": {
+          "seguno": {
+            "rating": 4.9,
+            "total": 741,
+            "stars": {
+              "1": 14,
+              "2": 4,
+              "3": 13,
+              "4": 37,
+              "5": 673
+            },
+            "snippets": [
+              {
+                "text": "Have used Seguno Email Marketing for almost 6 years - it works great for my stores needs and the support is always super helpful! :)",
+                "meta": "The Crystal Avenues · December 3, 2026",
+                "stars": 5
+              },
+              {
+                "text": "**Excellent app and outstanding customer support!**",
+                "meta": "JAZZ PELU · December 3, 2026",
+                "stars": 5
+              },
+              {
+                "text": "Josh was amazing. He was quick to handle my questions and assist with changes I needed to make. He also managed to navigate a win win for both of our companies. Thank you!",
+                "meta": "Barefoot Pivot · November 27, 2026",
+                "stars": 5
+              }
+            ]
+          },
+          "bulk-discount-generator": {
+            "rating": 4.9,
+            "total": 282,
+            "stars": {
+              "1": 4,
+              "2": 0,
+              "3": 2,
+              "4": 9,
+              "5": 267
+            },
+            "snippets": [
+              {
+                "text": "Prompt response and assistance for a resolution",
+                "meta": "Mint Velvet · November 20, 2026",
+                "stars": 5
+              },
+              {
+                "text": "This app is awesome! Straight forward to use, user friendly and works as advertised. Even more importantly, their support is OUTSTANDING. Prompt and super helpful. HIGHLY recommend their solution.",
+                "meta": "Albany Park · November 17, 2026",
+                "stars": 5
+              },
+              {
+                "text": "Works like expected and great customer service!",
+                "meta": "Osaka World · November 17, 2026",
+                "stars": 5
+              }
+            ]
+          },
+          "canva-connect": {
+            "rating": 4.8,
+            "total": 397,
+            "stars": {
+              "1": 5,
+              "2": 2,
+              "3": 3,
+              "4": 9,
+              "5": 378
+            },
+            "snippets": [
+              {
+                "text": "쇼피파이와 캔바 연결시 오류 문제가 가끔 발생함.",
+                "meta": "내 스토어 · November 25, 2026",
+                "stars": 5
+              },
+              {
+                "text": "Easy to use and makes product image updates a breeze",
+                "meta": "Cadieux Interiors · November 20, 2026",
+                "stars": 5
+              },
+              {
+                "text": "This has made our Shopify design workflow much easier. Being able to access product images and videos directly in Canva means we no longer have to keep downloading and re-uploading files. I can quickly create polished vi",
+                "meta": "Tidepoolkids Online · August 25, 2026",
+                "stars": 5
+              }
+            ]
+          }
+        }
       }
     ]
   },
   "unreplied": {
-    "checkedAt": "Dec 3, 2026, 8:28 AM",
+    "checkedAt": "Dec 4, 2026, 7:43 AM",
     "results": {
-      "seguno": [],
+      "seguno": [
+        {
+          "reviewId": "2450580",
+          "store": "The Crystal Avenues",
+          "date": "December 3, 2026",
+          "stars": 5,
+          "text": "Have used Seguno Email Marketing for almost 6 years - it works great for my stores needs and the support is always super helpful! :)",
+          "ratingOnly": false,
+          "url": "https://apps.shopify.com/reviews/2450580"
+        },
+        {
+          "reviewId": "2450452",
+          "store": "JAZZ PELU",
+          "date": "December 3, 2026",
+          "stars": 5,
+          "text": "**Excellent app and outstanding customer support!**",
+          "ratingOnly": false,
+          "url": "https://apps.shopify.com/reviews/2450452"
+        }
+      ],
       "bulk-discount-generator": [],
       "canva-connect": []
     }
