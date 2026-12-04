@@ -1,16 +1,16 @@
 {
-  "updatedAt": "2026-12-03T13:29:15.329Z",
+  "updatedAt": "2026-12-04T12:43:48.991Z",
   "apps": {
     "seguno": {
       "name": "Seguno Email Marketing",
-      "active": 739,
+      "active": 741,
       "missing": 0,
       "removed": 2,
       "lastCrawl": {
-        "at": "2026-12-03T13:29:15.329Z",
-        "total": 739,
-        "crawled": 739,
-        "pages": 74,
+        "at": "2026-12-04T12:43:48.991Z",
+        "total": 741,
+        "crawled": 741,
+        "pages": 75,
         "complete": true,
         "note": null
       },
@@ -39,46 +39,55 @@
     },
     "bulk-discount-generator": {
       "name": "Bulk Discount Code Bot",
-      "active": 281,
+      "active": 282,
       "missing": 0,
-      "removed": 1,
+      "removed": 0,
       "lastCrawl": {
-        "at": "2026-12-03T13:29:15.329Z",
-        "total": 281,
-        "crawled": 281,
+        "at": "2026-12-04T12:43:48.991Z",
+        "total": 282,
+        "crawled": 282,
         "pages": 29,
         "complete": true,
         "note": null
       },
       "baselineAt": "2026-11-30T19:48:07.055Z",
       "currentlyMissing": [],
-      "currentlyRemoved": [
-        {
-          "reviewId": "637619",
-          "store": "SEED Peoples Market",
-          "stars": 5,
-          "reviewDate": "2020-10-08",
-          "removedAt": "2026-12-03T12:43:43.226Z",
-          "text": "I've used this app with many clients and it always does its job! I love it!!! I'd recommend it to everyone!",
-          "url": "https://apps.shopify.com/reviews/637619"
-        }
-      ]
+      "currentlyRemoved": []
     },
     "canva-connect": {
       "name": "Canva Connect",
-      "active": 399,
-      "missing": 0,
+      "active": 397,
+      "missing": 2,
       "removed": 3,
       "lastCrawl": {
-        "at": "2026-12-03T13:29:15.329Z",
-        "total": 399,
-        "crawled": 399,
+        "at": "2026-12-04T12:43:48.991Z",
+        "total": 397,
+        "crawled": 397,
         "pages": 40,
         "complete": true,
         "note": null
       },
       "baselineAt": "2026-11-30T19:48:07.055Z",
-      "currentlyMissing": [],
+      "currentlyMissing": [
+        {
+          "reviewId": "1649047",
+          "store": "Keep It Sweet & Sassy Designs ",
+          "stars": 5,
+          "reviewDate": "2025-01-10",
+          "firstMissingAt": "2026-12-04T12:43:48.991Z",
+          "lastSeen": "2026-12-03T13:29:15.329Z",
+          "text": "Simple and very easy to use and it cuts my time in half with updating my website"
+        },
+        {
+          "reviewId": "2297731",
+          "store": "  Shoptonyg.com",
+          "stars": 5,
+          "reviewDate": "2026-07-25",
+          "firstMissingAt": "2026-12-04T12:43:48.991Z",
+          "lastSeen": "2026-12-03T13:29:15.329Z",
+          "text": ""
+        }
+      ],
       "currentlyRemoved": [
         {
           "reviewId": "1685239",
@@ -111,6 +120,38 @@
     }
   },
   "recentEvents": [
+    {
+      "at": "2026-12-04T12:43:48.991Z",
+      "app": "seguno",
+      "type": "new",
+      "reviewId": "2450580",
+      "store": "The Crystal Avenues",
+      "stars": 5,
+      "reviewDate": "2026-12-03",
+      "text": "Have used Seguno Email Marketing for almost 6 years - it works great for my stores needs and the support is always super helpful! :)"
+    },
+    {
+      "at": "2026-12-04T12:43:48.991Z",
+      "app": "seguno",
+      "type": "new",
+      "reviewId": "2450452",
+      "store": "JAZZ PELU",
+      "stars": 5,
+      "reviewDate": "2026-12-03",
+      "text": "**Excellent app and outstanding customer support!**\n\nWe have been using Seguno for our Shopify store, JAZZ PELU, and we are very pleased with the app and its seamless integration with Shopify.\n\nWhat truly makes Seguno stand out is its exceptional customer support. A special thank you to Brian for his professionalism, patience, dedication, and willingness to go the extra mile to help us. He has taken the time to understand our business needs, answer our questions, and provide personalized assistance.\n\nIt is refreshing to find a company that genuinely cares about its customers and their success.\n\nWe highly recommend Seguno to any Shopify merchant looking for a reliable email marketing solution backed by an excellent support team.\n\nThank you, Brian, and the entire Seguno team!\n\n**JAZZ PELU – Spain**"
+    },
+    {
+      "at": "2026-12-04T12:43:48.991Z",
+      "app": "bulk-discount-generator",
+      "type": "reinstated",
+      "reviewId": "637619",
+      "store": "SEED Peoples Market",
+      "stars": 5,
+      "reviewDate": "2020-10-08",
+      "removedAt": "2026-12-03T12:43:43.226Z",
+      "daysRemoved": 1,
+      "text": "I've used this app with many clients and it always does its job! I love it!!! I'd recommend it to everyone!"
+    },
     {
       "at": "2026-12-03T13:29:15.329Z",
       "app": "seguno",

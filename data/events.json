@@ -2,6 +2,38 @@
   "version": 1,
   "events": [
     {
+      "at": "2026-12-04T12:43:48.991Z",
+      "app": "seguno",
+      "type": "new",
+      "reviewId": "2450580",
+      "store": "The Crystal Avenues",
+      "stars": 5,
+      "reviewDate": "2026-12-03",
+      "text": "Have used Seguno Email Marketing for almost 6 years - it works great for my stores needs and the support is always super helpful! :)"
+    },
+    {
+      "at": "2026-12-04T12:43:48.991Z",
+      "app": "seguno",
+      "type": "new",
+      "reviewId": "2450452",
+      "store": "JAZZ PELU",
+      "stars": 5,
+      "reviewDate": "2026-12-03",
+      "text": "**Excellent app and outstanding customer support!**\n\nWe have been using Seguno for our Shopify store, JAZZ PELU, and we are very pleased with the app and its seamless integration with Shopify.\n\nWhat truly makes Seguno stand out is its exceptional customer support. A special thank you to Brian for his professionalism, patience, dedication, and willingness to go the extra mile to help us. He has taken the time to understand our business needs, answer our questions, and provide personalized assistance.\n\nIt is refreshing to find a company that genuinely cares about its customers and their success.\n\nWe highly recommend Seguno to any Shopify merchant looking for a reliable email marketing solution backed by an excellent support team.\n\nThank you, Brian, and the entire Seguno team!\n\n**JAZZ PELU – Spain**"
+    },
+    {
+      "at": "2026-12-04T12:43:48.991Z",
+      "app": "bulk-discount-generator",
+      "type": "reinstated",
+      "reviewId": "637619",
+      "store": "SEED Peoples Market",
+      "stars": 5,
+      "reviewDate": "2020-10-08",
+      "removedAt": "2026-12-03T12:43:43.226Z",
+      "daysRemoved": 1,
+      "text": "I've used this app with many clients and it always does its job! I love it!!! I'd recommend it to everyone!"
+    },
+    {
       "at": "2026-12-03T13:29:15.329Z",
       "app": "seguno",
       "type": "removed",
@@ -97,5 +129,5 @@
       "count": 402
     }
   ],
-  "updatedAt": "2026-12-03T13:29:15.329Z"
+  "updatedAt": "2026-12-04T12:43:48.991Z"
 }
