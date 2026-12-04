@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T12:43:48.991Z",
+  "updatedAt": "2026-12-04T19:44:08.932Z",
   "apps": {
     "seguno": {
       "name": "Seguno Email Marketing",
@@ -7,7 +7,7 @@
       "missing": 0,
       "removed": 2,
       "lastCrawl": {
-        "at": "2026-12-04T12:43:48.991Z",
+        "at": "2026-12-04T19:44:08.932Z",
         "total": 741,
         "crawled": 741,
         "pages": 75,
@@ -43,7 +43,7 @@
       "missing": 0,
       "removed": 0,
       "lastCrawl": {
-        "at": "2026-12-04T12:43:48.991Z",
+        "at": "2026-12-04T19:44:08.932Z",
         "total": 282,
         "crawled": 282,
         "pages": 29,
@@ -56,39 +56,38 @@
     },
     "canva-connect": {
       "name": "Canva Connect",
-      "active": 397,
-      "missing": 2,
-      "removed": 3,
+      "active": 398,
+      "missing": 0,
+      "removed": 5,
       "lastCrawl": {
-        "at": "2026-12-04T12:43:48.991Z",
-        "total": 397,
-        "crawled": 397,
+        "at": "2026-12-04T19:44:08.932Z",
+        "total": 398,
+        "crawled": 398,
         "pages": 40,
         "complete": true,
         "note": null
       },
       "baselineAt": "2026-11-30T19:48:07.055Z",
-      "currentlyMissing": [
+      "currentlyMissing": [],
+      "currentlyRemoved": [
         {
           "reviewId": "1649047",
           "store": "Keep It Sweet & Sassy Designs ",
           "stars": 5,
           "reviewDate": "2025-01-10",
-          "firstMissingAt": "2026-12-04T12:43:48.991Z",
-          "lastSeen": "2026-12-03T13:29:15.329Z",
-          "text": "Simple and very easy to use and it cuts my time in half with updating my website"
+          "removedAt": "2026-12-04T12:43:48.991Z",
+          "text": "Simple and very easy to use and it cuts my time in half with updating my website",
+          "url": "https://apps.shopify.com/reviews/1649047"
         },
         {
           "reviewId": "2297731",
           "store": "  Shoptonyg.com",
           "stars": 5,
           "reviewDate": "2026-07-25",
-          "firstMissingAt": "2026-12-04T12:43:48.991Z",
-          "lastSeen": "2026-12-03T13:29:15.329Z",
-          "text": ""
-        }
-      ],
-      "currentlyRemoved": [
+          "removedAt": "2026-12-04T12:43:48.991Z",
+          "text": "",
+          "url": "https://apps.shopify.com/reviews/2297731"
+        },
         {
           "reviewId": "1685239",
           "store": "Jump Theory",
@@ -120,6 +119,38 @@
     }
   },
   "recentEvents": [
+    {
+      "at": "2026-12-04T19:44:08.932Z",
+      "app": "canva-connect",
+      "type": "new",
+      "reviewId": "2451490",
+      "store": "Art & Co Creatives",
+      "stars": 5,
+      "reviewDate": "2026-12-04",
+      "text": "We were going through the punishing experience of resizing over 2000 stock photos for our shopify site - then we found CANVA CONNECT - game changer !!! Thankyou - so easy to use with great results"
+    },
+    {
+      "at": "2026-12-04T19:44:08.932Z",
+      "app": "canva-connect",
+      "type": "removed",
+      "reviewId": "1649047",
+      "store": "Keep It Sweet & Sassy Designs ",
+      "stars": 5,
+      "reviewDate": "2025-01-10",
+      "lastSeen": "2026-12-03T13:29:15.329Z",
+      "text": "Simple and very easy to use and it cuts my time in half with updating my website"
+    },
+    {
+      "at": "2026-12-04T19:44:08.932Z",
+      "app": "canva-connect",
+      "type": "removed",
+      "reviewId": "2297731",
+      "store": "  Shoptonyg.com",
+      "stars": 5,
+      "reviewDate": "2026-07-25",
+      "lastSeen": "2026-12-03T13:29:15.329Z",
+      "text": ""
+    },
     {
       "at": "2026-12-04T12:43:48.991Z",
       "app": "seguno",
