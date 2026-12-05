@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T12:43:39.643Z",
+  "updatedAt": "2026-12-05T19:15:41.883Z",
   "apps": {
     "seguno": {
       "name": "Seguno Email Marketing",
@@ -7,7 +7,7 @@
       "missing": 0,
       "removed": 2,
       "lastCrawl": {
-        "at": "2026-12-05T12:43:39.643Z",
+        "at": "2026-12-05T19:15:41.883Z",
         "total": 741,
         "crawled": 741,
         "pages": 75,
@@ -43,7 +43,7 @@
       "missing": 0,
       "removed": 0,
       "lastCrawl": {
-        "at": "2026-12-05T12:43:39.643Z",
+        "at": "2026-12-05T19:15:41.883Z",
         "total": 282,
         "crawled": 282,
         "pages": 29,
@@ -57,10 +57,10 @@
     "canva-connect": {
       "name": "Canva Connect",
       "active": 396,
-      "missing": 2,
-      "removed": 5,
+      "missing": 0,
+      "removed": 7,
       "lastCrawl": {
-        "at": "2026-12-05T12:43:39.643Z",
+        "at": "2026-12-05T19:15:41.883Z",
         "total": 396,
         "crawled": 396,
         "pages": 40,
@@ -68,27 +68,26 @@
         "note": null
       },
       "baselineAt": "2026-11-30T19:48:07.055Z",
-      "currentlyMissing": [
+      "currentlyMissing": [],
+      "currentlyRemoved": [
         {
           "reviewId": "1663984",
           "store": "Entrepreneurial Mama",
           "stars": 5,
           "reviewDate": "2025-02-02",
-          "firstMissingAt": "2026-12-05T12:43:39.643Z",
-          "lastSeen": "2026-12-04T19:44:08.932Z",
-          "text": "I have been using both Canva and Shopify for years now and just learned about Canva Connect! This is going to make things so much easier for me."
+          "removedAt": "2026-12-05T12:43:39.643Z",
+          "text": "I have been using both Canva and Shopify for years now and just learned about Canva Connect! This is going to make things so much easier for me.",
+          "url": "https://apps.shopify.com/reviews/1663984"
         },
         {
           "reviewId": "1736841",
           "store": "Peculiar Perfection",
           "stars": 5,
           "reviewDate": "2025-05-20",
-          "firstMissingAt": "2026-12-05T12:43:39.643Z",
-          "lastSeen": "2026-12-04T19:44:08.932Z",
-          "text": "10/10. I knew Canva could do this for Klayvio, but Shopify too??? Now I don't have to constantly delete files from my computer. This is genuis!"
-        }
-      ],
-      "currentlyRemoved": [
+          "removedAt": "2026-12-05T12:43:39.643Z",
+          "text": "10/10. I knew Canva could do this for Klayvio, but Shopify too??? Now I don't have to constantly delete files from my computer. This is genuis!",
+          "url": "https://apps.shopify.com/reviews/1736841"
+        },
         {
           "reviewId": "1649047",
           "store": "Keep It Sweet & Sassy Designs ",
@@ -138,6 +137,28 @@
     }
   },
   "recentEvents": [
+    {
+      "at": "2026-12-05T19:15:41.883Z",
+      "app": "canva-connect",
+      "type": "removed",
+      "reviewId": "1663984",
+      "store": "Entrepreneurial Mama",
+      "stars": 5,
+      "reviewDate": "2025-02-02",
+      "lastSeen": "2026-12-04T19:44:08.932Z",
+      "text": "I have been using both Canva and Shopify for years now and just learned about Canva Connect! This is going to make things so much easier for me."
+    },
+    {
+      "at": "2026-12-05T19:15:41.883Z",
+      "app": "canva-connect",
+      "type": "removed",
+      "reviewId": "1736841",
+      "store": "Peculiar Perfection",
+      "stars": 5,
+      "reviewDate": "2025-05-20",
+      "lastSeen": "2026-12-04T19:44:08.932Z",
+      "text": "10/10. I knew Canva could do this for Klayvio, but Shopify too??? Now I don't have to constantly delete files from my computer. This is genuis!"
+    },
     {
       "at": "2026-12-04T19:44:08.932Z",
       "app": "canva-connect",

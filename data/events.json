@@ -2,6 +2,28 @@
   "version": 1,
   "events": [
     {
+      "at": "2026-12-05T19:15:41.883Z",
+      "app": "canva-connect",
+      "type": "removed",
+      "reviewId": "1663984",
+      "store": "Entrepreneurial Mama",
+      "stars": 5,
+      "reviewDate": "2025-02-02",
+      "lastSeen": "2026-12-04T19:44:08.932Z",
+      "text": "I have been using both Canva and Shopify for years now and just learned about Canva Connect! This is going to make things so much easier for me."
+    },
+    {
+      "at": "2026-12-05T19:15:41.883Z",
+      "app": "canva-connect",
+      "type": "removed",
+      "reviewId": "1736841",
+      "store": "Peculiar Perfection",
+      "stars": 5,
+      "reviewDate": "2025-05-20",
+      "lastSeen": "2026-12-04T19:44:08.932Z",
+      "text": "10/10. I knew Canva could do this for Klayvio, but Shopify too??? Now I don't have to constantly delete files from my computer. This is genuis!"
+    },
+    {
       "at": "2026-12-04T19:44:08.932Z",
       "app": "canva-connect",
       "type": "new",
@@ -161,5 +183,5 @@
       "count": 402
     }
   ],
-  "updatedAt": "2026-12-05T12:43:39.643Z"
+  "updatedAt": "2026-12-05T19:15:41.883Z"
 }
