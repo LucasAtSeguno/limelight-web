@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T12:43:39.937Z",
+  "updatedAt": "2026-12-06T19:17:32.168Z",
   "apps": {
     "seguno": {
       "name": "Seguno Email Marketing",
@@ -7,7 +7,7 @@
       "missing": 0,
       "removed": 2,
       "lastCrawl": {
-        "at": "2026-12-06T12:43:39.937Z",
+        "at": "2026-12-06T19:17:32.168Z",
         "total": 741,
         "crawled": 741,
         "pages": 75,
@@ -43,7 +43,7 @@
       "missing": 0,
       "removed": 0,
       "lastCrawl": {
-        "at": "2026-12-06T12:43:39.937Z",
+        "at": "2026-12-06T19:17:32.168Z",
         "total": 282,
         "crawled": 282,
         "pages": 29,
@@ -56,19 +56,29 @@
     },
     "canva-connect": {
       "name": "Canva Connect",
-      "active": 396,
-      "missing": 0,
+      "active": 395,
+      "missing": 1,
       "removed": 7,
       "lastCrawl": {
-        "at": "2026-12-06T12:43:39.937Z",
-        "total": 396,
-        "crawled": 396,
+        "at": "2026-12-06T19:17:32.168Z",
+        "total": 395,
+        "crawled": 395,
         "pages": 40,
         "complete": true,
         "note": null
       },
       "baselineAt": "2026-11-30T19:48:07.055Z",
-      "currentlyMissing": [],
+      "currentlyMissing": [
+        {
+          "reviewId": "1722455",
+          "store": "DPA",
+          "stars": 5,
+          "reviewDate": "2025-04-29",
+          "firstMissingAt": "2026-12-06T19:17:32.168Z",
+          "lastSeen": "2026-12-06T12:43:39.937Z",
+          "text": "I love Canva Connect, it has made my life as a business owner so much easier!"
+        }
+      ],
       "currentlyRemoved": [
         {
           "reviewId": "1663984",
