@@ -24,11 +24,11 @@ The dashboard also has an **Update** button that triggers the workflow on demand
 | `new` | A review not seen before. `backdated: true` means its date is more than 14 days old, which can indicate a review that was previously hidden |
 | `edited` | The star rating, text, or date changed. `changes` shows before and after |
 | `reply_added` / `reply_removed` / `reply_changed` | Our reply appeared, disappeared, or was replaced |
-| `removed` | The review was missing from 2 complete crawls in a row |
+| `removed` | The review was missing from 2 complete crawls in a row, at least 12 hours apart |
 | `reinstated` | A review previously marked removed is back |
 | `baseline` | The first complete crawl for an app. No other events are logged for that run |
 
-**Guards against false removals:** a crawl only counts as complete when every page loads and the number of reviews found matches the "Reviews (N)" total on the page. Incomplete crawls still log new reviews and edits but never count a review as missing. A review missing from only one complete crawl is marked `missing` and goes back to `active` silently if it reappears.
+**Guards against false removals:** a crawl only counts as complete when every page loads and the number of reviews found matches the "Reviews (N)" total on the page. Incomplete crawls still log new reviews and edits but never count a review as missing. A review that has been missing for less than 12 hours, or from only one complete crawl, is marked `missing` and goes back to `active` silently if it reappears.
 
 **Alerts:** the workflow's last step, **Check crawl completeness**, runs `node track.js --check`. If any app's crawl was incomplete (for example, Shopify rate-limited it), the step fails with an error naming the app and the reason. GitHub then marks the run as failed and emails you. The tracking data is still committed before this step runs.
 

@@ -13,7 +13,8 @@
  *
  * Removal guards:
  *   - A review is only marked removed after it is missing from
- *     MISSES_TO_REMOVE consecutive *complete* crawls.
+ *     MISSES_TO_REMOVE consecutive *complete* crawls, spanning at least
+ *     MIN_MISSING_HOURS (so two runs close together can't confirm a removal).
  *   - A crawl is complete only if every page loaded and the number of unique
  *     reviews found equals the "Reviews (N)" total shown on the page.
  *     Incomplete crawls still record new reviews and edits, but never count
@@ -39,6 +40,7 @@ const FILES = {
 };
 
 const MISSES_TO_REMOVE = 2;   // consecutive complete crawls a review must be missing from
+const MIN_MISSING_HOURS = 12; // ...and it must have been missing for at least this long
 const PAGE_DELAY_MS    = 1000; // pause between page requests (keeps clear of Shopify rate limits)
 const APP_DELAY_MS     = 10000; // pause between apps
 const MAX_PAGES        = 300; // safety cap per app
@@ -267,7 +269,8 @@ function applyCrawl(archive, app, crawl, now) {
       if (rec.app !== app.id || rec.status === 'removed' || crawl.reviews.has(rec.id)) continue;
       rec.missCount = (rec.missCount || 0) + 1;
       if (!rec.firstMissingAt) rec.firstMissingAt = now;
-      if (rec.missCount >= MISSES_TO_REMOVE) {
+      const hoursMissing = (new Date(now) - new Date(rec.firstMissingAt)) / 3600000;
+      if (rec.missCount >= MISSES_TO_REMOVE && hoursMissing >= MIN_MISSING_HOURS) {
         rec.status = 'removed';
         rec.removedAt = rec.firstMissingAt;
         ev('removed', rec, { lastSeen: rec.lastSeen, text: rec.text });
