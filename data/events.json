@@ -2,6 +2,28 @@
   "version": 1,
   "events": [
     {
+      "at": "2026-12-08T12:43:44.196Z",
+      "app": "canva-connect",
+      "type": "new",
+      "reviewId": "1715028",
+      "store": "Karamel Hunnie Krafts ",
+      "stars": 4,
+      "reviewDate": "2025-04-17",
+      "text": "Wow, I was very surprised with the fact that I am able to connect with Canva what a great idea. I really do love Shopify for all that they offer. This was really easy and simple to connect, so far everything is working just like it shows in the videos provided to help you visually connect with step-by-step instructions on how to use this app. Just wow, I'm impressed.",
+      "backdated": true
+    },
+    {
+      "at": "2026-12-08T12:43:44.196Z",
+      "app": "canva-connect",
+      "type": "removed",
+      "reviewId": "1910817",
+      "store": "Optimistic Attitude",
+      "stars": 5,
+      "reviewDate": "2025-10-09",
+      "lastSeen": "2026-12-07T12:43:45.573Z",
+      "text": ""
+    },
+    {
       "at": "2026-12-05T19:15:41.883Z",
       "app": "canva-connect",
       "type": "removed",
@@ -183,5 +205,5 @@
       "count": 402
     }
   ],
-  "updatedAt": "2026-12-08T00:32:49.284Z"
+  "updatedAt": "2026-12-08T12:43:44.196Z"
 }
