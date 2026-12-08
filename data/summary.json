@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T12:43:44.196Z",
+  "updatedAt": "2026-12-08T22:25:48.492Z",
   "apps": {
     "seguno": {
       "name": "Seguno Email Marketing",
@@ -7,7 +7,7 @@
       "missing": 0,
       "removed": 2,
       "lastCrawl": {
-        "at": "2026-12-08T12:43:44.196Z",
+        "at": "2026-12-08T22:25:48.492Z",
         "total": 741,
         "crawled": 741,
         "pages": 75,
@@ -43,7 +43,7 @@
       "missing": 0,
       "removed": 0,
       "lastCrawl": {
-        "at": "2026-12-08T12:43:44.196Z",
+        "at": "2026-12-08T22:25:48.492Z",
         "total": 282,
         "crawled": 282,
         "pages": 29,
@@ -60,7 +60,7 @@
       "missing": 1,
       "removed": 8,
       "lastCrawl": {
-        "at": "2026-12-08T12:43:44.196Z",
+        "at": "2026-12-08T22:25:48.492Z",
         "total": 395,
         "crawled": 395,
         "pages": 40,
@@ -156,6 +156,36 @@
     }
   },
   "recentEvents": [
+    {
+      "at": "2026-12-08T22:25:48.492Z",
+      "app": "seguno",
+      "type": "reply_added",
+      "reviewId": "2450580",
+      "store": "The Crystal Avenues",
+      "stars": 5,
+      "reviewDate": "2026-12-03",
+      "replyDate": "2026-12-08"
+    },
+    {
+      "at": "2026-12-08T22:25:48.492Z",
+      "app": "seguno",
+      "type": "reply_added",
+      "reviewId": "2450452",
+      "store": "JAZZ PELU",
+      "stars": 5,
+      "reviewDate": "2026-12-03",
+      "replyDate": "2026-12-08"
+    },
+    {
+      "at": "2026-12-08T22:25:48.492Z",
+      "app": "canva-connect",
+      "type": "reply_added",
+      "reviewId": "2451490",
+      "store": "Art & Co Creatives",
+      "stars": 5,
+      "reviewDate": "2026-12-04",
+      "replyDate": "2026-12-08"
+    },
     {
       "at": "2026-12-08T12:43:44.196Z",
       "app": "canva-connect",

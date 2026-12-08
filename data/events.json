@@ -2,6 +2,36 @@
   "version": 1,
   "events": [
     {
+      "at": "2026-12-08T22:25:48.492Z",
+      "app": "seguno",
+      "type": "reply_added",
+      "reviewId": "2450580",
+      "store": "The Crystal Avenues",
+      "stars": 5,
+      "reviewDate": "2026-12-03",
+      "replyDate": "2026-12-08"
+    },
+    {
+      "at": "2026-12-08T22:25:48.492Z",
+      "app": "seguno",
+      "type": "reply_added",
+      "reviewId": "2450452",
+      "store": "JAZZ PELU",
+      "stars": 5,
+      "reviewDate": "2026-12-03",
+      "replyDate": "2026-12-08"
+    },
+    {
+      "at": "2026-12-08T22:25:48.492Z",
+      "app": "canva-connect",
+      "type": "reply_added",
+      "reviewId": "2451490",
+      "store": "Art & Co Creatives",
+      "stars": 5,
+      "reviewDate": "2026-12-04",
+      "replyDate": "2026-12-08"
+    },
+    {
       "at": "2026-12-08T12:43:44.196Z",
       "app": "canva-connect",
       "type": "new",
@@ -205,5 +235,5 @@
       "count": 402
     }
   ],
-  "updatedAt": "2026-12-08T12:43:44.196Z"
+  "updatedAt": "2026-12-08T22:25:48.492Z"
 }
