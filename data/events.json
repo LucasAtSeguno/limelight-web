@@ -2,6 +2,28 @@
   "version": 1,
   "events": [
     {
+      "at": "2026-12-09T12:43:49.460Z",
+      "app": "seguno",
+      "type": "new",
+      "reviewId": "864838",
+      "store": "Zion Roar ",
+      "stars": 5,
+      "reviewDate": "2022-03-15",
+      "text": "Great customer service. I sent my first email campaign with it. Once I figured out how to set it up I was good.",
+      "backdated": true
+    },
+    {
+      "at": "2026-12-09T12:43:49.460Z",
+      "app": "canva-connect",
+      "type": "removed",
+      "reviewId": "1647267",
+      "store": "IAMROYLT",
+      "stars": 5,
+      "reviewDate": "2025-01-07",
+      "lastSeen": "2026-12-08T00:32:49.284Z",
+      "text": ""
+    },
+    {
       "at": "2026-12-08T22:25:48.492Z",
       "app": "seguno",
       "type": "reply_added",
@@ -235,5 +257,5 @@
       "count": 402
     }
   ],
-  "updatedAt": "2026-12-08T22:25:48.492Z"
+  "updatedAt": "2026-12-09T12:43:49.460Z"
 }

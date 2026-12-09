@@ -1,15 +1,15 @@
 {
-  "updatedAt": "2026-12-08T22:25:48.492Z",
+  "updatedAt": "2026-12-09T12:43:49.460Z",
   "apps": {
     "seguno": {
       "name": "Seguno Email Marketing",
-      "active": 741,
+      "active": 742,
       "missing": 0,
       "removed": 2,
       "lastCrawl": {
-        "at": "2026-12-08T22:25:48.492Z",
-        "total": 741,
-        "crawled": 741,
+        "at": "2026-12-09T12:43:49.460Z",
+        "total": 742,
+        "crawled": 742,
         "pages": 75,
         "complete": true,
         "note": null
@@ -43,7 +43,7 @@
       "missing": 0,
       "removed": 0,
       "lastCrawl": {
-        "at": "2026-12-08T22:25:48.492Z",
+        "at": "2026-12-09T12:43:49.460Z",
         "total": 282,
         "crawled": 282,
         "pages": 29,
@@ -57,10 +57,10 @@
     "canva-connect": {
       "name": "Canva Connect",
       "active": 395,
-      "missing": 1,
-      "removed": 8,
+      "missing": 0,
+      "removed": 9,
       "lastCrawl": {
-        "at": "2026-12-08T22:25:48.492Z",
+        "at": "2026-12-09T12:43:49.460Z",
         "total": 395,
         "crawled": 395,
         "pages": 40,
@@ -68,18 +68,17 @@
         "note": null
       },
       "baselineAt": "2026-11-30T19:48:07.055Z",
-      "currentlyMissing": [
+      "currentlyMissing": [],
+      "currentlyRemoved": [
         {
           "reviewId": "1647267",
           "store": "IAMROYLT",
           "stars": 5,
           "reviewDate": "2025-01-07",
-          "firstMissingAt": "2026-12-08T12:43:44.196Z",
-          "lastSeen": "2026-12-08T00:32:49.284Z",
-          "text": ""
-        }
-      ],
-      "currentlyRemoved": [
+          "removedAt": "2026-12-08T12:43:44.196Z",
+          "text": "",
+          "url": "https://apps.shopify.com/reviews/1647267"
+        },
         {
           "reviewId": "1910817",
           "store": "Optimistic Attitude",
@@ -156,6 +155,28 @@
     }
   },
   "recentEvents": [
+    {
+      "at": "2026-12-09T12:43:49.460Z",
+      "app": "seguno",
+      "type": "new",
+      "reviewId": "864838",
+      "store": "Zion Roar ",
+      "stars": 5,
+      "reviewDate": "2022-03-15",
+      "text": "Great customer service. I sent my first email campaign with it. Once I figured out how to set it up I was good.",
+      "backdated": true
+    },
+    {
+      "at": "2026-12-09T12:43:49.460Z",
+      "app": "canva-connect",
+      "type": "removed",
+      "reviewId": "1647267",
+      "store": "IAMROYLT",
+      "stars": 5,
+      "reviewDate": "2025-01-07",
+      "lastSeen": "2026-12-08T00:32:49.284Z",
+      "text": ""
+    },
     {
       "at": "2026-12-08T22:25:48.492Z",
       "app": "seguno",
