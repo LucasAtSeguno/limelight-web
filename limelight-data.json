@@ -5179,13 +5179,13 @@
         "apps": {
           "seguno": {
             "rating": 4.9,
-            "total": 745,
+            "total": 744,
             "stars": {
               "1": 14,
               "2": 4,
               "3": 13,
               "4": 37,
-              "5": 677
+              "5": 676
             },
             "snippets": [
               {
@@ -5235,12 +5235,12 @@
           },
           "canva-connect": {
             "rating": 4.8,
-            "total": 395,
+            "total": 396,
             "stars": {
               "1": 5,
               "2": 2,
               "3": 3,
-              "4": 10,
+              "4": 11,
               "5": 375
             },
             "snippets": [
@@ -5266,7 +5266,7 @@
     ]
   },
   "unreplied": {
-    "checkedAt": "Dec 9, 2026, 8:31 PM",
+    "checkedAt": "Dec 10, 2026, 7:43 AM",
     "results": {
       "seguno": [
         {
@@ -5280,7 +5280,17 @@
         }
       ],
       "bulk-discount-generator": [],
-      "canva-connect": []
+      "canva-connect": [
+        {
+          "reviewId": "2344802",
+          "store": "VYROFIT",
+          "date": "September 1, 2026",
+          "stars": 4,
+          "text": "",
+          "ratingOnly": true,
+          "url": "https://apps.shopify.com/reviews/2344802"
+        }
+      ]
     }
   }
 }
