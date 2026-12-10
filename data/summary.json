@@ -1,15 +1,15 @@
 {
-  "updatedAt": "2026-12-09T12:43:49.460Z",
+  "updatedAt": "2026-12-10T01:32:17.219Z",
   "apps": {
     "seguno": {
       "name": "Seguno Email Marketing",
-      "active": 742,
+      "active": 745,
       "missing": 0,
       "removed": 2,
       "lastCrawl": {
-        "at": "2026-12-09T12:43:49.460Z",
-        "total": 742,
-        "crawled": 742,
+        "at": "2026-12-10T01:32:17.219Z",
+        "total": 745,
+        "crawled": 745,
         "pages": 75,
         "complete": true,
         "note": null
@@ -43,7 +43,7 @@
       "missing": 0,
       "removed": 0,
       "lastCrawl": {
-        "at": "2026-12-09T12:43:49.460Z",
+        "at": "2026-12-10T01:32:17.219Z",
         "total": 282,
         "crawled": 282,
         "pages": 29,
@@ -60,7 +60,7 @@
       "missing": 0,
       "removed": 9,
       "lastCrawl": {
-        "at": "2026-12-09T12:43:49.460Z",
+        "at": "2026-12-10T01:32:17.219Z",
         "total": 395,
         "crawled": 395,
         "pages": 40,
@@ -155,6 +155,38 @@
     }
   },
   "recentEvents": [
+    {
+      "at": "2026-12-10T01:32:17.219Z",
+      "app": "seguno",
+      "type": "new",
+      "reviewId": "2456701",
+      "store": "Whiskey Tribe",
+      "stars": 5,
+      "reviewDate": "2026-12-09",
+      "text": "Josh helped me set up a customized email with code for our special fundraiser Shopify sale. Everything went great, highly recommend."
+    },
+    {
+      "at": "2026-12-10T01:32:17.219Z",
+      "app": "seguno",
+      "type": "new",
+      "reviewId": "1248132",
+      "store": "BLOOM with BB",
+      "stars": 5,
+      "reviewDate": "2023-12-04",
+      "text": "Seguno have been great in allowing me to keep my plan at the original price as I am still growing my email and to show their support as a result they have kept the cost of the service as is! Reach out to them for support if you can not accomodate the new higher cost- it worked for me!",
+      "backdated": true
+    },
+    {
+      "at": "2026-12-10T01:32:17.219Z",
+      "app": "seguno",
+      "type": "new",
+      "reviewId": "466009",
+      "store": "Agritell.com",
+      "stars": 5,
+      "reviewDate": "2019-10-26",
+      "text": "Very useful and easy to upload banner and all other collections. I didn't believed earlier that email marketing and making newsletter is too easy to handle. Without technical knowledge i made everything quickly. Finally, what i noticed that the delivery ratio is too good. Overall experience is excellent app for shopify.",
+      "backdated": true
+    },
     {
       "at": "2026-12-09T12:43:49.460Z",
       "app": "seguno",
