@@ -2,6 +2,17 @@
   "version": 1,
   "events": [
     {
+      "at": "2026-12-10T12:43:46.737Z",
+      "app": "canva-connect",
+      "type": "new",
+      "reviewId": "2344802",
+      "store": "VYROFIT",
+      "stars": 4,
+      "reviewDate": "2026-09-01",
+      "text": "",
+      "backdated": true
+    },
+    {
       "at": "2026-12-10T01:32:17.219Z",
       "app": "seguno",
       "type": "new",
@@ -289,5 +300,5 @@
       "count": 402
     }
   ],
-  "updatedAt": "2026-12-10T01:32:17.219Z"
+  "updatedAt": "2026-12-10T12:43:46.737Z"
 }
