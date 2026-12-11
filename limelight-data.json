@@ -5262,11 +5262,101 @@
             ]
           }
         }
+      },
+      {
+        "date": "2026-12-11",
+        "label": "December 11, 2026",
+        "apps": {
+          "seguno": {
+            "rating": 4.9,
+            "total": 745,
+            "stars": {
+              "1": 14,
+              "2": 4,
+              "3": 13,
+              "4": 37,
+              "5": 677
+            },
+            "snippets": [
+              {
+                "text": "Josh helped me set up a customized email with code for our special fundraiser Shopify sale. Everything went great, highly recommend.",
+                "meta": "Whiskey Tribe · December 9, 2026",
+                "stars": 5
+              },
+              {
+                "text": "Have used Seguno Email Marketing for almost 6 years - it works great for my stores needs and the support is always super helpful! :)",
+                "meta": "The Crystal Avenues · December 3, 2026",
+                "stars": 5
+              },
+              {
+                "text": "**Excellent app and outstanding customer support!**",
+                "meta": "JAZZ PELU · December 3, 2026",
+                "stars": 5
+              }
+            ]
+          },
+          "bulk-discount-generator": {
+            "rating": 4.9,
+            "total": 282,
+            "stars": {
+              "1": 4,
+              "2": 0,
+              "3": 2,
+              "4": 9,
+              "5": 267
+            },
+            "snippets": [
+              {
+                "text": "Prompt response and assistance for a resolution",
+                "meta": "Mint Velvet · November 20, 2026",
+                "stars": 5
+              },
+              {
+                "text": "This app is awesome! Straight forward to use, user friendly and works as advertised. Even more importantly, their support is OUTSTANDING. Prompt and super helpful. HIGHLY recommend their solution.",
+                "meta": "Albany Park · November 17, 2026",
+                "stars": 5
+              },
+              {
+                "text": "Works like expected and great customer service!",
+                "meta": "Osaka World · November 17, 2026",
+                "stars": 5
+              }
+            ]
+          },
+          "canva-connect": {
+            "rating": 4.8,
+            "total": 396,
+            "stars": {
+              "1": 5,
+              "2": 2,
+              "3": 3,
+              "4": 11,
+              "5": 375
+            },
+            "snippets": [
+              {
+                "text": "We were going through the punishing experience of resizing over 2000 stock photos for our shopify site - then we found CANVA CONNECT - game changer !!! Thankyou - so easy to use with great results",
+                "meta": "Art & Co Creatives · December 4, 2026",
+                "stars": 5
+              },
+              {
+                "text": "쇼피파이와 캔바 연결시 오류 문제가 가끔 발생함.",
+                "meta": "내 스토어 · November 25, 2026",
+                "stars": 5
+              },
+              {
+                "text": "Easy to use and makes product image updates a breeze",
+                "meta": "Cadieux Interiors · November 20, 2026",
+                "stars": 5
+              }
+            ]
+          }
+        }
       }
     ]
   },
   "unreplied": {
-    "checkedAt": "Dec 10, 2026, 7:43 AM",
+    "checkedAt": "Dec 10, 2026, 11:25 PM",
     "results": {
       "seguno": [
         {
