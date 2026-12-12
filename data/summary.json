@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T12:43:40.873Z",
+  "updatedAt": "2026-12-12T04:14:03.607Z",
   "apps": {
     "seguno": {
       "name": "Seguno Email Marketing",
@@ -7,7 +7,7 @@
       "missing": 0,
       "removed": 2,
       "lastCrawl": {
-        "at": "2026-12-11T12:43:40.873Z",
+        "at": "2026-12-12T04:14:03.607Z",
         "total": 745,
         "crawled": 745,
         "pages": 75,
@@ -43,7 +43,7 @@
       "missing": 0,
       "removed": 0,
       "lastCrawl": {
-        "at": "2026-12-11T12:43:40.873Z",
+        "at": "2026-12-12T04:14:03.607Z",
         "total": 282,
         "crawled": 282,
         "pages": 29,
@@ -60,7 +60,7 @@
       "missing": 0,
       "removed": 9,
       "lastCrawl": {
-        "at": "2026-12-11T12:43:40.873Z",
+        "at": "2026-12-12T04:14:03.607Z",
         "total": 396,
         "crawled": 396,
         "pages": 40,
