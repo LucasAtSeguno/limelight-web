@@ -2,6 +2,16 @@
   "version": 1,
   "events": [
     {
+      "at": "2026-12-13T02:57:06.341Z",
+      "app": "bulk-discount-generator",
+      "type": "new",
+      "reviewId": "2459722",
+      "store": "HÄRTER Verlag",
+      "stars": 5,
+      "reviewDate": "2026-12-12",
+      "text": "Super praktische App, die uns bei unseren Marketingaktionen jede Menge Zeit spart! Individuelle Rabattcodes lassen sich super schnell und unkompliziert erstellen.\n\nAbsolut empfehlenswert!"
+    },
+    {
       "at": "2026-12-10T12:43:46.737Z",
       "app": "canva-connect",
       "type": "new",
@@ -300,5 +310,5 @@
       "count": 402
     }
   ],
-  "updatedAt": "2026-12-12T12:43:42.166Z"
+  "updatedAt": "2026-12-13T02:57:06.341Z"
 }

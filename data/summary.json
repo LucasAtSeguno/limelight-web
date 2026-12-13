@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T12:43:42.166Z",
+  "updatedAt": "2026-12-13T02:57:06.341Z",
   "apps": {
     "seguno": {
       "name": "Seguno Email Marketing",
@@ -7,7 +7,7 @@
       "missing": 0,
       "removed": 2,
       "lastCrawl": {
-        "at": "2026-12-12T12:43:42.166Z",
+        "at": "2026-12-13T02:57:06.341Z",
         "total": 745,
         "crawled": 745,
         "pages": 75,
@@ -39,13 +39,13 @@
     },
     "bulk-discount-generator": {
       "name": "Bulk Discount Code Bot",
-      "active": 282,
+      "active": 283,
       "missing": 0,
       "removed": 0,
       "lastCrawl": {
-        "at": "2026-12-12T12:43:42.166Z",
-        "total": 282,
-        "crawled": 282,
+        "at": "2026-12-13T02:57:06.341Z",
+        "total": 283,
+        "crawled": 283,
         "pages": 29,
         "complete": true,
         "note": null
@@ -60,7 +60,7 @@
       "missing": 0,
       "removed": 9,
       "lastCrawl": {
-        "at": "2026-12-12T12:43:42.166Z",
+        "at": "2026-12-13T02:57:06.341Z",
         "total": 396,
         "crawled": 396,
         "pages": 40,
@@ -155,6 +155,16 @@
     }
   },
   "recentEvents": [
+    {
+      "at": "2026-12-13T02:57:06.341Z",
+      "app": "bulk-discount-generator",
+      "type": "new",
+      "reviewId": "2459722",
+      "store": "HÄRTER Verlag",
+      "stars": 5,
+      "reviewDate": "2026-12-12",
+      "text": "Super praktische App, die uns bei unseren Marketingaktionen jede Menge Zeit spart! Individuelle Rabattcodes lassen sich super schnell und unkompliziert erstellen.\n\nAbsolut empfehlenswert!"
+    },
     {
       "at": "2026-12-10T12:43:46.737Z",
       "app": "canva-connect",
