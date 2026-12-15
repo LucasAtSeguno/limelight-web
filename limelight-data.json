@@ -5629,13 +5629,13 @@
         "apps": {
           "seguno": {
             "rating": 4.9,
-            "total": 745,
+            "total": 744,
             "stars": {
               "1": 14,
               "2": 4,
               "3": 13,
               "4": 37,
-              "5": 677
+              "5": 676
             },
             "snippets": [
               {
@@ -5716,7 +5716,7 @@
     ]
   },
   "unreplied": {
-    "checkedAt": "Dec 15, 2026, 3:41 AM",
+    "checkedAt": "Dec 15, 2026, 7:43 AM",
     "results": {
       "seguno": [
         {
