@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T12:43:50.257Z",
+  "updatedAt": "2026-12-15T08:41:29.904Z",
   "apps": {
     "seguno": {
       "name": "Seguno Email Marketing",
@@ -7,7 +7,7 @@
       "missing": 0,
       "removed": 2,
       "lastCrawl": {
-        "at": "2026-12-14T12:43:50.257Z",
+        "at": "2026-12-15T08:41:29.904Z",
         "total": 745,
         "crawled": 745,
         "pages": 75,
@@ -39,41 +39,14 @@
     },
     "bulk-discount-generator": {
       "name": "Bulk Discount Code Bot",
-      "active": 282,
-      "missing": 1,
-      "removed": 0,
-      "lastCrawl": {
-        "at": "2026-12-14T12:43:50.257Z",
-        "total": 282,
-        "crawled": 282,
-        "pages": 29,
-        "complete": true,
-        "note": null
-      },
-      "baselineAt": "2026-11-30T19:48:07.055Z",
-      "currentlyMissing": [
-        {
-          "reviewId": "447455",
-          "store": "Click Books",
-          "stars": 5,
-          "reviewDate": "2019-09-08",
-          "firstMissingAt": "2026-12-14T12:43:50.257Z",
-          "lastSeen": "2026-12-14T02:30:31.411Z",
-          "text": "Amazing app! Makes everything easier specially for our loyalty program. Just type in the discount details and it takes care of everything for you."
-        }
-      ],
-      "currentlyRemoved": []
-    },
-    "canva-connect": {
-      "name": "Canva Connect",
-      "active": 396,
+      "active": 283,
       "missing": 0,
-      "removed": 9,
+      "removed": 1,
       "lastCrawl": {
-        "at": "2026-12-14T12:43:50.257Z",
-        "total": 396,
-        "crawled": 396,
-        "pages": 40,
+        "at": "2026-12-15T08:41:29.904Z",
+        "total": 283,
+        "crawled": 283,
+        "pages": 29,
         "complete": true,
         "note": null
       },
@@ -81,14 +54,32 @@
       "currentlyMissing": [],
       "currentlyRemoved": [
         {
-          "reviewId": "1647267",
-          "store": "IAMROYLT",
+          "reviewId": "447455",
+          "store": "Click Books",
           "stars": 5,
-          "reviewDate": "2025-01-07",
-          "removedAt": "2026-12-08T12:43:44.196Z",
-          "text": "",
-          "url": "https://apps.shopify.com/reviews/1647267"
-        },
+          "reviewDate": "2019-09-08",
+          "removedAt": "2026-12-14T12:43:50.257Z",
+          "text": "Amazing app! Makes everything easier specially for our loyalty program. Just type in the discount details and it takes care of everything for you.",
+          "url": "https://apps.shopify.com/reviews/447455"
+        }
+      ]
+    },
+    "canva-connect": {
+      "name": "Canva Connect",
+      "active": 398,
+      "missing": 0,
+      "removed": 7,
+      "lastCrawl": {
+        "at": "2026-12-15T08:41:29.904Z",
+        "total": 398,
+        "crawled": 398,
+        "pages": 40,
+        "complete": true,
+        "note": null
+      },
+      "baselineAt": "2026-11-30T19:48:07.055Z",
+      "currentlyMissing": [],
+      "currentlyRemoved": [
         {
           "reviewId": "1910817",
           "store": "Optimistic Attitude",
@@ -144,15 +135,6 @@
           "url": "https://apps.shopify.com/reviews/1685239"
         },
         {
-          "reviewId": "2151437",
-          "store": "Ogtsinktown ",
-          "stars": 5,
-          "reviewDate": "2026-04-06",
-          "removedAt": "2026-12-03T12:43:43.226Z",
-          "text": "I Canva is great easy to use and everything runs smoothly",
-          "url": "https://apps.shopify.com/reviews/2151437"
-        },
-        {
           "reviewId": "2322533",
           "store": "Casa Plena",
           "stars": 5,
@@ -165,6 +147,51 @@
     }
   },
   "recentEvents": [
+    {
+      "at": "2026-12-15T08:41:29.904Z",
+      "app": "bulk-discount-generator",
+      "type": "new",
+      "reviewId": "2461572",
+      "store": "SMEG USA",
+      "stars": 5,
+      "reviewDate": "2026-12-14",
+      "text": "Works as described. Really does save a lot of time."
+    },
+    {
+      "at": "2026-12-15T08:41:29.904Z",
+      "app": "bulk-discount-generator",
+      "type": "removed",
+      "reviewId": "447455",
+      "store": "Click Books",
+      "stars": 5,
+      "reviewDate": "2019-09-08",
+      "lastSeen": "2026-12-14T02:30:31.411Z",
+      "text": "Amazing app! Makes everything easier specially for our loyalty program. Just type in the discount details and it takes care of everything for you."
+    },
+    {
+      "at": "2026-12-15T08:41:29.904Z",
+      "app": "canva-connect",
+      "type": "reinstated",
+      "reviewId": "2151437",
+      "store": "Ogtsinktown ",
+      "stars": 5,
+      "reviewDate": "2026-04-06",
+      "removedAt": "2026-12-03T12:43:43.226Z",
+      "daysRemoved": 12,
+      "text": "I Canva is great easy to use and everything runs smoothly"
+    },
+    {
+      "at": "2026-12-15T08:41:29.904Z",
+      "app": "canva-connect",
+      "type": "reinstated",
+      "reviewId": "1647267",
+      "store": "IAMROYLT",
+      "stars": 5,
+      "reviewDate": "2025-01-07",
+      "removedAt": "2026-12-08T12:43:44.196Z",
+      "daysRemoved": 7,
+      "text": ""
+    },
     {
       "at": "2026-12-13T02:57:06.341Z",
       "app": "bulk-discount-generator",
