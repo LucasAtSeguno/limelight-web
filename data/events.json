@@ -2,6 +2,57 @@
   "version": 1,
   "events": [
     {
+      "at": "2026-12-16T05:03:28.324Z",
+      "app": "seguno",
+      "type": "reply_added",
+      "reviewId": "2456701",
+      "store": "Whiskey Tribe",
+      "stars": 5,
+      "reviewDate": "2026-12-09",
+      "replyDate": "2026-12-15"
+    },
+    {
+      "at": "2026-12-16T05:03:28.324Z",
+      "app": "seguno",
+      "type": "removed",
+      "reviewId": "420558",
+      "store": "First Blush Co.",
+      "stars": 5,
+      "reviewDate": "2019-06-30",
+      "lastSeen": "2026-12-15T08:41:29.904Z",
+      "text": "It's a very easy app to use. Everything that you could possibly need for email marketing is in this app. Oh, and support is excellent"
+    },
+    {
+      "at": "2026-12-16T05:03:28.324Z",
+      "app": "bulk-discount-generator",
+      "type": "reply_added",
+      "reviewId": "2461572",
+      "store": "SMEG USA",
+      "stars": 5,
+      "reviewDate": "2026-12-14",
+      "replyDate": "2026-12-15"
+    },
+    {
+      "at": "2026-12-16T05:03:28.324Z",
+      "app": "bulk-discount-generator",
+      "type": "reply_added",
+      "reviewId": "2459722",
+      "store": "HÄRTER Verlag",
+      "stars": 5,
+      "reviewDate": "2026-12-12",
+      "replyDate": "2026-12-15"
+    },
+    {
+      "at": "2026-12-16T05:03:28.324Z",
+      "app": "canva-connect",
+      "type": "reply_added",
+      "reviewId": "2344802",
+      "store": "VYROFIT",
+      "stars": 4,
+      "reviewDate": "2026-09-01",
+      "replyDate": "2026-12-15"
+    },
+    {
       "at": "2026-12-15T08:41:29.904Z",
       "app": "bulk-discount-generator",
       "type": "new",
@@ -355,5 +406,5 @@
       "count": 402
     }
   ],
-  "updatedAt": "2026-12-15T12:43:45.596Z"
+  "updatedAt": "2026-12-16T05:03:28.324Z"
 }
