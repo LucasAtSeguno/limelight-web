@@ -5712,54 +5712,105 @@
             ]
           }
         }
+      },
+      {
+        "date": "2026-12-16",
+        "label": "December 16, 2026",
+        "apps": {
+          "seguno": {
+            "rating": 4.9,
+            "total": 744,
+            "stars": {
+              "1": 14,
+              "2": 4,
+              "3": 13,
+              "4": 37,
+              "5": 676
+            },
+            "snippets": [
+              {
+                "text": "Josh helped me set up a customized email with code for our special fundraiser Shopify sale. Everything went great, highly recommend.",
+                "meta": "Whiskey Tribe · December 9, 2026",
+                "stars": 5
+              },
+              {
+                "text": "Have used Seguno Email Marketing for almost 6 years - it works great for my stores needs and the support is always super helpful! :)",
+                "meta": "The Crystal Avenues · December 3, 2026",
+                "stars": 5
+              },
+              {
+                "text": "**Excellent app and outstanding customer support!**",
+                "meta": "JAZZ PELU · December 3, 2026",
+                "stars": 5
+              }
+            ]
+          },
+          "bulk-discount-generator": {
+            "rating": 4.9,
+            "total": 283,
+            "stars": {
+              "1": 4,
+              "2": 0,
+              "3": 2,
+              "4": 9,
+              "5": 268
+            },
+            "snippets": [
+              {
+                "text": "Works as described. Really does save a lot of time.",
+                "meta": "SMEG USA · December 14, 2026",
+                "stars": 5
+              },
+              {
+                "text": "Super praktische App, die uns bei unseren Marketingaktionen jede Menge Zeit spart! Individuelle Rabattcodes lassen sich super schnell und unkompliziert erstellen. \nAbsolut empfehlenswert!",
+                "meta": "HÄRTER Verlag · December 12, 2026",
+                "stars": 5
+              },
+              {
+                "text": "Prompt response and assistance for a resolution",
+                "meta": "Mint Velvet · November 20, 2026",
+                "stars": 5
+              }
+            ]
+          },
+          "canva-connect": {
+            "rating": 4.8,
+            "total": 398,
+            "stars": {
+              "1": 5,
+              "2": 2,
+              "3": 3,
+              "4": 11,
+              "5": 377
+            },
+            "snippets": [
+              {
+                "text": "We were going through the punishing experience of resizing over 2000 stock photos for our shopify site - then we found CANVA CONNECT - game changer !!! Thankyou - so easy to use with great results",
+                "meta": "Art & Co Creatives · December 4, 2026",
+                "stars": 5
+              },
+              {
+                "text": "쇼피파이와 캔바 연결시 오류 문제가 가끔 발생함.",
+                "meta": "내 스토어 · November 25, 2026",
+                "stars": 5
+              },
+              {
+                "text": "Easy to use and makes product image updates a breeze",
+                "meta": "Cadieux Interiors · November 20, 2026",
+                "stars": 5
+              }
+            ]
+          }
+        }
       }
     ]
   },
   "unreplied": {
-    "checkedAt": "Dec 15, 2026, 7:43 AM",
+    "checkedAt": "Dec 16, 2026, 12:03 AM",
     "results": {
-      "seguno": [
-        {
-          "reviewId": "2456701",
-          "store": "Whiskey Tribe",
-          "date": "December 9, 2026",
-          "stars": 5,
-          "text": "Josh helped me set up a customized email with code for our special fundraiser Shopify sale. Everything went great, highly recommend.",
-          "ratingOnly": false,
-          "url": "https://apps.shopify.com/reviews/2456701"
-        }
-      ],
-      "bulk-discount-generator": [
-        {
-          "reviewId": "2461572",
-          "store": "SMEG USA",
-          "date": "December 14, 2026",
-          "stars": 5,
-          "text": "Works as described. Really does save a lot of time.",
-          "ratingOnly": false,
-          "url": "https://apps.shopify.com/reviews/2461572"
-        },
-        {
-          "reviewId": "2459722",
-          "store": "HÄRTER Verlag",
-          "date": "December 12, 2026",
-          "stars": 5,
-          "text": "Super praktische App, die uns bei unseren Marketingaktionen jede Menge Zeit spart! Individuelle Rabattcodes lassen sich super schnell und unkompliziert erstellen. \nAbsolut empfehlenswert!",
-          "ratingOnly": false,
-          "url": "https://apps.shopify.com/reviews/2459722"
-        }
-      ],
-      "canva-connect": [
-        {
-          "reviewId": "2344802",
-          "store": "VYROFIT",
-          "date": "September 1, 2026",
-          "stars": 4,
-          "text": "",
-          "ratingOnly": true,
-          "url": "https://apps.shopify.com/reviews/2344802"
-        }
-      ]
+      "seguno": [],
+      "bulk-discount-generator": [],
+      "canva-connect": []
     }
   }
 }
