@@ -1,21 +1,31 @@
 {
-  "updatedAt": "2026-12-16T20:18:41.835Z",
+  "updatedAt": "2026-12-17T12:43:50.052Z",
   "apps": {
     "seguno": {
       "name": "Seguno Email Marketing",
-      "active": 744,
-      "missing": 0,
+      "active": 743,
+      "missing": 1,
       "removed": 3,
       "lastCrawl": {
-        "at": "2026-12-16T20:18:41.835Z",
-        "total": 744,
-        "crawled": 744,
+        "at": "2026-12-17T12:43:50.052Z",
+        "total": 743,
+        "crawled": 743,
         "pages": 75,
         "complete": true,
         "note": null
       },
       "baselineAt": "2026-11-30T19:48:07.055Z",
-      "currentlyMissing": [],
+      "currentlyMissing": [
+        {
+          "reviewId": "420287",
+          "store": "The Finland Shop",
+          "stars": 4,
+          "reviewDate": "2019-06-29",
+          "firstMissingAt": "2026-12-17T12:43:50.052Z",
+          "lastSeen": "2026-12-16T20:18:41.835Z",
+          "text": "Great app for simple emails. Also automated emails for new subscribers. Very quick to manage. Small minus for not being able to translate unsubscribe link text to local language."
+        }
+      ],
       "currentlyRemoved": [
         {
           "reviewId": "420558",
@@ -52,7 +62,7 @@
       "missing": 0,
       "removed": 1,
       "lastCrawl": {
-        "at": "2026-12-16T20:18:41.835Z",
+        "at": "2026-12-17T12:43:50.052Z",
         "total": 283,
         "crawled": 283,
         "pages": 29,
@@ -75,19 +85,29 @@
     },
     "canva-connect": {
       "name": "Canva Connect",
-      "active": 398,
-      "missing": 0,
+      "active": 397,
+      "missing": 1,
       "removed": 7,
       "lastCrawl": {
-        "at": "2026-12-16T20:18:41.835Z",
-        "total": 398,
-        "crawled": 398,
+        "at": "2026-12-17T12:43:50.052Z",
+        "total": 397,
+        "crawled": 397,
         "pages": 40,
         "complete": true,
         "note": null
       },
       "baselineAt": "2026-11-30T19:48:07.055Z",
-      "currentlyMissing": [],
+      "currentlyMissing": [
+        {
+          "reviewId": "1653459",
+          "store": "True Blue Buckaroo",
+          "stars": 5,
+          "reviewDate": "2025-01-16",
+          "firstMissingAt": "2026-12-17T12:43:50.052Z",
+          "lastSeen": "2026-12-16T20:18:41.835Z",
+          "text": ""
+        }
+      ],
       "currentlyRemoved": [
         {
           "reviewId": "1910817",
