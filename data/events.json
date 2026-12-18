@@ -2,6 +2,28 @@
   "version": 1,
   "events": [
     {
+      "at": "2026-12-18T12:43:50.752Z",
+      "app": "seguno",
+      "type": "removed",
+      "reviewId": "420287",
+      "store": "The Finland Shop",
+      "stars": 4,
+      "reviewDate": "2019-06-29",
+      "lastSeen": "2026-12-16T20:18:41.835Z",
+      "text": "Great app for simple emails. Also automated emails for new subscribers. Very quick to manage. Small minus for not being able to translate unsubscribe link text to local language."
+    },
+    {
+      "at": "2026-12-18T12:43:50.752Z",
+      "app": "canva-connect",
+      "type": "removed",
+      "reviewId": "1653459",
+      "store": "True Blue Buckaroo",
+      "stars": 5,
+      "reviewDate": "2025-01-16",
+      "lastSeen": "2026-12-16T20:18:41.835Z",
+      "text": ""
+    },
+    {
       "at": "2026-12-16T05:03:28.324Z",
       "app": "seguno",
       "type": "reply_added",
@@ -406,5 +428,5 @@
       "count": 402
     }
   ],
-  "updatedAt": "2026-12-17T17:14:06.212Z"
+  "updatedAt": "2026-12-18T12:43:50.752Z"
 }
