@@ -2,6 +2,29 @@
   "version": 1,
   "events": [
     {
+      "at": "2026-12-19T12:43:46.694Z",
+      "app": "canva-connect",
+      "type": "new",
+      "reviewId": "2407397",
+      "store": "Skyler",
+      "stars": 2,
+      "reviewDate": "2026-10-25",
+      "text": "",
+      "backdated": true
+    },
+    {
+      "at": "2026-12-19T12:43:46.694Z",
+      "app": "canva-connect",
+      "type": "reinstated",
+      "reviewId": "1653459",
+      "store": "True Blue Buckaroo",
+      "stars": 5,
+      "reviewDate": "2025-01-16",
+      "removedAt": "2026-12-17T12:43:50.052Z",
+      "daysRemoved": 2,
+      "text": ""
+    },
+    {
       "at": "2026-12-18T12:43:50.752Z",
       "app": "seguno",
       "type": "removed",
@@ -428,5 +451,5 @@
       "count": 402
     }
   ],
-  "updatedAt": "2026-12-18T16:47:18.899Z"
+  "updatedAt": "2026-12-19T12:43:46.694Z"
 }
