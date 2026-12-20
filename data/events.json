@@ -2,6 +2,17 @@
   "version": 1,
   "events": [
     {
+      "at": "2026-12-20T12:43:45.346Z",
+      "app": "canva-connect",
+      "type": "new",
+      "reviewId": "1712980",
+      "store": "Ink Infused Memories",
+      "stars": 5,
+      "reviewDate": "2025-04-14",
+      "text": "Canva and Shopify together are the best thing ever, I love how Canva allows you to create so easily.",
+      "backdated": true
+    },
+    {
       "at": "2026-12-19T12:43:46.694Z",
       "app": "canva-connect",
       "type": "new",
@@ -451,5 +462,5 @@
       "count": 402
     }
   ],
-  "updatedAt": "2026-12-19T15:55:19.102Z"
+  "updatedAt": "2026-12-20T12:43:45.346Z"
 }
