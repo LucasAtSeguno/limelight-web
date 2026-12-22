@@ -4,10 +4,10 @@
     "seguno|search|email": {
       "history": [
         {
-          "at": "2026-12-22T14:31:15.992Z",
+          "at": "2026-12-22T17:59:02.932Z",
           "date": "2026-12-22",
           "rank": 11,
-          "total": 8270,
+          "total": 8285,
           "pagesChecked": 1,
           "above": [
             "Klaviyo: Email Marketing & SMS",
@@ -26,10 +26,10 @@
     "seguno|search|email marketing": {
       "history": [
         {
-          "at": "2026-12-22T14:31:15.992Z",
+          "at": "2026-12-22T17:59:02.932Z",
           "date": "2026-12-22",
           "rank": 6,
-          "total": 4410,
+          "total": 4417,
           "pagesChecked": 1,
           "above": [
             "Mailchimp Email SMS Marketing",
@@ -48,10 +48,10 @@
     "seguno|search|newsletter": {
       "history": [
         {
-          "at": "2026-12-22T14:31:15.992Z",
+          "at": "2026-12-22T17:59:02.932Z",
           "date": "2026-12-22",
           "rank": 8,
-          "total": 563,
+          "total": 565,
           "pagesChecked": 1,
           "above": [
             "Omnisend Email Marketing & SMS",
@@ -70,10 +70,10 @@
     "seguno|search|email flows": {
       "history": [
         {
-          "at": "2026-12-22T14:31:15.992Z",
+          "at": "2026-12-22T17:59:02.932Z",
           "date": "2026-12-22",
           "rank": 8,
-          "total": 2578,
+          "total": 2580,
           "pagesChecked": 1,
           "above": [
             "Grid & Pixel Email‑SMS‑Popups",
@@ -92,10 +92,10 @@
     "seguno|search|post purchase emails": {
       "history": [
         {
-          "at": "2026-12-22T14:31:15.992Z",
+          "at": "2026-12-22T17:59:02.932Z",
           "date": "2026-12-22",
           "rank": 2,
-          "total": 6117,
+          "total": 6126,
           "pagesChecked": 1,
           "above": [
             "Rivyo ‑ Product Reviews App"
@@ -112,10 +112,10 @@
     "seguno|search|canva email": {
       "history": [
         {
-          "at": "2026-12-22T14:31:15.992Z",
+          "at": "2026-12-22T17:59:02.932Z",
           "date": "2026-12-22",
           "rank": 1,
-          "total": 2360,
+          "total": 2365,
           "pagesChecked": 1,
           "above": []
         }
@@ -130,7 +130,7 @@
     "seguno|category|marketing-and-conversion-marketing-email-marketing": {
       "history": [
         {
-          "at": "2026-12-22T14:31:15.992Z",
+          "at": "2026-12-22T17:59:02.932Z",
           "date": "2026-12-22",
           "rank": 13,
           "total": 419,
@@ -150,5 +150,5 @@
       "active": true
     }
   },
-  "updatedAt": "2026-12-22T14:31:15.992Z"
+  "updatedAt": "2026-12-22T17:59:02.932Z"
 }
