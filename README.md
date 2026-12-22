@@ -40,6 +40,20 @@ The dashboard also has an **Update** button that triggers the workflow on demand
 
 ---
 
+## Search & category rankings
+
+`rankings.js` runs at the end of each `track.js` run. For every search term and category page in `rankings-config.json`, it pages through the App Store results (top 120) and records Seguno Email Marketing's position. History is saved to `data/rankings.json`, one entry per day per term, and shown in the dashboard's **Search rankings** section.
+
+**To add, remove or change a term**, edit `rankings-config.json` (in VS Code or on github.com) and commit with `[skip netlify]`. The next run picks it up.
+
+- A new term starts its history from its first run.
+- A removed term keeps its history but is hidden from the dashboard. Adding it back continues the same history.
+- Rewording a term counts as a new term.
+
+A category's `goal` sets the target rank shown on its dashboard card, and the card gets a highlight when the goal is reached. Positions are logged-out, US-English results with ads excluded, so they may differ slightly from what a signed-in merchant sees. A failed ranking check shows as a warning on the workflow run but doesn't fail it.
+
+---
+
 ## Tracked apps
 
 - Seguno Email Marketing
@@ -55,6 +69,8 @@ The dashboard also has an **Update** button that triggers the workflow on demand
 ├── limelight-data.json                 # Review data (auto-updated by workflow)
 ├── update.js                           # Fetch/parse/commit script (runs in GitHub Actions)
 ├── track.js                            # Full crawl + review change tracking
+├── rankings.js                         # Search & category ranking checks (run by track.js)
+├── rankings-config.json                # Search terms and category pages to rank
 ├── data/                               # Tracking archive, event log, summary (auto-updated)
 ├── netlify.toml                        # Netlify configuration
 ├── package.json

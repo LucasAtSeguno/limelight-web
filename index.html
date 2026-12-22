@@ -367,6 +367,136 @@
   .change-detail { font-size: 13px; color: var(--text-secondary); margin-bottom: 6px; }
   .changes-more { font-family: var(--mono); font-size: 12px; color: var(--text-tertiary); padding: 2px; }
 
+  /* ── Unreplied: reappeared / reinstated badge ── */
+  .unreplied-card.returned { border-left-color: var(--amber); }
+  .returned-badge {
+    font-family: var(--mono);
+    font-size: 11px;
+    font-weight: 500;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    padding: 2px 7px;
+    border-radius: 4px;
+    background: var(--amber-bg);
+    color: var(--amber);
+    margin-right: 6px;
+  }
+  .returned-note { font-family: var(--mono); font-size: 12px; color: var(--text-tertiary); margin-bottom: 6px; }
+
+  /* ── Review changes: this week strip ── */
+  .week-strip {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(380px, 1fr));
+    gap: 24px;
+    margin-bottom: 22px;
+  }
+  .week-tile {
+    background: var(--surface-2);
+    border-radius: 8px;
+    padding: 12px 16px;
+    display: flex;
+    align-items: center;
+    gap: 14px;
+  }
+  .week-net {
+    font-size: 28px;
+    font-weight: 500;
+    letter-spacing: -0.02em;
+    min-width: 48px;
+    text-align: center;
+    line-height: 1;
+  }
+  .week-net.up { color: var(--up); }
+  .week-net.down { color: var(--down); }
+  .week-net.flat { color: var(--text-tertiary); }
+  .week-app { font-size: 14px; font-weight: 500; }
+  .week-detail { font-family: var(--mono); font-size: 12px; color: var(--text-secondary); }
+  .week-label {
+    font-family: var(--mono);
+    font-size: 11px;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--text-tertiary);
+    margin-bottom: 8px;
+  }
+
+  /* ── Search rankings ── */
+  .rank-panel {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 28px 32px;
+    margin-bottom: 40px;
+  }
+  .rank-layout { display: grid; grid-template-columns: minmax(300px, 1fr) 2fr; gap: 20px; align-items: start; }
+  @media (max-width: 1000px) { .rank-layout { grid-template-columns: 1fr; } }
+  .rank-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 12px; }
+  .rank-card {
+    background: var(--surface-2);
+    border-radius: 8px;
+    padding: 14px 16px;
+    position: relative;
+  }
+  .rank-term { font-size: 14px; font-weight: 500; margin-bottom: 4px; }
+  .rank-kind { font-family: var(--mono); font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--text-tertiary); }
+  .rank-row { display: flex; align-items: baseline; gap: 8px; flex-wrap: wrap; }
+  .rank-num { font-size: 32px; font-weight: 300; letter-spacing: -0.03em; line-height: 1.1; }
+  .rank-num.none { font-size: 16px; font-weight: 400; color: var(--text-tertiary); }
+  .rank-of { font-family: var(--mono); font-size: 12px; color: var(--text-tertiary); }
+  .rank-deltas { display: flex; gap: 6px; margin: 6px 0 8px; flex-wrap: wrap; }
+  .rank-delta { font-family: var(--mono); font-size: 11px; padding: 2px 7px; border-radius: 4px; }
+  .rank-delta.up   { background: var(--up-bg); color: var(--up); }
+  .rank-delta.down { background: var(--down-bg); color: var(--down); }
+  .rank-delta.flat { background: var(--neutral-bg); color: var(--text-tertiary); }
+  .rank-spark { display: block; margin: 4px 0 6px; }
+  .rank-above { font-size: 12px; color: var(--text-tertiary); line-height: 1.4; }
+  .rank-error { font-size: 12px; color: var(--amber); }
+
+  /* Category goal card */
+  .goal-card { background: var(--surface-2); border-radius: 10px; padding: 20px 22px; border: 2px solid transparent; position: relative; overflow: hidden; }
+  .goal-card .rank-num { font-size: 56px; }
+  .goal-line { font-size: 14px; color: var(--text-secondary); margin: 4px 0 10px; }
+  .goal-track { position: relative; height: 8px; background: var(--border); border-radius: 99px; margin: 8px 0 4px; }
+  .goal-fill { position: absolute; left: 0; top: 0; bottom: 0; border-radius: 99px; background: var(--accent-mid); }
+  .goal-marker { position: absolute; top: -4px; bottom: -4px; width: 2px; background: var(--text-primary); }
+  .goal-scale { display: flex; justify-content: space-between; font-family: var(--mono); font-size: 11px; color: var(--text-tertiary); }
+  .goal-badge {
+    display: none;
+    font-family: var(--mono);
+    font-size: 12px;
+    font-weight: 500;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: #1e3d1a;
+    background: linear-gradient(90deg, #d8f0c8, #f6e7a8, #d8f0c8);
+    background-size: 200% 100%;
+    padding: 4px 10px;
+    border-radius: 99px;
+    margin-bottom: 10px;
+    animation: goal-shimmer 3s linear infinite;
+  }
+  .goal-card.hit {
+    background: linear-gradient(160deg, #f3fbee 0%, #fffaf0 100%);
+    border-color: #9fd27a;
+    box-shadow: 0 0 0 4px rgba(106, 191, 46, 0.12), 0 0 28px rgba(106, 191, 46, 0.25);
+    animation: goal-glow 3s ease-in-out infinite;
+  }
+  .goal-card.hit .goal-badge { display: inline-block; }
+  .goal-card.hit .rank-num { color: var(--accent); font-weight: 500; }
+  .goal-card.hit .goal-fill { background: linear-gradient(90deg, #4a8c42, #e6a817); }
+  .goal-spark { position: absolute; color: #e6a817; font-size: 14px; opacity: 0; animation: goal-twinkle 2.4s ease-in-out infinite; pointer-events: none; }
+  .goal-card:not(.hit) .goal-spark { display: none; }
+  @keyframes goal-shimmer { from { background-position: 200% 0; } to { background-position: 0 0; } }
+  @keyframes goal-glow {
+    0%, 100% { box-shadow: 0 0 0 4px rgba(106,191,46,0.12), 0 0 22px rgba(106,191,46,0.20); }
+    50%      { box-shadow: 0 0 0 4px rgba(230,168,23,0.16), 0 0 34px rgba(230,168,23,0.30); }
+  }
+  @keyframes goal-twinkle { 0%, 100% { opacity: 0; transform: scale(0.6); } 50% { opacity: 1; transform: scale(1.1); } }
+  @media (prefers-reduced-motion: reduce) {
+    .goal-card.hit, .goal-badge, .goal-spark { animation: none; }
+    .goal-card.hit .goal-spark { opacity: 0.8; }
+  }
+
   /* ── History ── */
   .history-toggle {
     display: flex;
@@ -545,7 +675,32 @@ function dataAge(checkedAt) {
 }
 
 /* ── Unreplied hero ── */
-function renderUnreplied(unreplied) {
+function returnedCard(r) {
+  const kind = r.kind === 'reinstated' ? 'Reinstated' : 'Reappeared';
+  return `
+      <div class="unreplied-card returned">
+        <div class="unreplied-card-header">
+          <span class="unreplied-store">${esc(r.store)}</span>
+          <div class="unreplied-meta-right">
+            ${r.stars ? `<span>${starPips(r.stars)}</span>` : ''}
+            <span class="unreplied-date">${fmtDate(r.reviewDate)}</span>
+          </div>
+        </div>
+        <div class="returned-note"><span class="returned-badge">${kind}</span>Back on ${fmtDate(r.detectedAt)}, with its original date</div>
+        <div class="unreplied-text${r.text ? '' : ' rating-only'}">${r.text ? esc(r.text) : 'Rating only — no review text.'}</div>
+        <a class="unreplied-link" href="${esc(r.url)}" target="_blank" rel="noopener">Open review ↗</a>
+      </div>`;
+}
+
+function renderUnreplied(unreplied, summary) {
+  // Reviews that came back keep their original date, so the newest-first check can miss them
+  const returned = {};
+  APPS.forEach(a => {
+    const seen = new Set(((unreplied && unreplied.results && unreplied.results[a.id]) || []).map(r => String(r.reviewId)));
+    returned[a.id] = ((summary && summary.apps && summary.apps[a.id] && summary.apps[a.id].needsReply) || [])
+      .filter(r => !seen.has(String(r.reviewId)));
+  });
+
   if (!unreplied || !unreplied.results) {
     return `<div class="unreplied-hero">
       <div class="unreplied-hero-header">
@@ -561,11 +716,13 @@ function renderUnreplied(unreplied) {
   const results = unreplied.results;
   const checkedAt = unreplied.checkedAt || '';
   let totalCount = 0;
-  APPS.forEach(a => { totalCount += (results[a.id] || []).length; });
+  APPS.forEach(a => { totalCount += (results[a.id] || []).length + returned[a.id].length; });
 
   const groups = APPS.map(app => {
     const reviews = results[app.id] || [];
-    if (reviews.length === 0) {
+    const back = returned[app.id];
+    const count = reviews.length + back.length;
+    if (count === 0) {
       return `<div class="unreplied-app-group">
         <div class="unreplied-app-label">${app.name}</div>
         <div class="unreplied-all-clear">No unreplied reviews in the last 5 pages ✓</div>
@@ -584,8 +741,8 @@ function renderUnreplied(unreplied) {
         <a class="unreplied-link" href="${r.url}" target="_blank">Open review ↗</a>
       </div>`).join('');
     return `<div class="unreplied-app-group">
-      <div class="unreplied-app-label">${app.name} — ${reviews.length} unreplied</div>
-      ${cards}
+      <div class="unreplied-app-label">${app.name} — ${count} unreplied</div>
+      ${cards}${back.map(returnedCard).join('')}
     </div>`;
   }).join('');
 
@@ -737,6 +894,29 @@ function renderChanges(summary) {
 
   const events = (summary.recentEvents || []).filter(e => !HIDDEN_EVENT_TYPES.includes(e.type));
 
+  const weekTiles = APPS.map(app => {
+    const w = summary.apps[app.id]?.week;
+    if (!w) return '';
+    const parts = [
+      w.new ? `${w.new} new` : '',
+      w.removed ? `${w.removed} removed` : '',
+      w.reappeared ? `${w.reappeared} reappeared` : '',
+      w.reinstated ? `${w.reinstated} reinstated` : '',
+      w.edited ? `${w.edited} edited` : '',
+    ].filter(Boolean);
+    const cls = w.net > 0 ? 'up' : w.net < 0 ? 'down' : 'flat';
+    const net = w.net > 0 ? `+${w.net}` : w.net < 0 ? `${w.net}` : '±0';
+    return `<div class="week-tile">
+      <span class="week-net ${cls}">${net}</span>
+      <div>
+        <div class="week-app">${esc(app.name)}</div>
+        <div class="week-detail">${parts.length ? parts.join(' · ') : 'No changes'}</div>
+      </div>
+    </div>`;
+  }).join('');
+  const weekStrip = weekTiles
+    ? `<div class="week-label">This week</div><div class="week-strip">${weekTiles}</div>` : '';
+
   const columns = APPS.map(app => {
     const s = summary.apps[app.id];
     if (!s) return '';
@@ -796,7 +976,132 @@ function renderChanges(summary) {
         ${meta ? `<span class="changes-meta">${meta}</span>` : ''}
       </div>
       ${warning}
+      ${weekStrip}
       <div class="changes-grid">${columns}</div>
+    </div>`;
+}
+
+/* ── Search rankings ── */
+// Reads data/rankings.json, written by rankings.js on every workflow run.
+const RANK_APP = 'seguno';
+
+function rankDelta(cur, prev, label) {
+  if (cur == null || prev == null) return '';
+  const d = prev - cur; // a lower rank number is better
+  const cls = d > 0 ? 'up' : d < 0 ? 'down' : 'flat';
+  const txt = d > 0 ? `↑${d}` : d < 0 ? `↓${-d}` : '–';
+  return `<span class="rank-delta ${cls}" title="Change ${label}">${txt} ${label}</span>`;
+}
+
+function historyBefore(history, days) {
+  const latest = history[history.length - 1];
+  const target = Date.parse(latest.at) - days * 86400000;
+  // most recent entry at or before the target time
+  for (let i = history.length - 2; i >= 0; i--) {
+    if (Date.parse(history[i].at) <= target + 6 * 3600000) return history[i];
+  }
+  return null;
+}
+
+function sparkline(history, w = 180, h = 34) {
+  const pts = history.slice(-30).map((e, i, arr) => ({ i, n: arr.length, r: e.rank }));
+  const ranks = pts.map(p => p.r).filter(r => r != null);
+  if (ranks.length < 2) return '';
+  const min = Math.min(...ranks), max = Math.max(...ranks);
+  const span = Math.max(max - min, 4);
+  const x = p => (p.n === 1 ? w / 2 : (p.i / (p.n - 1)) * (w - 6) + 3);
+  const y = r => 4 + ((r - min) / span) * (h - 8); // best rank at the top
+  let d = '', pen = false;
+  for (const p of pts) {
+    if (p.r == null) { pen = false; continue; }
+    d += `${pen ? 'L' : 'M'}${x(p).toFixed(1)},${y(p.r).toFixed(1)} `;
+    pen = true;
+  }
+  const last = pts.filter(p => p.r != null).pop();
+  return `<svg class="rank-spark" width="${w}" height="${h}" viewBox="0 0 ${w} ${h}" aria-hidden="true">
+    <path d="${d}" fill="none" stroke="var(--accent-mid)" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+    <circle cx="${x(last).toFixed(1)}" cy="${y(last.r).toFixed(1)}" r="2.6" fill="var(--accent)"/>
+  </svg>`;
+}
+
+function rankHeadline(latest, maxChecked) {
+  if (latest.rank != null) {
+    return `<span class="rank-num">#${latest.rank}</span>${latest.total ? `<span class="rank-of">of ${latest.total.toLocaleString()}</span>` : ''}`;
+  }
+  if (latest.error) return `<span class="rank-num none">No result</span>`;
+  return `<span class="rank-num none">Not in top ${latest.notFoundWithin || maxChecked}</span>`;
+}
+
+function renderGoalCard(t) {
+  const h = t.history, latest = h[h.length - 1];
+  const goal = t.goal;
+  const hit = latest.rank != null && goal != null && latest.rank <= goal;
+  // when did the current run at or above the goal start?
+  let since = null;
+  if (hit) {
+    for (let i = h.length - 1; i >= 0 && h[i].rank != null && h[i].rank <= goal; i--) since = h[i].date;
+  }
+  const scaleMax = Math.max(goal * 2, (latest.rank || goal * 2) + 2);
+  const pos = r => Math.min(100, ((r - 1) / (scaleMax - 1)) * 100);
+  const fillPct = latest.rank != null ? 100 - pos(latest.rank) : 0;
+  let line;
+  if (goal == null) line = '';
+  else if (hit) line = `Goal reached: top ${goal}${since ? ` since ${fmtDate(since)}` : ''}`;
+  else if (latest.rank != null) line = `Goal: top ${goal} · ${latest.rank - goal} spot${latest.rank - goal === 1 ? '' : 's'} to go`;
+  else line = `Goal: top ${goal}`;
+
+  return `<div class="goal-card${hit ? ' hit' : ''}">
+    <span class="goal-spark" style="top:14px;right:22px;">✦</span>
+    <span class="goal-spark" style="top:48px;right:58px;animation-delay:.8s;">✦</span>
+    <span class="goal-spark" style="top:24px;right:96px;animation-delay:1.6s;font-size:10px;">✦</span>
+    <div class="goal-badge">★ Goal reached — top ${goal}</div>
+    <div class="rank-kind">Category</div>
+    <div class="rank-term"><a href="${esc(t.url)}" target="_blank" rel="noopener" style="color:inherit;text-decoration:none;">${esc(t.label)} ↗</a></div>
+    <div class="rank-row">${rankHeadline(latest, 120)}</div>
+    <div class="goal-line">${line}</div>
+    ${goal != null ? `
+    <div class="goal-track">
+      <div class="goal-fill" style="width:${fillPct.toFixed(1)}%;left:auto;right:0;"></div>
+      <div class="goal-marker" style="right:${(100 - pos(goal)).toFixed(1)}%;" title="Goal: #${goal}"></div>
+    </div>
+    <div class="goal-scale"><span>#${scaleMax}</span><span>goal #${goal}</span><span>#1</span></div>` : ''}
+    <div class="rank-deltas">${rankDelta(latest.rank, historyBefore(h, 1)?.rank, '1d')}${rankDelta(latest.rank, historyBefore(h, 7)?.rank, '7d')}</div>
+    ${sparkline(h, 260, 40)}
+    ${latest.above && latest.above.length ? `<div class="rank-above">Just ahead: ${latest.above.map(esc).join(', ')}</div>` : ''}
+    ${latest.error ? `<div class="rank-error">Last check failed: ${esc(latest.error)}</div>` : ''}
+  </div>`;
+}
+
+function renderSearchCard(t) {
+  const h = t.history, latest = h[h.length - 1];
+  return `<div class="rank-card">
+    <div class="rank-term"><a href="https://apps.shopify.com/search?q=${encodeURIComponent(t.query || t.label)}" target="_blank" rel="noopener" style="color:inherit;text-decoration:none;">“${esc(t.label)}”</a></div>
+    <div class="rank-row">${rankHeadline(latest, 120)}</div>
+    <div class="rank-deltas">${rankDelta(latest.rank, historyBefore(h, 1)?.rank, '1d')}${rankDelta(latest.rank, historyBefore(h, 7)?.rank, '7d')}</div>
+    ${sparkline(h)}
+    ${latest.above && latest.above.length ? `<div class="rank-above">Just ahead: ${latest.above.map(esc).join(', ')}</div>` : ''}
+    ${latest.error ? `<div class="rank-error">Last check failed</div>` : ''}
+  </div>`;
+}
+
+function renderRankings(rankings) {
+  if (!rankings || !rankings.terms) return '';
+  const terms = Object.values(rankings.terms).filter(t => t.active !== false && t.app === RANK_APP && t.history && t.history.length);
+  if (!terms.length) return '';
+  const cats = terms.filter(t => t.type === 'category');
+  const searches = terms.filter(t => t.type === 'search');
+  const appName = APPS.find(a => a.id === RANK_APP)?.name || RANK_APP;
+
+  return `<div class="section-label" style="margin-bottom:14px;">Search rankings</div>
+    <div class="rank-panel">
+      <div class="changes-header">
+        <span class="changes-title">${esc(appName)} in App Store search and categories</span>
+        <span class="changes-meta">Checked ${fmtDateTime(rankings.updatedAt)} · logged-out US results, ads excluded</span>
+      </div>
+      <div class="rank-layout">
+        <div>${cats.map(renderGoalCard).join('')}</div>
+        <div class="rank-grid">${searches.map(renderSearchCard).join('')}</div>
+      </div>
     </div>`;
 }
 
@@ -847,7 +1152,7 @@ function renderSyncMeta(snapshots, unreplied) {
 }
 
 /* ── Main render ── */
-function render(data, summary) {
+function render(data, summary, rankings) {
   const snapshots = data.snapshots?.snapshots || [];
   const unreplied = data.unreplied || null;
 
@@ -863,10 +1168,11 @@ function render(data, summary) {
   ).join('');
 
   document.getElementById('main-content').innerHTML = `
-    ${renderUnreplied(unreplied)}
+    ${renderUnreplied(unreplied, summary)}
     <div class="section-label" style="margin-bottom:14px;">App reviews</div>
     <div class="apps-grid">${appsHtml}</div>
     ${renderChanges(summary)}
+    ${renderRankings(rankings)}
     ${renderHistory(snapshots)}
   `;
 
@@ -914,8 +1220,22 @@ function loadSummary() {
     .catch(() => null);
 }
 
-Promise.all([loadData(), loadSummary()])
-  .then(([data, summary]) => render(data, summary))
+// Search & category rankings. Optional, like the summary.
+const RANKINGS_API_URL = 'https://api.github.com/repos/LucasAtSeguno/limelight-web/contents/data/rankings.json';
+
+function loadRankings() {
+  return fetch(RANKINGS_API_URL, {
+    headers: {
+      'Accept': 'application/vnd.github.raw+json',
+      'X-GitHub-Api-Version': '2022-11-28',
+    }
+  })
+    .then(r => (r.ok ? r.json() : null))
+    .catch(() => null);
+}
+
+Promise.all([loadData(), loadSummary(), loadRankings()])
+  .then(([data, summary, rankings]) => render(data, summary, rankings))
   .catch(() => {
     // Leave the "no data" state box in place
   });
@@ -955,8 +1275,8 @@ async function triggerUpdate() {
 
     // Fetch fresh data and re-render
     text.textContent = 'Loading fresh data…';
-    const [fresh, summary] = await Promise.all([loadData(), loadSummary()]);
-    render(fresh, summary);
+    const [fresh, summary, rankings] = await Promise.all([loadData(), loadSummary(), loadRankings()]);
+    render(fresh, summary, rankings);
 
     spinner.style.display = 'none';
     text.textContent = 'Update complete!';

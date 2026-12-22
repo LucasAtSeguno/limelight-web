@@ -59,11 +59,11 @@ const sleep = ms => new Promise(r => setTimeout(r, ms));
 
 /* ── Fetch ── */
 // Shopify rate-limits fast crawlers (HTTP 429). Back off and honour Retry-After.
-async function fetchHtml(url, attempts = 5) {
+async function fetchHtml(url, extraHeaders = {}, attempts = 5) {
   let lastErr;
   for (let i = 0; i < attempts; i++) {
     try {
-      const res = await fetch(url, { headers: HEADERS });
+      const res = await fetch(url, { headers: { ...HEADERS, ...extraHeaders } });
       if (res.status === 429 || res.status >= 500) {
         const retryAfter = parseInt(res.headers.get('retry-after'), 10);
         const waitMs = Number.isFinite(retryAfter) ? retryAfter * 1000 : 15000 * 2 ** i; // 15s, 30s, 60s, 120s
@@ -295,6 +295,43 @@ function applyCrawl(archive, app, crawl, now) {
 }
 
 /* ── Summary for the dashboard ── */
+const WEEK_MS = 7 * 86400000;
+const NEEDS_REPLY_DAYS = 30; // how far back to look for reappeared/reinstated reviews without a reply
+
+function weeklyCounts(events, appId, now) {
+  const since = new Date(Date.parse(now) - WEEK_MS).toISOString();
+  const ev = events.filter(e => e.app === appId && e.at >= since);
+  const c = {
+    new: ev.filter(e => e.type === 'new' && !e.backdated).length,
+    reappeared: ev.filter(e => e.type === 'new' && e.backdated).length,
+    removed: ev.filter(e => e.type === 'removed').length,
+    reinstated: ev.filter(e => e.type === 'reinstated').length,
+    edited: ev.filter(e => e.type === 'edited').length,
+  };
+  c.net = c.new + c.reappeared + c.reinstated - c.removed;
+  return { since, ...c };
+}
+
+// Old reviews that come back keep their original date, so the newest-first
+// unreplied check in update.js can miss them. List the ones without a reply.
+function needsReply(archive, events, appId, now) {
+  const since = new Date(Date.parse(now) - NEEDS_REPLY_DAYS * 86400000).toISOString();
+  const out = new Map();
+  for (const e of events) { // newest first, so the first hit per review is the latest
+    if (e.app !== appId || e.at < since || out.has(e.reviewId)) continue;
+    const kind = e.type === 'reinstated' ? 'reinstated' : (e.type === 'new' && e.backdated ? 'reappeared' : null);
+    if (!kind) continue;
+    const r = archive.reviews[e.reviewId];
+    if (!r || r.status !== 'active' || r.reply) continue;
+    out.set(e.reviewId, {
+      reviewId: r.id, store: (r.store || '').trim(), stars: r.stars, reviewDate: r.date,
+      text: (r.text || '').slice(0, 300), kind, detectedAt: e.at,
+      url: `https://apps.shopify.com/reviews/${r.id}`,
+    });
+  }
+  return [...out.values()];
+}
+
 function buildSummary(archive, events, now) {
   const apps = {};
   for (const app of APPS) {
@@ -306,6 +343,8 @@ function buildSummary(archive, events, now) {
       missing: count('missing'),
       removed: count('removed'),
       lastCrawl: archive.apps[app.id]?.lastCrawl || null,
+      week: weeklyCounts(events, app.id, now),
+      needsReply: needsReply(archive, events, app.id, now),
       baselineAt: archive.apps[app.id]?.baselineAt || null,
       currentlyMissing: recs
         .filter(r => r.status === 'missing')
@@ -360,13 +399,22 @@ async function main() {
     await sleep(APP_DELAY_MS);
   }
 
+  console.log('Checking search & category rankings…');
+  let rankingProblems = [];
+  try {
+    rankingProblems = await require('./rankings').runRankings(fetchHtml, now);
+  } catch (e) {
+    rankingProblems = [e.message];
+    console.log(`  Rankings failed: ${e.message}`);
+  }
+
   archive.updatedAt = now;
   log.events = [...newEvents, ...log.events];
   log.updatedAt = now;
 
   writeJson(FILES.reviews, archive);
   writeJson(FILES.events, log);
-  writeJson(FILES.summary, buildSummary(archive, log.events, now));
+  writeJson(FILES.summary, { ...buildSummary(archive, log.events, now), rankingProblems });
   console.log(`Done. ${newEvents.length} new event(s).`);
 }
 
@@ -388,6 +436,9 @@ function checkCrawls() {
     console.log(`::error title=Incomplete crawl - ${a.name}::${a.lastCrawl.note || 'Unknown reason'} ` +
       `(${a.lastCrawl.crawled}/${a.lastCrawl.total ?? '?'} reviews). Removal tracking skipped this app for this run.`);
   }
+  for (const p of summary.rankingProblems || []) {
+    console.log(`::warning title=Ranking check failed::${p}`);
+  }
   if (problems.length) {
     process.exitCode = 1;
   } else {
@@ -406,4 +457,4 @@ if (require.main === module) {
   }
 }
 
-module.exports = { parseReview, parseReviewPage, parseTotal, parseLastPage, applyCrawl, buildSummary, APPS };
+module.exports = { parseReview, parseReviewPage, parseTotal, parseLastPage, applyCrawl, buildSummary, weeklyCounts, needsReply, fetchHtml, APPS };

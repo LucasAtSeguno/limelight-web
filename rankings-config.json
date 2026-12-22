@@ -1,0 +1,21 @@
+{
+  "apps": {
+    "seguno": {
+      "searches": [
+        "email",
+        "email marketing",
+        "newsletter",
+        "email flows",
+        "post purchase emails",
+        "canva email"
+      ],
+      "categories": [
+        {
+          "name": "Email marketing",
+          "url": "https://apps.shopify.com/categories/marketing-and-conversion-marketing-email-marketing/all",
+          "goal": 12
+        }
+      ]
+    }
+  }
+}
