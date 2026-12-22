@@ -1,0 +1,154 @@
+{
+  "version": 1,
+  "terms": {
+    "seguno|search|email": {
+      "history": [
+        {
+          "at": "2026-12-22T14:31:15.992Z",
+          "date": "2026-12-22",
+          "rank": 11,
+          "total": 8270,
+          "pagesChecked": 1,
+          "above": [
+            "Klaviyo: Email Marketing & SMS",
+            "Brevo PushOwl: Email,Push,SMS",
+            "Spoks: Email & SMS Marketing"
+          ]
+        }
+      ],
+      "app": "seguno",
+      "type": "search",
+      "label": "email",
+      "query": "email",
+      "goal": null,
+      "active": true
+    },
+    "seguno|search|email marketing": {
+      "history": [
+        {
+          "at": "2026-12-22T14:31:15.992Z",
+          "date": "2026-12-22",
+          "rank": 6,
+          "total": 4410,
+          "pagesChecked": 1,
+          "above": [
+            "Mailchimp Email SMS Marketing",
+            "Klaviyo: Email Marketing & SMS",
+            "Omnisend Email Marketing & SMS"
+          ]
+        }
+      ],
+      "app": "seguno",
+      "type": "search",
+      "label": "email marketing",
+      "query": "email marketing",
+      "goal": null,
+      "active": true
+    },
+    "seguno|search|newsletter": {
+      "history": [
+        {
+          "at": "2026-12-22T14:31:15.992Z",
+          "date": "2026-12-22",
+          "rank": 8,
+          "total": 563,
+          "pagesChecked": 1,
+          "above": [
+            "Omnisend Email Marketing & SMS",
+            "Mailchimp Email SMS Marketing",
+            "Shopify Messaging"
+          ]
+        }
+      ],
+      "app": "seguno",
+      "type": "search",
+      "label": "newsletter",
+      "query": "newsletter",
+      "goal": null,
+      "active": true
+    },
+    "seguno|search|email flows": {
+      "history": [
+        {
+          "at": "2026-12-22T14:31:15.992Z",
+          "date": "2026-12-22",
+          "rank": 8,
+          "total": 2578,
+          "pagesChecked": 1,
+          "above": [
+            "Grid & Pixel Email‑SMS‑Popups",
+            "SEA Post Purchase Survey Quiz",
+            "Kaching Popup Email Marketing"
+          ]
+        }
+      ],
+      "app": "seguno",
+      "type": "search",
+      "label": "email flows",
+      "query": "email flows",
+      "goal": null,
+      "active": true
+    },
+    "seguno|search|post purchase emails": {
+      "history": [
+        {
+          "at": "2026-12-22T14:31:15.992Z",
+          "date": "2026-12-22",
+          "rank": 2,
+          "total": 6117,
+          "pagesChecked": 1,
+          "above": [
+            "Rivyo ‑ Product Reviews App"
+          ]
+        }
+      ],
+      "app": "seguno",
+      "type": "search",
+      "label": "post purchase emails",
+      "query": "post purchase emails",
+      "goal": null,
+      "active": true
+    },
+    "seguno|search|canva email": {
+      "history": [
+        {
+          "at": "2026-12-22T14:31:15.992Z",
+          "date": "2026-12-22",
+          "rank": 1,
+          "total": 2360,
+          "pagesChecked": 1,
+          "above": []
+        }
+      ],
+      "app": "seguno",
+      "type": "search",
+      "label": "canva email",
+      "query": "canva email",
+      "goal": null,
+      "active": true
+    },
+    "seguno|category|marketing-and-conversion-marketing-email-marketing": {
+      "history": [
+        {
+          "at": "2026-12-22T14:31:15.992Z",
+          "date": "2026-12-22",
+          "rank": 13,
+          "total": 419,
+          "pagesChecked": 1,
+          "above": [
+            "Mailchimp Email SMS Marketing",
+            "Shopify Messaging",
+            "Kaching Popup Email Marketing"
+          ]
+        }
+      ],
+      "app": "seguno",
+      "type": "category",
+      "label": "Email marketing",
+      "url": "https://apps.shopify.com/categories/marketing-and-conversion-marketing-email-marketing/all",
+      "goal": 12,
+      "active": true
+    }
+  },
+  "updatedAt": "2026-12-22T14:31:15.992Z"
+}
