@@ -2,6 +2,26 @@
   "version": 1,
   "events": [
     {
+      "at": "2026-12-23T12:43:48.988Z",
+      "app": "seguno",
+      "type": "new",
+      "reviewId": "2470757",
+      "store": "Pilot Shop",
+      "stars": 5,
+      "reviewDate": "2026-12-22",
+      "text": ""
+    },
+    {
+      "at": "2026-12-23T12:43:48.988Z",
+      "app": "canva-connect",
+      "type": "new",
+      "reviewId": "2470688",
+      "store": "Party Wave Surf Store",
+      "stars": 5,
+      "reviewDate": "2026-12-22",
+      "text": ""
+    },
+    {
       "at": "2026-12-20T12:43:45.346Z",
       "app": "canva-connect",
       "type": "new",
@@ -462,5 +482,5 @@
       "count": 402
     }
   ],
-  "updatedAt": "2026-12-22T17:59:02.932Z"
+  "updatedAt": "2026-12-23T12:43:48.988Z"
 }
