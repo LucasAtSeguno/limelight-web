@@ -16,10 +16,10 @@
           ]
         },
         {
-          "at": "2026-12-23T12:43:48.988Z",
+          "at": "2026-12-23T17:55:14.965Z",
           "date": "2026-12-23",
           "rank": 11,
-          "total": 8313,
+          "total": 8334,
           "pagesChecked": 1,
           "above": [
             "Klaviyo: Email Marketing & SMS",
@@ -50,10 +50,10 @@
           ]
         },
         {
-          "at": "2026-12-23T12:43:48.988Z",
+          "at": "2026-12-23T17:55:14.965Z",
           "date": "2026-12-23",
           "rank": 6,
-          "total": 4425,
+          "total": 4436,
           "pagesChecked": 1,
           "above": [
             "Mailchimp Email SMS Marketing",
@@ -84,10 +84,10 @@
           ]
         },
         {
-          "at": "2026-12-23T12:43:48.988Z",
+          "at": "2026-12-23T17:55:14.965Z",
           "date": "2026-12-23",
           "rank": 8,
-          "total": 565,
+          "total": 570,
           "pagesChecked": 1,
           "above": [
             "Omnisend Email Marketing & SMS",
@@ -118,10 +118,10 @@
           ]
         },
         {
-          "at": "2026-12-23T12:43:48.988Z",
+          "at": "2026-12-23T17:55:14.965Z",
           "date": "2026-12-23",
           "rank": 8,
-          "total": 2585,
+          "total": 2592,
           "pagesChecked": 1,
           "above": [
             "Zalify: Pixel, Email & Popups",
@@ -150,10 +150,10 @@
           ]
         },
         {
-          "at": "2026-12-23T12:43:48.988Z",
+          "at": "2026-12-23T17:55:14.965Z",
           "date": "2026-12-23",
           "rank": 2,
-          "total": 6170,
+          "total": 6186,
           "pagesChecked": 1,
           "above": [
             "Rivyo ‑ Product Reviews App"
@@ -178,10 +178,10 @@
           "above": []
         },
         {
-          "at": "2026-12-23T12:43:48.988Z",
+          "at": "2026-12-23T17:55:14.965Z",
           "date": "2026-12-23",
           "rank": 1,
-          "total": 2370,
+          "total": 2377,
           "pagesChecked": 1,
           "above": []
         }
@@ -228,5 +228,5 @@
       "active": true
     }
   },
-  "updatedAt": "2026-12-23T12:43:48.988Z"
+  "updatedAt": "2026-12-23T17:55:14.965Z"
 }

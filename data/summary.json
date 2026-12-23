@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T12:43:48.988Z",
+  "updatedAt": "2026-12-23T17:55:14.965Z",
   "apps": {
     "seguno": {
       "name": "Seguno Email Marketing",
@@ -7,7 +7,7 @@
       "missing": 1,
       "removed": 4,
       "lastCrawl": {
-        "at": "2026-12-23T12:43:48.988Z",
+        "at": "2026-12-23T17:55:14.965Z",
         "total": 743,
         "crawled": 743,
         "pages": 75,
@@ -15,7 +15,7 @@
         "note": null
       },
       "week": {
-        "since": "2026-12-16T12:43:48.988Z",
+        "since": "2026-12-16T17:55:14.965Z",
         "new": 1,
         "reappeared": 0,
         "removed": 1,
@@ -92,7 +92,7 @@
       "missing": 0,
       "removed": 1,
       "lastCrawl": {
-        "at": "2026-12-23T12:43:48.988Z",
+        "at": "2026-12-23T17:55:14.965Z",
         "total": 283,
         "crawled": 283,
         "pages": 29,
@@ -100,7 +100,7 @@
         "note": null
       },
       "week": {
-        "since": "2026-12-16T12:43:48.988Z",
+        "since": "2026-12-16T17:55:14.965Z",
         "new": 0,
         "reappeared": 0,
         "removed": 0,
@@ -129,7 +129,7 @@
       "missing": 0,
       "removed": 7,
       "lastCrawl": {
-        "at": "2026-12-23T12:43:48.988Z",
+        "at": "2026-12-23T17:55:14.965Z",
         "total": 401,
         "crawled": 401,
         "pages": 41,
@@ -137,7 +137,7 @@
         "note": null
       },
       "week": {
-        "since": "2026-12-16T12:43:48.988Z",
+        "since": "2026-12-16T17:55:14.965Z",
         "new": 1,
         "reappeared": 2,
         "removed": 1,
@@ -730,5 +730,7 @@
       "backdated": true
     }
   ],
-  "rankingProblems": []
+  "rankingProblems": [
+    "category \"Email marketing\": HTTP 429 for https://apps.shopify.com/categories/marketing-and-conversion-marketing-email-marketing/all?page=1"
+  ]
 }
