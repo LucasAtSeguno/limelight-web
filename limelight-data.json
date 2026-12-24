@@ -6495,13 +6495,13 @@
           },
           "canva-connect": {
             "rating": 4.7,
-            "total": 401,
+            "total": 402,
             "stars": {
               "1": 5,
               "2": 3,
               "3": 3,
               "4": 11,
-              "5": 379
+              "5": 380
             },
             "snippets": [
               {
@@ -6526,7 +6526,7 @@
     ]
   },
   "unreplied": {
-    "checkedAt": "Dec 24, 2026, 7:43 AM",
+    "checkedAt": "Dec 24, 2026, 12:45 PM",
     "results": {
       "seguno": [
         {
@@ -6541,6 +6541,15 @@
       ],
       "bulk-discount-generator": [],
       "canva-connect": [
+        {
+          "reviewId": "2472152",
+          "store": "GlowSkin 2.0",
+          "date": "December 24, 2026",
+          "stars": 5,
+          "text": "AMAZING",
+          "ratingOnly": false,
+          "url": "https://apps.shopify.com/reviews/2472152"
+        },
         {
           "reviewId": "2470688",
           "store": "Party Wave Surf Store",
