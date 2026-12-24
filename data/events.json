@@ -2,6 +2,16 @@
   "version": 1,
   "events": [
     {
+      "at": "2026-12-24T17:45:58.698Z",
+      "app": "canva-connect",
+      "type": "new",
+      "reviewId": "2472152",
+      "store": "GlowSkin 2.0",
+      "stars": 5,
+      "reviewDate": "2026-12-24",
+      "text": "AMAZING"
+    },
+    {
       "at": "2026-12-24T12:43:46.938Z",
       "app": "seguno",
       "type": "removed",
@@ -493,5 +503,5 @@
       "count": 402
     }
   ],
-  "updatedAt": "2026-12-24T12:43:46.938Z"
+  "updatedAt": "2026-12-24T17:45:58.698Z"
 }
