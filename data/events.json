@@ -2,6 +2,17 @@
   "version": 1,
   "events": [
     {
+      "at": "2026-12-24T12:43:46.938Z",
+      "app": "seguno",
+      "type": "removed",
+      "reviewId": "804724",
+      "store": "Blue Haven Holistics",
+      "stars": 5,
+      "reviewDate": "2021-10-25",
+      "lastSeen": "2026-12-22T17:59:02.932Z",
+      "text": "I found the perfect app to integrate into my Shopify for email marketing! I love the varied options available with the templates. They are super easy to navigate and user friendly. I had an issue trying to change the integration from Flodesk to Seguno and reached out to their customer service. Unlike so many other apps/platforms, it was effortless getting in touch with them, all I needed to do was open the chat window and send my request. They were not able to help from their side but Christina went above and beyond trying to find a way to make it work. I was also having issues viewing my dashboard, I reached out and promptly received an email from Marc with instruction on how to clear my cache. It worked! The customer service I received in both instances was stellar! That for me is a big consideration when purchasing from a company. It's not only the product that counts but also that the company stands behind their product and cares enough to ensure that they provide continuing support."
+    },
+    {
       "at": "2026-12-23T12:43:48.988Z",
       "app": "seguno",
       "type": "new",
@@ -482,5 +493,5 @@
       "count": 402
     }
   ],
-  "updatedAt": "2026-12-23T17:55:14.965Z"
+  "updatedAt": "2026-12-24T12:43:46.938Z"
 }

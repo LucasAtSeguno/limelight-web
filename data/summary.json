@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-23T17:55:14.965Z",
+  "updatedAt": "2026-12-24T12:43:46.938Z",
   "apps": {
     "seguno": {
       "name": "Seguno Email Marketing",
       "active": 743,
-      "missing": 1,
-      "removed": 4,
+      "missing": 0,
+      "removed": 5,
       "lastCrawl": {
-        "at": "2026-12-23T17:55:14.965Z",
+        "at": "2026-12-24T12:43:46.938Z",
         "total": 743,
         "crawled": 743,
         "pages": 75,
@@ -15,13 +15,13 @@
         "note": null
       },
       "week": {
-        "since": "2026-12-16T17:55:14.965Z",
+        "since": "2026-12-17T12:43:46.938Z",
         "new": 1,
         "reappeared": 0,
-        "removed": 1,
+        "removed": 2,
         "reinstated": 0,
         "edited": 0,
-        "net": 0
+        "net": -1
       },
       "needsReply": [
         {
@@ -36,18 +36,17 @@
         }
       ],
       "baselineAt": "2026-11-30T19:48:07.055Z",
-      "currentlyMissing": [
+      "currentlyMissing": [],
+      "currentlyRemoved": [
         {
           "reviewId": "804724",
           "store": "Blue Haven Holistics",
           "stars": 5,
           "reviewDate": "2021-10-25",
-          "firstMissingAt": "2026-12-23T12:43:48.988Z",
-          "lastSeen": "2026-12-22T17:59:02.932Z",
-          "text": "I found the perfect app to integrate into my Shopify for email marketing! I love the varied options available with the templates. They are super easy to navigate and user friendly. I had an issue trying to change the integration from Flodesk to Seguno and reached out to their customer service. Unlik"
-        }
-      ],
-      "currentlyRemoved": [
+          "removedAt": "2026-12-23T12:43:48.988Z",
+          "text": "I found the perfect app to integrate into my Shopify for email marketing! I love the varied options available with the templates. They are super easy to navigate and user friendly. I had an issue trying to change the integration from Flodesk to Seguno and reached out to their customer service. Unlik",
+          "url": "https://apps.shopify.com/reviews/804724"
+        },
         {
           "reviewId": "420287",
           "store": "The Finland Shop",
@@ -92,7 +91,7 @@
       "missing": 0,
       "removed": 1,
       "lastCrawl": {
-        "at": "2026-12-23T17:55:14.965Z",
+        "at": "2026-12-24T12:43:46.938Z",
         "total": 283,
         "crawled": 283,
         "pages": 29,
@@ -100,7 +99,7 @@
         "note": null
       },
       "week": {
-        "since": "2026-12-16T17:55:14.965Z",
+        "since": "2026-12-17T12:43:46.938Z",
         "new": 0,
         "reappeared": 0,
         "removed": 0,
@@ -129,7 +128,7 @@
       "missing": 0,
       "removed": 7,
       "lastCrawl": {
-        "at": "2026-12-23T17:55:14.965Z",
+        "at": "2026-12-24T12:43:46.938Z",
         "total": 401,
         "crawled": 401,
         "pages": 41,
@@ -137,7 +136,7 @@
         "note": null
       },
       "week": {
-        "since": "2026-12-16T17:55:14.965Z",
+        "since": "2026-12-17T12:43:46.938Z",
         "new": 1,
         "reappeared": 2,
         "removed": 1,
@@ -267,6 +266,17 @@
     }
   },
   "recentEvents": [
+    {
+      "at": "2026-12-24T12:43:46.938Z",
+      "app": "seguno",
+      "type": "removed",
+      "reviewId": "804724",
+      "store": "Blue Haven Holistics",
+      "stars": 5,
+      "reviewDate": "2021-10-25",
+      "lastSeen": "2026-12-22T17:59:02.932Z",
+      "text": "I found the perfect app to integrate into my Shopify for email marketing! I love the varied options available with the templates. They are super easy to navigate and user friendly. I had an issue trying to change the integration from Flodesk to Seguno and reached out to their customer service. Unlike so many other apps/platforms, it was effortless getting in touch with them, all I needed to do was open the chat window and send my request. They were not able to help from their side but Christina went above and beyond trying to find a way to make it work. I was also having issues viewing my dashboard, I reached out and promptly received an email from Marc with instruction on how to clear my cache. It worked! The customer service I received in both instances was stellar! That for me is a big consideration when purchasing from a company. It's not only the product that counts but also that the company stands behind their product and cares enough to ensure that they provide continuing support."
+    },
     {
       "at": "2026-12-23T12:43:48.988Z",
       "app": "seguno",
@@ -730,7 +740,5 @@
       "backdated": true
     }
   ],
-  "rankingProblems": [
-    "category \"Email marketing\": HTTP 429 for https://apps.shopify.com/categories/marketing-and-conversion-marketing-email-marketing/all?page=1"
-  ]
+  "rankingProblems": []
 }
