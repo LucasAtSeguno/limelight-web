@@ -2,6 +2,16 @@
   "version": 1,
   "events": [
     {
+      "at": "2026-12-25T12:44:00.307Z",
+      "app": "canva-connect",
+      "type": "new",
+      "reviewId": "2472560",
+      "store": "Hu-di",
+      "stars": 5,
+      "reviewDate": "2026-12-25",
+      "text": "EXCELENT"
+    },
+    {
       "at": "2026-12-24T17:45:58.698Z",
       "app": "canva-connect",
       "type": "new",
@@ -503,5 +513,5 @@
       "count": 402
     }
   ],
-  "updatedAt": "2026-12-24T17:45:58.698Z"
+  "updatedAt": "2026-12-25T12:44:00.307Z"
 }
