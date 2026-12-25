@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T12:44:00.307Z",
+  "updatedAt": "2026-12-25T17:47:20.994Z",
   "apps": {
     "seguno": {
       "name": "Seguno Email Marketing",
@@ -7,7 +7,7 @@
       "missing": 1,
       "removed": 5,
       "lastCrawl": {
-        "at": "2026-12-25T12:44:00.307Z",
+        "at": "2026-12-25T17:47:20.994Z",
         "total": 742,
         "crawled": 742,
         "pages": 75,
@@ -15,7 +15,7 @@
         "note": null
       },
       "week": {
-        "since": "2026-12-18T12:44:00.307Z",
+        "since": "2026-12-18T17:47:20.994Z",
         "new": 1,
         "reappeared": 0,
         "removed": 1,
@@ -101,7 +101,7 @@
       "missing": 0,
       "removed": 1,
       "lastCrawl": {
-        "at": "2026-12-25T12:44:00.307Z",
+        "at": "2026-12-25T17:47:20.994Z",
         "total": 283,
         "crawled": 283,
         "pages": 29,
@@ -109,7 +109,7 @@
         "note": null
       },
       "week": {
-        "since": "2026-12-18T12:44:00.307Z",
+        "since": "2026-12-18T17:47:20.994Z",
         "new": 0,
         "reappeared": 0,
         "removed": 0,
@@ -138,7 +138,7 @@
       "missing": 1,
       "removed": 7,
       "lastCrawl": {
-        "at": "2026-12-25T12:44:00.307Z",
+        "at": "2026-12-25T17:47:20.994Z",
         "total": 402,
         "crawled": 402,
         "pages": 41,
@@ -146,7 +146,7 @@
         "note": null
       },
       "week": {
-        "since": "2026-12-18T12:44:00.307Z",
+        "since": "2026-12-18T17:47:20.994Z",
         "new": 3,
         "reappeared": 2,
         "removed": 0,
