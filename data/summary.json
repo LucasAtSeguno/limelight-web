@@ -1,29 +1,39 @@
 {
-  "updatedAt": "2026-12-25T17:47:20.994Z",
+  "updatedAt": "2026-12-26T12:43:54.664Z",
   "apps": {
     "seguno": {
       "name": "Seguno Email Marketing",
-      "active": 742,
-      "missing": 1,
-      "removed": 5,
+      "active": 743,
+      "missing": 0,
+      "removed": 6,
       "lastCrawl": {
-        "at": "2026-12-25T17:47:20.994Z",
-        "total": 742,
-        "crawled": 742,
+        "at": "2026-12-26T12:43:54.664Z",
+        "total": 743,
+        "crawled": 743,
         "pages": 75,
         "complete": true,
         "note": null
       },
       "week": {
-        "since": "2026-12-18T17:47:20.994Z",
+        "since": "2026-12-19T12:43:54.664Z",
         "new": 1,
-        "reappeared": 0,
-        "removed": 1,
+        "reappeared": 1,
+        "removed": 2,
         "reinstated": 0,
         "edited": 0,
         "net": 0
       },
       "needsReply": [
+        {
+          "reviewId": "2434606",
+          "store": "Happily Edel After",
+          "stars": 5,
+          "reviewDate": "2026-11-19",
+          "text": "",
+          "kind": "reappeared",
+          "detectedAt": "2026-12-26T12:43:54.664Z",
+          "url": "https://apps.shopify.com/reviews/2434606"
+        },
         {
           "reviewId": "1248132",
           "store": "BLOOM with BB",
@@ -36,18 +46,17 @@
         }
       ],
       "baselineAt": "2026-11-30T19:48:07.055Z",
-      "currentlyMissing": [
+      "currentlyMissing": [],
+      "currentlyRemoved": [
         {
           "reviewId": "355136",
           "store": "WYLD HOME",
           "stars": 5,
           "reviewDate": "2019-01-04",
-          "firstMissingAt": "2026-12-25T12:44:00.307Z",
-          "lastSeen": "2026-12-24T17:45:58.698Z",
-          "text": "Cracking app with very resonsive support. We have been looking for this functionality for a while now. Highly recommended and worth every penny."
-        }
-      ],
-      "currentlyRemoved": [
+          "removedAt": "2026-12-25T12:44:00.307Z",
+          "text": "Cracking app with very resonsive support. We have been looking for this functionality for a while now. Highly recommended and worth every penny.",
+          "url": "https://apps.shopify.com/reviews/355136"
+        },
         {
           "reviewId": "804724",
           "store": "Blue Haven Holistics",
@@ -101,7 +110,7 @@
       "missing": 0,
       "removed": 1,
       "lastCrawl": {
-        "at": "2026-12-25T17:47:20.994Z",
+        "at": "2026-12-26T12:43:54.664Z",
         "total": 283,
         "crawled": 283,
         "pages": 29,
@@ -109,7 +118,7 @@
         "note": null
       },
       "week": {
-        "since": "2026-12-18T17:47:20.994Z",
+        "since": "2026-12-19T12:43:54.664Z",
         "new": 0,
         "reappeared": 0,
         "removed": 0,
@@ -135,10 +144,10 @@
     "canva-connect": {
       "name": "Canva Connect",
       "active": 402,
-      "missing": 1,
-      "removed": 7,
+      "missing": 0,
+      "removed": 8,
       "lastCrawl": {
-        "at": "2026-12-25T17:47:20.994Z",
+        "at": "2026-12-26T12:43:54.664Z",
         "total": 402,
         "crawled": 402,
         "pages": 41,
@@ -146,13 +155,13 @@
         "note": null
       },
       "week": {
-        "since": "2026-12-18T17:47:20.994Z",
+        "since": "2026-12-19T12:43:54.664Z",
         "new": 3,
-        "reappeared": 2,
-        "removed": 0,
-        "reinstated": 1,
+        "reappeared": 1,
+        "removed": 1,
+        "reinstated": 0,
         "edited": 0,
-        "net": 6
+        "net": 3
       },
       "needsReply": [
         {
@@ -207,18 +216,17 @@
         }
       ],
       "baselineAt": "2026-11-30T19:48:07.055Z",
-      "currentlyMissing": [
+      "currentlyMissing": [],
+      "currentlyRemoved": [
         {
           "reviewId": "1718214",
           "store": "AOE",
           "stars": 4,
           "reviewDate": "2025-04-23",
-          "firstMissingAt": "2026-12-25T12:44:00.307Z",
-          "lastSeen": "2026-12-24T17:45:58.698Z",
-          "text": "the CANVA app is a very simple tool to use. especially as someone helping a friend with their e-commerce endeavors, CANVA makes life easy enough that my limited technical skills & knowledge are not apparent. if you are just starting out its perfect. and if you are like me then you'll love having the"
-        }
-      ],
-      "currentlyRemoved": [
+          "removedAt": "2026-12-25T12:44:00.307Z",
+          "text": "the CANVA app is a very simple tool to use. especially as someone helping a friend with their e-commerce endeavors, CANVA makes life easy enough that my limited technical skills & knowledge are not apparent. if you are just starting out its perfect. and if you are like me then you'll love having the",
+          "url": "https://apps.shopify.com/reviews/1718214"
+        },
         {
           "reviewId": "1910817",
           "store": "Optimistic Attitude",
@@ -286,6 +294,39 @@
     }
   },
   "recentEvents": [
+    {
+      "at": "2026-12-26T12:43:54.664Z",
+      "app": "seguno",
+      "type": "new",
+      "reviewId": "2434606",
+      "store": "Happily Edel After",
+      "stars": 5,
+      "reviewDate": "2026-11-19",
+      "text": "",
+      "backdated": true
+    },
+    {
+      "at": "2026-12-26T12:43:54.664Z",
+      "app": "seguno",
+      "type": "removed",
+      "reviewId": "355136",
+      "store": "WYLD HOME",
+      "stars": 5,
+      "reviewDate": "2019-01-04",
+      "lastSeen": "2026-12-24T17:45:58.698Z",
+      "text": "Cracking app with very resonsive support. We have been looking for this functionality for a while now. Highly recommended and worth every penny."
+    },
+    {
+      "at": "2026-12-26T12:43:54.664Z",
+      "app": "canva-connect",
+      "type": "removed",
+      "reviewId": "1718214",
+      "store": "AOE",
+      "stars": 4,
+      "reviewDate": "2025-04-23",
+      "lastSeen": "2026-12-24T17:45:58.698Z",
+      "text": "the CANVA app is a very simple tool to use. especially as someone helping a friend with their e-commerce endeavors, CANVA makes life easy enough that my limited technical skills & knowledge are not apparent. if you are just starting out its perfect. and if you are like me then you'll love having the CANVA app as a part of your design tool kit."
+    },
     {
       "at": "2026-12-25T12:44:00.307Z",
       "app": "canva-connect",

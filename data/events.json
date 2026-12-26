@@ -2,6 +2,39 @@
   "version": 1,
   "events": [
     {
+      "at": "2026-12-26T12:43:54.664Z",
+      "app": "seguno",
+      "type": "new",
+      "reviewId": "2434606",
+      "store": "Happily Edel After",
+      "stars": 5,
+      "reviewDate": "2026-11-19",
+      "text": "",
+      "backdated": true
+    },
+    {
+      "at": "2026-12-26T12:43:54.664Z",
+      "app": "seguno",
+      "type": "removed",
+      "reviewId": "355136",
+      "store": "WYLD HOME",
+      "stars": 5,
+      "reviewDate": "2019-01-04",
+      "lastSeen": "2026-12-24T17:45:58.698Z",
+      "text": "Cracking app with very resonsive support. We have been looking for this functionality for a while now. Highly recommended and worth every penny."
+    },
+    {
+      "at": "2026-12-26T12:43:54.664Z",
+      "app": "canva-connect",
+      "type": "removed",
+      "reviewId": "1718214",
+      "store": "AOE",
+      "stars": 4,
+      "reviewDate": "2025-04-23",
+      "lastSeen": "2026-12-24T17:45:58.698Z",
+      "text": "the CANVA app is a very simple tool to use. especially as someone helping a friend with their e-commerce endeavors, CANVA makes life easy enough that my limited technical skills & knowledge are not apparent. if you are just starting out its perfect. and if you are like me then you'll love having the CANVA app as a part of your design tool kit."
+    },
+    {
       "at": "2026-12-25T12:44:00.307Z",
       "app": "canva-connect",
       "type": "new",
@@ -513,5 +546,5 @@
       "count": 402
     }
   ],
-  "updatedAt": "2026-12-25T17:47:20.994Z"
+  "updatedAt": "2026-12-26T12:43:54.664Z"
 }
