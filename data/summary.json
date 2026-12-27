@@ -1,21 +1,21 @@
 {
-  "updatedAt": "2026-12-26T16:52:11.214Z",
+  "updatedAt": "2026-12-27T12:44:02.411Z",
   "apps": {
     "seguno": {
       "name": "Seguno Email Marketing",
-      "active": 743,
-      "missing": 0,
+      "active": 742,
+      "missing": 1,
       "removed": 6,
       "lastCrawl": {
-        "at": "2026-12-26T16:52:11.214Z",
-        "total": 743,
-        "crawled": 743,
+        "at": "2026-12-27T12:44:02.411Z",
+        "total": 742,
+        "crawled": 742,
         "pages": 75,
         "complete": true,
         "note": null
       },
       "week": {
-        "since": "2026-12-19T16:52:11.214Z",
+        "since": "2026-12-20T12:44:02.411Z",
         "new": 1,
         "reappeared": 1,
         "removed": 2,
@@ -33,20 +33,20 @@
           "kind": "reappeared",
           "detectedAt": "2026-12-26T12:43:54.664Z",
           "url": "https://apps.shopify.com/reviews/2434606"
-        },
+        }
+      ],
+      "baselineAt": "2026-11-30T19:48:07.055Z",
+      "currentlyMissing": [
         {
           "reviewId": "1248132",
           "store": "BLOOM with BB",
           "stars": 5,
           "reviewDate": "2023-12-04",
-          "text": "Seguno have been great in allowing me to keep my plan at the original price as I am still growing my email and to show their support as a result they have kept the cost of the service as is! Reach out to them for support if you can not accomodate the new higher cost- it worked for me!",
-          "kind": "reappeared",
-          "detectedAt": "2026-12-10T01:32:17.219Z",
-          "url": "https://apps.shopify.com/reviews/1248132"
+          "firstMissingAt": "2026-12-27T12:44:02.411Z",
+          "lastSeen": "2026-12-26T16:52:11.214Z",
+          "text": "Seguno have been great in allowing me to keep my plan at the original price as I am still growing my email and to show their support as a result they have kept the cost of the service as is! Reach out to them for support if you can not accomodate the new higher cost- it worked for me!"
         }
       ],
-      "baselineAt": "2026-11-30T19:48:07.055Z",
-      "currentlyMissing": [],
       "currentlyRemoved": [
         {
           "reviewId": "355136",
@@ -110,7 +110,7 @@
       "missing": 0,
       "removed": 1,
       "lastCrawl": {
-        "at": "2026-12-26T16:52:11.214Z",
+        "at": "2026-12-27T12:44:02.411Z",
         "total": 283,
         "crawled": 283,
         "pages": 29,
@@ -118,7 +118,7 @@
         "note": null
       },
       "week": {
-        "since": "2026-12-19T16:52:11.214Z",
+        "since": "2026-12-20T12:44:02.411Z",
         "new": 0,
         "reappeared": 0,
         "removed": 0,
@@ -147,7 +147,7 @@
       "missing": 0,
       "removed": 8,
       "lastCrawl": {
-        "at": "2026-12-26T16:52:11.214Z",
+        "at": "2026-12-27T12:44:02.411Z",
         "total": 402,
         "crawled": 402,
         "pages": 41,
@@ -155,13 +155,13 @@
         "note": null
       },
       "week": {
-        "since": "2026-12-19T16:52:11.214Z",
+        "since": "2026-12-20T12:44:02.411Z",
         "new": 3,
-        "reappeared": 1,
+        "reappeared": 0,
         "removed": 1,
         "reinstated": 0,
         "edited": 0,
-        "net": 3
+        "net": 2
       },
       "needsReply": [
         {
@@ -821,5 +821,7 @@
       "backdated": true
     }
   ],
-  "rankingProblems": []
+  "rankingProblems": [
+    "search \"newsletter\": HTTP 429 for https://apps.shopify.com/search?q=newsletter&page=1"
+  ]
 }
