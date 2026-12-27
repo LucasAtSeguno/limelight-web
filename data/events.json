@@ -2,6 +2,17 @@
   "version": 1,
   "events": [
     {
+      "at": "2026-12-27T17:24:19.266Z",
+      "app": "canva-connect",
+      "type": "new",
+      "reviewId": "1699623",
+      "store": "See Chelle Sell",
+      "stars": 5,
+      "reviewDate": "2025-03-24",
+      "text": "I love being able to create in Canva and immediately upload it to my online boutique.",
+      "backdated": true
+    },
+    {
       "at": "2026-12-26T12:43:54.664Z",
       "app": "seguno",
       "type": "new",
@@ -546,5 +557,5 @@
       "count": 402
     }
   ],
-  "updatedAt": "2026-12-27T12:44:02.411Z"
+  "updatedAt": "2026-12-27T17:24:19.266Z"
 }

@@ -64,10 +64,10 @@
           ]
         },
         {
-          "at": "2026-12-27T12:44:02.411Z",
+          "at": "2026-12-27T17:24:19.266Z",
           "date": "2026-12-27",
           "rank": 11,
-          "total": 8427,
+          "total": 8429,
           "pagesChecked": 1,
           "above": [
             "Shopify Forms",
@@ -146,10 +146,10 @@
           ]
         },
         {
-          "at": "2026-12-27T12:44:02.411Z",
+          "at": "2026-12-27T17:24:19.266Z",
           "date": "2026-12-27",
           "rank": 6,
-          "total": 4495,
+          "total": 4493,
           "pagesChecked": 1,
           "above": [
             "Mailchimp Email SMS Marketing",
@@ -228,10 +228,16 @@
           ]
         },
         {
-          "at": "2026-12-27T12:44:02.411Z",
+          "at": "2026-12-27T17:24:19.266Z",
           "date": "2026-12-27",
-          "rank": null,
-          "error": "HTTP 429 for https://apps.shopify.com/search?q=newsletter&page=1"
+          "rank": 7,
+          "total": 575,
+          "pagesChecked": 1,
+          "above": [
+            "Shopify Flow",
+            "Omnisend Email Marketing & SMS",
+            "Mailchimp Email SMS Marketing"
+          ]
         }
       ],
       "app": "seguno",
@@ -304,10 +310,10 @@
           ]
         },
         {
-          "at": "2026-12-27T12:44:02.411Z",
+          "at": "2026-12-27T17:24:19.266Z",
           "date": "2026-12-27",
           "rank": 7,
-          "total": 2636,
+          "total": 2634,
           "pagesChecked": 1,
           "above": [
             "Grid & Pixel Email‑SMS‑Popups",
@@ -376,10 +382,10 @@
           ]
         },
         {
-          "at": "2026-12-27T12:44:02.411Z",
+          "at": "2026-12-27T17:24:19.266Z",
           "date": "2026-12-27",
           "rank": 2,
-          "total": 6301,
+          "total": 6302,
           "pagesChecked": 1,
           "above": [
             "Rivyo ‑ Product Reviews App"
@@ -436,10 +442,10 @@
           "above": []
         },
         {
-          "at": "2026-12-27T12:44:02.411Z",
+          "at": "2026-12-27T17:24:19.266Z",
           "date": "2026-12-27",
           "rank": 1,
-          "total": 2410,
+          "total": 2408,
           "pagesChecked": 1,
           "above": []
         }
@@ -514,7 +520,7 @@
           ]
         },
         {
-          "at": "2026-12-27T12:44:02.411Z",
+          "at": "2026-12-27T17:24:19.266Z",
           "date": "2026-12-27",
           "rank": 13,
           "total": 422,
@@ -534,5 +540,5 @@
       "active": true
     }
   },
-  "updatedAt": "2026-12-27T12:44:02.411Z"
+  "updatedAt": "2026-12-27T17:24:19.266Z"
 }
