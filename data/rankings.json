@@ -76,10 +76,10 @@
           ]
         },
         {
-          "at": "2026-12-28T12:43:54.934Z",
+          "at": "2026-12-28T21:31:29.312Z",
           "date": "2026-12-28",
           "rank": 11,
-          "total": 8455,
+          "total": 8470,
           "pagesChecked": 1,
           "above": [
             "Shopify Forms",
@@ -170,10 +170,10 @@
           ]
         },
         {
-          "at": "2026-12-28T12:43:54.934Z",
+          "at": "2026-12-28T21:31:29.312Z",
           "date": "2026-12-28",
           "rank": 6,
-          "total": 4496,
+          "total": 4513,
           "pagesChecked": 1,
           "above": [
             "Mailchimp Email SMS Marketing",
@@ -264,10 +264,10 @@
           ]
         },
         {
-          "at": "2026-12-28T12:43:54.934Z",
+          "at": "2026-12-28T21:31:29.312Z",
           "date": "2026-12-28",
           "rank": 7,
-          "total": 579,
+          "total": 580,
           "pagesChecked": 1,
           "above": [
             "Shopify Flow",
@@ -358,10 +358,10 @@
           ]
         },
         {
-          "at": "2026-12-28T12:43:54.934Z",
+          "at": "2026-12-28T21:31:29.312Z",
           "date": "2026-12-28",
           "rank": 7,
-          "total": 2637,
+          "total": 2639,
           "pagesChecked": 1,
           "above": [
             "Grid & Pixel Email‑SMS‑Popups",
@@ -440,10 +440,10 @@
           ]
         },
         {
-          "at": "2026-12-28T12:43:54.934Z",
+          "at": "2026-12-28T21:31:29.312Z",
           "date": "2026-12-28",
           "rank": 2,
-          "total": 6318,
+          "total": 6345,
           "pagesChecked": 1,
           "above": [
             "Rivyo ‑ Product Reviews App"
@@ -508,10 +508,10 @@
           "above": []
         },
         {
-          "at": "2026-12-28T12:43:54.934Z",
+          "at": "2026-12-28T21:31:29.312Z",
           "date": "2026-12-28",
           "rank": 1,
-          "total": 2408,
+          "total": 2411,
           "pagesChecked": 1,
           "above": []
         }
@@ -598,10 +598,10 @@
           ]
         },
         {
-          "at": "2026-12-28T12:43:54.934Z",
+          "at": "2026-12-28T21:31:29.312Z",
           "date": "2026-12-28",
           "rank": 13,
-          "total": 424,
+          "total": 423,
           "pagesChecked": 1,
           "above": [
             "Brevo PushOwl: Email,Push,SMS",
@@ -618,5 +618,5 @@
       "active": true
     }
   },
-  "updatedAt": "2026-12-28T12:43:54.934Z"
+  "updatedAt": "2026-12-28T21:31:29.312Z"
 }
