@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-27T17:24:19.266Z",
+  "updatedAt": "2026-12-28T12:43:54.934Z",
   "apps": {
     "seguno": {
       "name": "Seguno Email Marketing",
       "active": 742,
-      "missing": 1,
-      "removed": 6,
+      "missing": 0,
+      "removed": 7,
       "lastCrawl": {
-        "at": "2026-12-27T17:24:19.266Z",
+        "at": "2026-12-28T12:43:54.934Z",
         "total": 742,
         "crawled": 742,
         "pages": 75,
@@ -15,13 +15,13 @@
         "note": null
       },
       "week": {
-        "since": "2026-12-20T17:24:19.266Z",
+        "since": "2026-12-21T12:43:54.934Z",
         "new": 1,
         "reappeared": 1,
-        "removed": 2,
+        "removed": 3,
         "reinstated": 0,
         "edited": 0,
-        "net": 0
+        "net": -1
       },
       "needsReply": [
         {
@@ -36,18 +36,17 @@
         }
       ],
       "baselineAt": "2026-11-30T19:48:07.055Z",
-      "currentlyMissing": [
+      "currentlyMissing": [],
+      "currentlyRemoved": [
         {
           "reviewId": "1248132",
           "store": "BLOOM with BB",
           "stars": 5,
           "reviewDate": "2023-12-04",
-          "firstMissingAt": "2026-12-27T12:44:02.411Z",
-          "lastSeen": "2026-12-26T16:52:11.214Z",
-          "text": "Seguno have been great in allowing me to keep my plan at the original price as I am still growing my email and to show their support as a result they have kept the cost of the service as is! Reach out to them for support if you can not accomodate the new higher cost- it worked for me!"
-        }
-      ],
-      "currentlyRemoved": [
+          "removedAt": "2026-12-27T12:44:02.411Z",
+          "text": "Seguno have been great in allowing me to keep my plan at the original price as I am still growing my email and to show their support as a result they have kept the cost of the service as is! Reach out to them for support if you can not accomodate the new higher cost- it worked for me!",
+          "url": "https://apps.shopify.com/reviews/1248132"
+        },
         {
           "reviewId": "355136",
           "store": "WYLD HOME",
@@ -110,7 +109,7 @@
       "missing": 0,
       "removed": 1,
       "lastCrawl": {
-        "at": "2026-12-27T17:24:19.266Z",
+        "at": "2026-12-28T12:43:54.934Z",
         "total": 283,
         "crawled": 283,
         "pages": 29,
@@ -118,7 +117,7 @@
         "note": null
       },
       "week": {
-        "since": "2026-12-20T17:24:19.266Z",
+        "since": "2026-12-21T12:43:54.934Z",
         "new": 0,
         "reappeared": 0,
         "removed": 0,
@@ -143,25 +142,25 @@
     },
     "canva-connect": {
       "name": "Canva Connect",
-      "active": 403,
+      "active": 404,
       "missing": 0,
       "removed": 8,
       "lastCrawl": {
-        "at": "2026-12-27T17:24:19.266Z",
-        "total": 403,
-        "crawled": 403,
+        "at": "2026-12-28T12:43:54.934Z",
+        "total": 404,
+        "crawled": 404,
         "pages": 41,
         "complete": true,
         "note": null
       },
       "week": {
-        "since": "2026-12-20T17:24:19.266Z",
-        "new": 3,
+        "since": "2026-12-21T12:43:54.934Z",
+        "new": 4,
         "reappeared": 1,
         "removed": 1,
         "reinstated": 0,
         "edited": 0,
-        "net": 3
+        "net": 4
       },
       "needsReply": [
         {
@@ -304,6 +303,27 @@
     }
   },
   "recentEvents": [
+    {
+      "at": "2026-12-28T12:43:54.934Z",
+      "app": "seguno",
+      "type": "removed",
+      "reviewId": "1248132",
+      "store": "BLOOM with BB",
+      "stars": 5,
+      "reviewDate": "2023-12-04",
+      "lastSeen": "2026-12-26T16:52:11.214Z",
+      "text": "Seguno have been great in allowing me to keep my plan at the original price as I am still growing my email and to show their support as a result they have kept the cost of the service as is! Reach out to them for support if you can not accomodate the new higher cost- it worked for me!"
+    },
+    {
+      "at": "2026-12-28T12:43:54.934Z",
+      "app": "canva-connect",
+      "type": "new",
+      "reviewId": "2474325",
+      "store": "Brian’s Enterprise ",
+      "stars": 5,
+      "reviewDate": "2026-12-28",
+      "text": "A good app to build your store on! Worth the investment!"
+    },
     {
       "at": "2026-12-27T17:24:19.266Z",
       "app": "canva-connect",
@@ -818,28 +838,6 @@
       "reviewDate": "2026-08-14",
       "lastSeen": "2026-12-02T16:46:12.611Z",
       "text": "Es la mejor opción"
-    },
-    {
-      "at": "2026-12-03T12:43:43.226Z",
-      "app": "seguno",
-      "type": "removed",
-      "reviewId": "1382292",
-      "store": "Kamatista ",
-      "stars": 5,
-      "reviewDate": "2024-04-21",
-      "lastSeen": "2026-12-01T14:48:02.303Z",
-      "text": "Es una buena herramienta para los emprendedores"
-    },
-    {
-      "at": "2026-12-02T16:46:12.611Z",
-      "app": "seguno",
-      "type": "new",
-      "reviewId": "496519",
-      "store": "Blue Action Tackle",
-      "stars": 5,
-      "reviewDate": "2020-01-15",
-      "text": "Very easy to configure, even for the novice. Templates, custom options and flow are terrific to get up and running quickly and efficiently. Plus, the support is outstanding.",
-      "backdated": true
     }
   ],
   "rankingProblems": []

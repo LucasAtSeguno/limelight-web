@@ -2,6 +2,27 @@
   "version": 1,
   "events": [
     {
+      "at": "2026-12-28T12:43:54.934Z",
+      "app": "seguno",
+      "type": "removed",
+      "reviewId": "1248132",
+      "store": "BLOOM with BB",
+      "stars": 5,
+      "reviewDate": "2023-12-04",
+      "lastSeen": "2026-12-26T16:52:11.214Z",
+      "text": "Seguno have been great in allowing me to keep my plan at the original price as I am still growing my email and to show their support as a result they have kept the cost of the service as is! Reach out to them for support if you can not accomodate the new higher cost- it worked for me!"
+    },
+    {
+      "at": "2026-12-28T12:43:54.934Z",
+      "app": "canva-connect",
+      "type": "new",
+      "reviewId": "2474325",
+      "store": "Brian’s Enterprise ",
+      "stars": 5,
+      "reviewDate": "2026-12-28",
+      "text": "A good app to build your store on! Worth the investment!"
+    },
+    {
       "at": "2026-12-27T17:24:19.266Z",
       "app": "canva-connect",
       "type": "new",
@@ -557,5 +578,5 @@
       "count": 402
     }
   ],
-  "updatedAt": "2026-12-27T17:24:19.266Z"
+  "updatedAt": "2026-12-28T12:43:54.934Z"
 }
