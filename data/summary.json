@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T18:50:59.658Z",
+  "updatedAt": "2026-12-30T12:43:46.791Z",
   "apps": {
     "seguno": {
       "name": "Seguno Email Marketing",
@@ -7,7 +7,7 @@
       "missing": 0,
       "removed": 7,
       "lastCrawl": {
-        "at": "2026-12-29T18:50:59.658Z",
+        "at": "2026-12-30T12:43:46.791Z",
         "total": 742,
         "crawled": 742,
         "pages": 75,
@@ -15,7 +15,7 @@
         "note": null
       },
       "week": {
-        "since": "2026-12-22T18:50:59.658Z",
+        "since": "2026-12-23T12:43:46.791Z",
         "new": 1,
         "reappeared": 1,
         "removed": 3,
@@ -109,7 +109,7 @@
       "missing": 0,
       "removed": 1,
       "lastCrawl": {
-        "at": "2026-12-29T18:50:59.658Z",
+        "at": "2026-12-30T12:43:46.791Z",
         "total": 283,
         "crawled": 283,
         "pages": 29,
@@ -117,7 +117,7 @@
         "note": null
       },
       "week": {
-        "since": "2026-12-22T18:50:59.658Z",
+        "since": "2026-12-23T12:43:46.791Z",
         "new": 0,
         "reappeared": 0,
         "removed": 0,
@@ -142,19 +142,19 @@
     },
     "canva-connect": {
       "name": "Canva Connect",
-      "active": 404,
-      "missing": 0,
+      "active": 402,
+      "missing": 2,
       "removed": 8,
       "lastCrawl": {
-        "at": "2026-12-29T18:50:59.658Z",
-        "total": 404,
-        "crawled": 404,
+        "at": "2026-12-30T12:43:46.791Z",
+        "total": 402,
+        "crawled": 402,
         "pages": 41,
         "complete": true,
         "note": null
       },
       "week": {
-        "since": "2026-12-22T18:50:59.658Z",
+        "since": "2026-12-23T12:43:46.791Z",
         "new": 4,
         "reappeared": 1,
         "removed": 1,
@@ -225,7 +225,26 @@
         }
       ],
       "baselineAt": "2026-11-30T19:48:07.055Z",
-      "currentlyMissing": [],
+      "currentlyMissing": [
+        {
+          "reviewId": "1727690",
+          "store": "ResilScents",
+          "stars": 5,
+          "reviewDate": "2025-05-08",
+          "firstMissingAt": "2026-12-30T12:43:46.791Z",
+          "lastSeen": "2026-12-29T18:50:59.658Z",
+          "text": "Game-Changer for My Small Business\n\nAs a small business owner juggling candles, merch, and marketing, Canva has been a lifesaver. I use it daily for product labels, social media posts, event flyers, and even sublimation designs. The templates are clean, the drag-and-drop interface is stupid easy, an"
+        },
+        {
+          "reviewId": "2344802",
+          "store": "VYROFIT",
+          "stars": 4,
+          "reviewDate": "2026-09-01",
+          "firstMissingAt": "2026-12-30T12:43:46.791Z",
+          "lastSeen": "2026-12-29T18:50:59.658Z",
+          "text": ""
+        }
+      ],
       "currentlyRemoved": [
         {
           "reviewId": "1718214",
