@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T12:43:42.433Z",
+  "updatedAt": "2026-12-31T18:47:45.577Z",
   "apps": {
     "seguno": {
       "name": "Seguno Email Marketing",
@@ -7,7 +7,7 @@
       "missing": 0,
       "removed": 7,
       "lastCrawl": {
-        "at": "2026-12-31T12:43:42.433Z",
+        "at": "2026-12-31T18:47:45.577Z",
         "total": 742,
         "crawled": 742,
         "pages": 75,
@@ -15,13 +15,13 @@
         "note": null
       },
       "week": {
-        "since": "2026-12-24T12:43:42.433Z",
+        "since": "2026-12-24T18:47:45.577Z",
         "new": 0,
         "reappeared": 1,
-        "removed": 3,
+        "removed": 2,
         "reinstated": 0,
         "edited": 0,
-        "net": -2
+        "net": -1
       },
       "needsReply": [
         {
@@ -109,7 +109,7 @@
       "missing": 0,
       "removed": 1,
       "lastCrawl": {
-        "at": "2026-12-31T12:43:42.433Z",
+        "at": "2026-12-31T18:47:45.577Z",
         "total": 283,
         "crawled": 283,
         "pages": 29,
@@ -117,7 +117,7 @@
         "note": null
       },
       "week": {
-        "since": "2026-12-24T12:43:42.433Z",
+        "since": "2026-12-24T18:47:45.577Z",
         "new": 0,
         "reappeared": 0,
         "removed": 0,
@@ -142,25 +142,25 @@
     },
     "canva-connect": {
       "name": "Canva Connect",
-      "active": 401,
-      "missing": 1,
+      "active": 402,
+      "missing": 0,
       "removed": 10,
       "lastCrawl": {
-        "at": "2026-12-31T12:43:42.433Z",
-        "total": 401,
-        "crawled": 401,
+        "at": "2026-12-31T18:47:45.577Z",
+        "total": 402,
+        "crawled": 402,
         "pages": 41,
         "complete": true,
         "note": null
       },
       "week": {
-        "since": "2026-12-24T12:43:42.433Z",
-        "new": 3,
+        "since": "2026-12-24T18:47:45.577Z",
+        "new": 2,
         "reappeared": 1,
         "removed": 3,
         "reinstated": 0,
         "edited": 0,
-        "net": 1
+        "net": 0
       },
       "needsReply": [
         {
@@ -225,17 +225,7 @@
         }
       ],
       "baselineAt": "2026-11-30T19:48:07.055Z",
-      "currentlyMissing": [
-        {
-          "reviewId": "1818415",
-          "store": "Estilo Femenino",
-          "stars": 5,
-          "reviewDate": "2025-07-29",
-          "firstMissingAt": "2026-12-31T12:43:42.433Z",
-          "lastSeen": "2026-12-30T18:28:07.418Z",
-          "text": "Deberian conocerla es muy amigable, y los catalogos quedan super bellos pra promocionar los productos de la tienda"
-        }
-      ],
+      "currentlyMissing": [],
       "currentlyRemoved": [
         {
           "reviewId": "1727690",
