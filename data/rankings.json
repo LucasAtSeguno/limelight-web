@@ -110,6 +110,18 @@
             "Shopify Forms",
             "Brevo PushOwl: Email,Push,SMS"
           ]
+        },
+        {
+          "at": "2026-12-31T12:43:42.433Z",
+          "date": "2026-12-31",
+          "rank": 10,
+          "total": 8586,
+          "pagesChecked": 1,
+          "above": [
+            "Klaviyo: Email Marketing & SMS",
+            "Shopify Forms",
+            "Brevo PushOwl: Email,Push,SMS"
+          ]
         }
       ],
       "app": "seguno",
@@ -222,6 +234,18 @@
           "date": "2026-12-30",
           "rank": 6,
           "total": 4564,
+          "pagesChecked": 1,
+          "above": [
+            "Mailchimp Email SMS Marketing",
+            "Klaviyo: Email Marketing & SMS",
+            "Omnisend Email Marketing & SMS"
+          ]
+        },
+        {
+          "at": "2026-12-31T12:43:42.433Z",
+          "date": "2026-12-31",
+          "rank": 6,
+          "total": 4572,
           "pagesChecked": 1,
           "above": [
             "Mailchimp Email SMS Marketing",
@@ -346,6 +370,18 @@
             "Omnisend Email Marketing & SMS",
             "Mailchimp Email SMS Marketing"
           ]
+        },
+        {
+          "at": "2026-12-31T12:43:42.433Z",
+          "date": "2026-12-31",
+          "rank": 7,
+          "total": 581,
+          "pagesChecked": 1,
+          "above": [
+            "Shopify Flow",
+            "Omnisend Email Marketing & SMS",
+            "Mailchimp Email SMS Marketing"
+          ]
         }
       ],
       "app": "seguno",
@@ -464,6 +500,18 @@
             "Pinpoint: Social Sales Agent",
             "Kaching Popup Email Marketing"
           ]
+        },
+        {
+          "at": "2026-12-31T12:43:42.433Z",
+          "date": "2026-12-31",
+          "rank": 7,
+          "total": 2673,
+          "pagesChecked": 1,
+          "above": [
+            "SEA Post Purchase Survey Quiz",
+            "Grid & Pixel Email Marketing",
+            "Kaching Popup Email Marketing"
+          ]
         }
       ],
       "app": "seguno",
@@ -564,6 +612,16 @@
           "above": [
             "Rivyo ‑ Product Reviews App"
           ]
+        },
+        {
+          "at": "2026-12-31T12:43:42.433Z",
+          "date": "2026-12-31",
+          "rank": 2,
+          "total": 6442,
+          "pagesChecked": 1,
+          "above": [
+            "Rivyo ‑ Product Reviews App"
+          ]
         }
       ],
       "app": "seguno",
@@ -642,6 +700,14 @@
         {
           "at": "2026-12-30T18:28:07.418Z",
           "date": "2026-12-30",
+          "rank": 1,
+          "total": 2442,
+          "pagesChecked": 1,
+          "above": []
+        },
+        {
+          "at": "2026-12-31T12:43:42.433Z",
+          "date": "2026-12-31",
           "rank": 1,
           "total": 2442,
           "pagesChecked": 1,
@@ -764,6 +830,18 @@
             "Brevo PushOwl: Email,Push,SMS",
             "Kaching Popup Email Marketing"
           ]
+        },
+        {
+          "at": "2026-12-31T12:43:42.433Z",
+          "date": "2026-12-31",
+          "rank": 13,
+          "total": 424,
+          "pagesChecked": 1,
+          "above": [
+            "Shopify Messaging",
+            "Brevo PushOwl: Email,Push,SMS",
+            "Kaching Popup Email Marketing"
+          ]
         }
       ],
       "app": "seguno",
@@ -774,5 +852,5 @@
       "active": true
     }
   },
-  "updatedAt": "2026-12-30T18:28:07.418Z"
+  "updatedAt": "2026-12-31T12:43:42.433Z"
 }

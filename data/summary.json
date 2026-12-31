@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T18:28:07.418Z",
+  "updatedAt": "2026-12-31T12:43:42.433Z",
   "apps": {
     "seguno": {
       "name": "Seguno Email Marketing",
@@ -7,7 +7,7 @@
       "missing": 0,
       "removed": 7,
       "lastCrawl": {
-        "at": "2026-12-30T18:28:07.418Z",
+        "at": "2026-12-31T12:43:42.433Z",
         "total": 742,
         "crawled": 742,
         "pages": 75,
@@ -15,7 +15,7 @@
         "note": null
       },
       "week": {
-        "since": "2026-12-23T18:28:07.418Z",
+        "since": "2026-12-24T12:43:42.433Z",
         "new": 0,
         "reappeared": 1,
         "removed": 3,
@@ -109,7 +109,7 @@
       "missing": 0,
       "removed": 1,
       "lastCrawl": {
-        "at": "2026-12-30T18:28:07.418Z",
+        "at": "2026-12-31T12:43:42.433Z",
         "total": 283,
         "crawled": 283,
         "pages": 29,
@@ -117,7 +117,7 @@
         "note": null
       },
       "week": {
-        "since": "2026-12-23T18:28:07.418Z",
+        "since": "2026-12-24T12:43:42.433Z",
         "new": 0,
         "reappeared": 0,
         "removed": 0,
@@ -142,25 +142,25 @@
     },
     "canva-connect": {
       "name": "Canva Connect",
-      "active": 402,
-      "missing": 2,
-      "removed": 8,
+      "active": 401,
+      "missing": 1,
+      "removed": 10,
       "lastCrawl": {
-        "at": "2026-12-30T18:28:07.418Z",
-        "total": 402,
-        "crawled": 402,
+        "at": "2026-12-31T12:43:42.433Z",
+        "total": 401,
+        "crawled": 401,
         "pages": 41,
         "complete": true,
         "note": null
       },
       "week": {
-        "since": "2026-12-23T18:28:07.418Z",
+        "since": "2026-12-24T12:43:42.433Z",
         "new": 3,
         "reappeared": 1,
-        "removed": 1,
+        "removed": 3,
         "reinstated": 0,
         "edited": 0,
-        "net": 3
+        "net": 1
       },
       "needsReply": [
         {
@@ -227,25 +227,34 @@
       "baselineAt": "2026-11-30T19:48:07.055Z",
       "currentlyMissing": [
         {
+          "reviewId": "1818415",
+          "store": "Estilo Femenino",
+          "stars": 5,
+          "reviewDate": "2025-07-29",
+          "firstMissingAt": "2026-12-31T12:43:42.433Z",
+          "lastSeen": "2026-12-30T18:28:07.418Z",
+          "text": "Deberian conocerla es muy amigable, y los catalogos quedan super bellos pra promocionar los productos de la tienda"
+        }
+      ],
+      "currentlyRemoved": [
+        {
           "reviewId": "1727690",
           "store": "ResilScents",
           "stars": 5,
           "reviewDate": "2025-05-08",
-          "firstMissingAt": "2026-12-30T12:43:46.791Z",
-          "lastSeen": "2026-12-29T18:50:59.658Z",
-          "text": "Game-Changer for My Small Business\n\nAs a small business owner juggling candles, merch, and marketing, Canva has been a lifesaver. I use it daily for product labels, social media posts, event flyers, and even sublimation designs. The templates are clean, the drag-and-drop interface is stupid easy, an"
+          "removedAt": "2026-12-30T12:43:46.791Z",
+          "text": "Game-Changer for My Small Business\n\nAs a small business owner juggling candles, merch, and marketing, Canva has been a lifesaver. I use it daily for product labels, social media posts, event flyers, and even sublimation designs. The templates are clean, the drag-and-drop interface is stupid easy, an",
+          "url": "https://apps.shopify.com/reviews/1727690"
         },
         {
           "reviewId": "2344802",
           "store": "VYROFIT",
           "stars": 4,
           "reviewDate": "2026-09-01",
-          "firstMissingAt": "2026-12-30T12:43:46.791Z",
-          "lastSeen": "2026-12-29T18:50:59.658Z",
-          "text": ""
-        }
-      ],
-      "currentlyRemoved": [
+          "removedAt": "2026-12-30T12:43:46.791Z",
+          "text": "",
+          "url": "https://apps.shopify.com/reviews/2344802"
+        },
         {
           "reviewId": "1718214",
           "store": "AOE",
@@ -322,6 +331,28 @@
     }
   },
   "recentEvents": [
+    {
+      "at": "2026-12-31T12:43:42.433Z",
+      "app": "canva-connect",
+      "type": "removed",
+      "reviewId": "1727690",
+      "store": "ResilScents",
+      "stars": 5,
+      "reviewDate": "2025-05-08",
+      "lastSeen": "2026-12-29T18:50:59.658Z",
+      "text": "Game-Changer for My Small Business\n\nAs a small business owner juggling candles, merch, and marketing, Canva has been a lifesaver. I use it daily for product labels, social media posts, event flyers, and even sublimation designs. The templates are clean, the drag-and-drop interface is stupid easy, and the brand kit keeps everything consistent across the board. I’ve tried other design tools, but Canva just gets it — whether I’m designing on my laptop or phone. 10/10 recommend for any creative entrepreneur who wants pro-quality graphics without the learning curve."
+    },
+    {
+      "at": "2026-12-31T12:43:42.433Z",
+      "app": "canva-connect",
+      "type": "removed",
+      "reviewId": "2344802",
+      "store": "VYROFIT",
+      "stars": 4,
+      "reviewDate": "2026-09-01",
+      "lastSeen": "2026-12-29T18:50:59.658Z",
+      "text": ""
+    },
     {
       "at": "2026-12-28T12:43:54.934Z",
       "app": "seguno",
@@ -835,28 +866,6 @@
       "reviewDate": "2025-03-04",
       "lastSeen": "2026-12-02T16:46:12.611Z",
       "text": "This app is so helpful and makes the imaging process so easy. You don't have to download from Canva, just upload it. You'll have access to all of your designs. Shopify and Canva work together, and it's awesome!"
-    },
-    {
-      "at": "2026-12-03T13:29:15.329Z",
-      "app": "canva-connect",
-      "type": "removed",
-      "reviewId": "2151437",
-      "store": "Ogtsinktown ",
-      "stars": 5,
-      "reviewDate": "2026-04-06",
-      "lastSeen": "2026-12-02T16:46:12.611Z",
-      "text": "I Canva is great easy to use and everything runs smoothly"
-    },
-    {
-      "at": "2026-12-03T13:29:15.329Z",
-      "app": "canva-connect",
-      "type": "removed",
-      "reviewId": "2322533",
-      "store": "Casa Plena",
-      "stars": 5,
-      "reviewDate": "2026-08-14",
-      "lastSeen": "2026-12-02T16:46:12.611Z",
-      "text": "Es la mejor opción"
     }
   ],
   "rankingProblems": []

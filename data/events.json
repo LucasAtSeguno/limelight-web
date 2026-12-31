@@ -2,6 +2,28 @@
   "version": 1,
   "events": [
     {
+      "at": "2026-12-31T12:43:42.433Z",
+      "app": "canva-connect",
+      "type": "removed",
+      "reviewId": "1727690",
+      "store": "ResilScents",
+      "stars": 5,
+      "reviewDate": "2025-05-08",
+      "lastSeen": "2026-12-29T18:50:59.658Z",
+      "text": "Game-Changer for My Small Business\n\nAs a small business owner juggling candles, merch, and marketing, Canva has been a lifesaver. I use it daily for product labels, social media posts, event flyers, and even sublimation designs. The templates are clean, the drag-and-drop interface is stupid easy, and the brand kit keeps everything consistent across the board. I’ve tried other design tools, but Canva just gets it — whether I’m designing on my laptop or phone. 10/10 recommend for any creative entrepreneur who wants pro-quality graphics without the learning curve."
+    },
+    {
+      "at": "2026-12-31T12:43:42.433Z",
+      "app": "canva-connect",
+      "type": "removed",
+      "reviewId": "2344802",
+      "store": "VYROFIT",
+      "stars": 4,
+      "reviewDate": "2026-09-01",
+      "lastSeen": "2026-12-29T18:50:59.658Z",
+      "text": ""
+    },
+    {
       "at": "2026-12-28T12:43:54.934Z",
       "app": "seguno",
       "type": "removed",
@@ -578,5 +600,5 @@
       "count": 402
     }
   ],
-  "updatedAt": "2026-12-30T18:28:07.418Z"
+  "updatedAt": "2026-12-31T12:43:42.433Z"
 }
