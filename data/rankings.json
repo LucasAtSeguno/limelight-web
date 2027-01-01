@@ -124,10 +124,10 @@
           ]
         },
         {
-          "at": "2027-01-01T12:43:45.675Z",
+          "at": "2027-01-01T18:53:06.322Z",
           "date": "2027-01-01",
           "rank": 10,
-          "total": 8610,
+          "total": 8623,
           "pagesChecked": 1,
           "above": [
             "Klaviyo: Email Marketing & SMS",
@@ -266,10 +266,10 @@
           ]
         },
         {
-          "at": "2027-01-01T12:43:45.675Z",
+          "at": "2027-01-01T18:53:06.322Z",
           "date": "2027-01-01",
           "rank": 6,
-          "total": 4593,
+          "total": 4591,
           "pagesChecked": 1,
           "above": [
             "Mailchimp Email SMS Marketing",
@@ -408,10 +408,10 @@
           ]
         },
         {
-          "at": "2027-01-01T12:43:45.675Z",
+          "at": "2027-01-01T18:53:06.322Z",
           "date": "2027-01-01",
           "rank": 7,
-          "total": 581,
+          "total": 579,
           "pagesChecked": 1,
           "above": [
             "Shopify Flow",
@@ -550,10 +550,10 @@
           ]
         },
         {
-          "at": "2027-01-01T12:43:45.675Z",
+          "at": "2027-01-01T18:53:06.322Z",
           "date": "2027-01-01",
           "rank": 7,
-          "total": 2684,
+          "total": 2685,
           "pagesChecked": 1,
           "above": [
             "SEA Post Purchase Survey Quiz",
@@ -672,10 +672,10 @@
           ]
         },
         {
-          "at": "2027-01-01T12:43:45.675Z",
+          "at": "2027-01-01T18:53:06.322Z",
           "date": "2027-01-01",
           "rank": 2,
-          "total": 6488,
+          "total": 6495,
           "pagesChecked": 1,
           "above": [
             "Rivyo ‑ Product Reviews App"
@@ -772,10 +772,10 @@
           "above": []
         },
         {
-          "at": "2027-01-01T12:43:45.675Z",
+          "at": "2027-01-01T18:53:06.322Z",
           "date": "2027-01-01",
           "rank": 1,
-          "total": 2450,
+          "total": 2451,
           "pagesChecked": 1,
           "above": []
         }
@@ -910,7 +910,7 @@
           ]
         },
         {
-          "at": "2027-01-01T12:43:45.675Z",
+          "at": "2027-01-01T18:53:06.322Z",
           "date": "2027-01-01",
           "rank": 12,
           "total": 424,
@@ -930,5 +930,5 @@
       "active": true
     }
   },
-  "updatedAt": "2027-01-01T12:43:45.675Z"
+  "updatedAt": "2027-01-01T18:53:06.322Z"
 }
