@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T18:47:45.577Z",
+  "updatedAt": "2027-01-01T12:43:45.675Z",
   "apps": {
     "seguno": {
       "name": "Seguno Email Marketing",
@@ -7,7 +7,7 @@
       "missing": 0,
       "removed": 7,
       "lastCrawl": {
-        "at": "2026-12-31T18:47:45.577Z",
+        "at": "2027-01-01T12:43:45.675Z",
         "total": 742,
         "crawled": 742,
         "pages": 75,
@@ -15,7 +15,7 @@
         "note": null
       },
       "week": {
-        "since": "2026-12-24T18:47:45.577Z",
+        "since": "2026-12-25T12:43:45.675Z",
         "new": 0,
         "reappeared": 1,
         "removed": 2,
@@ -109,7 +109,7 @@
       "missing": 0,
       "removed": 1,
       "lastCrawl": {
-        "at": "2026-12-31T18:47:45.577Z",
+        "at": "2027-01-01T12:43:45.675Z",
         "total": 283,
         "crawled": 283,
         "pages": 29,
@@ -117,7 +117,7 @@
         "note": null
       },
       "week": {
-        "since": "2026-12-24T18:47:45.577Z",
+        "since": "2026-12-25T12:43:45.675Z",
         "new": 0,
         "reappeared": 0,
         "removed": 0,
@@ -142,27 +142,37 @@
     },
     "canva-connect": {
       "name": "Canva Connect",
-      "active": 402,
+      "active": 403,
       "missing": 0,
       "removed": 10,
       "lastCrawl": {
-        "at": "2026-12-31T18:47:45.577Z",
-        "total": 402,
-        "crawled": 402,
+        "at": "2027-01-01T12:43:45.675Z",
+        "total": 403,
+        "crawled": 403,
         "pages": 41,
         "complete": true,
         "note": null
       },
       "week": {
-        "since": "2026-12-24T18:47:45.577Z",
+        "since": "2026-12-25T12:43:45.675Z",
         "new": 2,
-        "reappeared": 1,
+        "reappeared": 2,
         "removed": 3,
         "reinstated": 0,
         "edited": 0,
-        "net": 0
+        "net": 1
       },
       "needsReply": [
+        {
+          "reviewId": "2450107",
+          "store": "GRID & FORGE",
+          "stars": 5,
+          "reviewDate": "2026-12-03",
+          "text": "Very helpful",
+          "kind": "reappeared",
+          "detectedAt": "2027-01-01T12:43:45.675Z",
+          "url": "https://apps.shopify.com/reviews/2450107"
+        },
         {
           "reviewId": "1699623",
           "store": "See Chelle Sell",
@@ -321,6 +331,17 @@
     }
   },
   "recentEvents": [
+    {
+      "at": "2027-01-01T12:43:45.675Z",
+      "app": "canva-connect",
+      "type": "new",
+      "reviewId": "2450107",
+      "store": "GRID & FORGE",
+      "stars": 5,
+      "reviewDate": "2026-12-03",
+      "text": "Very helpful",
+      "backdated": true
+    },
     {
       "at": "2026-12-31T12:43:42.433Z",
       "app": "canva-connect",
@@ -845,17 +866,6 @@
       "reviewDate": "2020-10-08",
       "lastSeen": "2026-12-02T16:46:12.611Z",
       "text": "I've used this app with many clients and it always does its job! I love it!!! I'd recommend it to everyone!"
-    },
-    {
-      "at": "2026-12-03T13:29:15.329Z",
-      "app": "canva-connect",
-      "type": "removed",
-      "reviewId": "1685239",
-      "store": "Jump Theory",
-      "stars": 5,
-      "reviewDate": "2025-03-04",
-      "lastSeen": "2026-12-02T16:46:12.611Z",
-      "text": "This app is so helpful and makes the imaging process so easy. You don't have to download from Canva, just upload it. You'll have access to all of your designs. Shopify and Canva work together, and it's awesome!"
     }
   ],
   "rankingProblems": []

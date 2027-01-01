@@ -2,6 +2,17 @@
   "version": 1,
   "events": [
     {
+      "at": "2027-01-01T12:43:45.675Z",
+      "app": "canva-connect",
+      "type": "new",
+      "reviewId": "2450107",
+      "store": "GRID & FORGE",
+      "stars": 5,
+      "reviewDate": "2026-12-03",
+      "text": "Very helpful",
+      "backdated": true
+    },
+    {
       "at": "2026-12-31T12:43:42.433Z",
       "app": "canva-connect",
       "type": "removed",
@@ -600,5 +611,5 @@
       "count": 402
     }
   ],
-  "updatedAt": "2026-12-31T18:47:45.577Z"
+  "updatedAt": "2027-01-01T12:43:45.675Z"
 }
